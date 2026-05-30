@@ -1,0 +1,334 @@
+.rec-page { padding: 40px 60px; }
+
+.rec-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.rec-header h1 { font-size: 2rem; margin-bottom: 8px; }
+.rec-header p  { color: #888; }
+
+.rec-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* Skills */
+.skills-section { margin-bottom: 20px; }
+
+.skills-section label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-bottom: 10px;
+}
+
+.skills-count {
+  background: #667eea20;
+  color: #667eea;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.skill-btn {
+  padding: 6px 14px;
+  border: 1px solid #ffffff20;
+  border-radius: 20px;
+  background: transparent;
+  color: #aaa;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.skill-btn:hover:not(:disabled) {
+  border-color: #667eea;
+  color: white;
+}
+
+.skill-btn.selected {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-color: transparent;
+  color: white;
+}
+
+.skill-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* Results */
+.rec-results { display: flex; flex-direction: column; gap: 16px; }
+
+.result-main  { border: 1px solid #667eea40 !important; }
+
+.result-header h2 { font-size: 1.2rem; margin-bottom: 16px; color: #aaa; }
+
+.result-platform {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.platform-emoji { font-size: 2.5rem; }
+.platform-name  { font-size: 2rem; font-weight: 800; }
+
+.confidence-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.confidence-val { color: #4ade80; font-weight: 700; }
+
+/* Platform Rankings */
+.platform-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.rank-medal { font-size: 1.2rem; min-width: 28px; }
+.rank-name  { min-width: 110px; font-size: 0.9rem; }
+.rank-score { min-width: 45px; text-align: right; font-weight: 600; color: #667eea; }
+
+/* Earnings */
+.earnings-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.earning-box {
+  background: #0f0f1a;
+  border: 1px solid #ffffff10;
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+}
+
+.earning-box.highlight {
+  background: linear-gradient(135deg, #667eea20, #764ba220);
+  border-color: #667eea40;
+}
+
+.earning-box span   { display: block; font-size: 0.75rem; color: #888; margin-bottom: 6px; }
+.earning-box strong { font-size: 1.1rem; color: white; }
+
+/* Business Insight */
+.insight-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.insight-item {
+  background: #0f0f1a;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.insight-label { font-size: 0.75rem; color: #888; }
+.insight-value { font-size: 1.1rem; font-weight: 700; color: #667eea; }
+
+.insight-advice {
+  background: #0f0f1a;
+  border-left: 3px solid #667eea;
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: #ccc;
+  margin-bottom: 8px;
+}
+
+.insight-growth {
+  background: #0f0f1a;
+  border-left: 3px solid #4ade80;
+  padding: 10px 14px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+/* Tips */
+.tips-list { list-style: none; padding: 0; }
+
+.tips-list li {
+  padding: 10px 14px;
+  background: #0f0f1a;
+  border-left: 3px solid #764ba2;
+  border-radius: 4px;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+/* Selected Skills */
+.selected-skills { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.skill-tag {
+  padding: 6px 14px;
+  background: #667eea20;
+  border: 1px solid #667eea40;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: #667eea;
+}
+
+/* Card headings */
+.card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #ddd;
+}
+
+@media (max-width: 768px) {
+  .rec-page      { padding: 20px; }
+  .rec-container { grid-template-columns: 1fr; }
+  .earnings-grid { grid-template-columns: 1fr; }
+}
+
+/* Skill Modules */
+.skill-module-card {
+  background: #0f0f1a;
+  border: 1px solid #ffffff10;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.skill-module-header {
+  margin-bottom: 10px;
+}
+
+.module-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.module-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #1a1a2e;
+  border-radius: 6px;
+}
+
+.module-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.module-name { font-size: 0.85rem; color: #ccc; }
+.module-time { font-size: 0.75rem; color: #666; }
+
+.module-level {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.level-beginner {
+  background: #0d2d1a;
+  color: #4ade80;
+  border: 1px solid #4ade8040;
+}
+
+.level-intermediate {
+  background: #1a1f0d;
+  color: #facc15;
+  border: 1px solid #facc1540;
+}
+
+.level-advanced {
+  background: #2d0d0d;
+  color: #f87171;
+  border: 1px solid #f8717140;
+}
+/* Left column */
+.rec-left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Modules card */
+.modules-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #ddd;
+}
+.categories-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.category-btn {
+  padding: 8px 16px;
+  border: 1px solid #ffffff20;
+  border-radius: 20px;
+  background: transparent;
+  color: #aaa;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.category-btn:hover:not(:disabled) {
+  border-color: #667eea;
+  color: white;
+}
+
+.category-btn.selected {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-color: transparent;
+  color: white;
+}
+
+.category-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.rec-left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modules-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #ddd;
+}

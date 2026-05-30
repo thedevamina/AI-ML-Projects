@@ -1,0 +1,2001 @@
+Freelancer_ID,Job_Category,Platform,Experience_Level,Client_Region,Jobs_Completed,Hourly_Rate,Earnings_USD,Job_Success_Rate,Client_Rating,Rehire_Rate,Recommended_Platform
+1,SEO,Toptal,Expert,North America,288,121,48795,93.36,4.6,58.5,Toptal
+2,UI/UX Design,Freelancer,Beginner,Europe,12,12,135,73.46,3.0,34.81,Freelancer
+3,Content Writing,Toptal,Beginner,North America,10,15,235,51.17,4.2,15.82,Fiverr
+4,Digital Marketing,Toptal,Intermediate,North America,80,24,2952,82.25,4.2,30.4,Fiverr
+5,App Development,Upwork,Beginner,Europe,28,8,338,61.0,3.1,22.38,Fiverr
+6,Digital Marketing,Fiverr,Intermediate,Europe,35,49,1680,73.74,4.3,30.94,PeoplePerHour
+7,App Development,Toptal,Intermediate,Australia,91,44,5661,75.86,4.1,38.14,PeoplePerHour
+8,Digital Marketing,Toptal,Intermediate,Asia,44,48,2906,72.97,3.8,42.7,Upwork
+9,SEO,Freelancer,Beginner,North America,1,7,7,65.15,4.1,26.28,PeoplePerHour
+10,Digital Marketing,Fiverr,Beginner,Middle East,12,7,91,65.94,4.1,21.81,Fiverr
+11,Web Development,PeoplePerHour,Intermediate,North America,44,28,1341,72.0,4.2,36.05,PeoplePerHour
+12,Content Writing,Toptal,Expert,Middle East,270,64,29864,87.84,5.0,75.96,Upwork
+13,App Development,PeoplePerHour,Beginner,Middle East,28,10,345,70.09,3.2,32.31,Freelancer
+14,Digital Marketing,Upwork,Beginner,Asia,25,5,140,66.19,3.0,18.81,Fiverr
+15,Graphic Design,Upwork,Intermediate,Asia,73,38,3467,74.39,3.9,36.56,Freelancer
+16,Data Science,Upwork,Beginner,Australia,7,18,170,62.43,3.4,17.12,Fiverr
+17,App Development,Toptal,Beginner,Middle East,1,5,6,55.99,3.2,22.24,PeoplePerHour
+18,Digital Marketing,Freelancer,Beginner,Asia,6,19,85,59.19,3.8,25.84,Freelancer
+19,Web Development,Upwork,Beginner,Middle East,20,7,170,58.15,3.3,27.78,PeoplePerHour
+20,SEO,Toptal,Expert,Europe,366,50,24792,89.77,4.4,87.36,PeoplePerHour
+21,Digital Marketing,Fiverr,Expert,Australia,468,109,53727,88.39,4.4,86.4,PeoplePerHour
+22,Web Development,Upwork,Beginner,North America,24,8,278,60.11,4.1,31.27,PeoplePerHour
+23,UI/UX Design,Toptal,Intermediate,Asia,54,22,1890,70.09,3.9,46.46,Freelancer
+24,Web Development,Toptal,Intermediate,Asia,50,33,2284,73.22,4.1,52.33,PeoplePerHour
+25,UI/UX Design,Toptal,Intermediate,Middle East,83,38,5050,86.31,4.1,40.5,Freelancer
+26,Web Development,PeoplePerHour,Beginner,North America,3,8,24,69.21,3.1,34.86,Fiverr
+27,Data Science,Freelancer,Intermediate,Middle East,75,43,2769,87.4,4.6,55.59,Upwork
+28,SEO,Upwork,Beginner,Europe,10,13,176,73.4,3.8,24.25,Fiverr
+29,Data Science,Fiverr,Beginner,Europe,26,6,143,68.52,3.8,27.56,Fiverr
+30,SEO,Fiverr,Expert,Asia,112,73,6772,86.14,4.3,76.98,Toptal
+31,Data Science,Toptal,Expert,Australia,421,147,110722,91.14,4.8,66.49,Toptal
+32,Data Science,Fiverr,Expert,Asia,269,101,30103,96.52,4.6,59.45,Upwork
+33,Digital Marketing,Toptal,Intermediate,Australia,76,25,3094,82.59,3.9,33.98,Fiverr
+34,Graphic Design,Upwork,Beginner,North America,26,16,583,51.96,3.0,34.07,PeoplePerHour
+35,Content Writing,Upwork,Beginner,Asia,2,19,52,55.99,3.1,14.57,PeoplePerHour
+36,Content Writing,PeoplePerHour,Intermediate,North America,55,31,1534,76.41,4.4,30.43,Upwork
+37,Web Development,Toptal,Beginner,Europe,16,14,275,70.17,3.4,21.62,Freelancer
+38,Data Science,PeoplePerHour,Expert,Australia,493,144,67562,93.76,4.7,84.98,Upwork
+39,UI/UX Design,Fiverr,Beginner,North America,24,8,216,66.93,3.7,13.21,PeoplePerHour
+40,Digital Marketing,Freelancer,Expert,Europe,143,92,12400,88.84,4.5,68.2,Toptal
+41,SEO,Upwork,Intermediate,Middle East,63,45,4329,74.69,4.2,50.79,Upwork
+42,UI/UX Design,Toptal,Intermediate,Middle East,65,44,4140,73.19,4.4,54.21,Fiverr
+43,App Development,Upwork,Expert,Middle East,468,61,37621,94.52,4.8,63.34,Toptal
+44,Digital Marketing,Upwork,Beginner,North America,17,7,182,51.34,4.2,31.18,Fiverr
+45,SEO,Toptal,Intermediate,Middle East,41,24,1646,75.92,4.3,52.57,PeoplePerHour
+46,Content Writing,PeoplePerHour,Intermediate,Europe,64,24,1866,85.98,4.1,33.51,Upwork
+47,Digital Marketing,Upwork,Beginner,Middle East,10,12,139,59.92,4.1,13.67,Freelancer
+48,UI/UX Design,PeoplePerHour,Beginner,Australia,7,5,42,74.65,3.9,19.41,Fiverr
+49,Data Science,Freelancer,Beginner,North America,3,11,32,56.34,3.5,24.29,Freelancer
+50,SEO,Upwork,Intermediate,North America,91,32,3689,77.2,4.2,32.49,Freelancer
+51,App Development,Toptal,Expert,Middle East,402,110,67758,97.48,4.7,89.75,Toptal
+52,Digital Marketing,Upwork,Intermediate,Asia,43,36,2203,75.3,4.6,50.91,Upwork
+53,Graphic Design,Toptal,Expert,Australia,255,73,24900,89.7,4.4,77.64,Toptal
+54,Digital Marketing,Toptal,Beginner,Australia,22,15,449,50.81,3.3,20.28,Freelancer
+55,Content Writing,Freelancer,Expert,Europe,402,118,36968,97.87,4.4,85.68,Upwork
+56,UI/UX Design,Upwork,Expert,Europe,338,145,72431,87.11,4.7,68.33,PeoplePerHour
+57,Content Writing,Upwork,Intermediate,North America,50,20,1558,71.01,4.5,54.39,Fiverr
+58,Content Writing,PeoplePerHour,Intermediate,Europe,46,29,1295,74.34,4.0,37.54,Upwork
+59,Web Development,Upwork,Expert,Europe,194,141,35847,86.59,4.8,73.21,Upwork
+60,Digital Marketing,Upwork,Intermediate,Middle East,86,49,5783,80.62,4.2,42.62,PeoplePerHour
+61,Graphic Design,Freelancer,Expert,Australia,393,147,56702,93.51,4.7,74.42,Toptal
+62,Web Development,Upwork,Expert,Australia,346,79,40396,92.33,4.8,82.88,Toptal
+63,Web Development,Toptal,Beginner,Middle East,6,6,44,62.32,3.4,25.84,Fiverr
+64,Web Development,Freelancer,Beginner,Australia,4,12,37,58.64,4.1,21.85,Freelancer
+65,App Development,Freelancer,Beginner,Middle East,28,6,142,58.69,3.0,23.72,Freelancer
+66,Data Science,Fiverr,Beginner,Europe,27,17,527,50.98,4.0,25.7,Fiverr
+67,SEO,PeoplePerHour,Beginner,Australia,8,5,43,68.71,3.2,15.23,Fiverr
+68,App Development,Toptal,Beginner,Europe,26,17,666,50.92,3.3,27.83,PeoplePerHour
+69,SEO,Toptal,Beginner,Europe,3,10,46,59.93,3.1,28.44,Fiverr
+70,Web Development,Fiverr,Intermediate,Asia,42,36,1262,80.68,4.3,53.68,Freelancer
+71,SEO,Fiverr,Intermediate,Asia,71,31,2074,75.11,4.1,49.38,Freelancer
+72,Content Writing,PeoplePerHour,Expert,Middle East,376,71,26841,87.14,4.5,60.62,Toptal
+73,SEO,Upwork,Beginner,North America,8,19,230,67.42,4.2,32.42,Freelancer
+74,SEO,Upwork,Intermediate,North America,86,49,4831,82.93,4.2,44.3,PeoplePerHour
+75,App Development,Toptal,Intermediate,Asia,41,39,2066,72.07,4.3,38.66,Freelancer
+76,Digital Marketing,PeoplePerHour,Intermediate,Asia,79,25,2332,78.18,4.2,46.47,Upwork
+77,Digital Marketing,Upwork,Beginner,Asia,9,5,68,64.89,3.6,20.3,Fiverr
+78,Data Science,Toptal,Expert,Middle East,236,124,35961,87.87,4.6,87.43,Upwork
+79,Content Writing,Freelancer,Expert,Australia,390,79,26163,87.3,4.9,78.28,Upwork
+80,Content Writing,Fiverr,Beginner,North America,6,17,97,63.49,3.5,24.44,Fiverr
+81,App Development,PeoplePerHour,Expert,North America,297,88,32130,98.16,4.7,66.72,Toptal
+82,Content Writing,Upwork,Intermediate,North America,58,23,1410,72.73,4.0,37.45,PeoplePerHour
+83,Data Science,Fiverr,Expert,North America,452,123,57907,86.44,4.7,68.26,Toptal
+84,SEO,PeoplePerHour,Intermediate,Middle East,97,34,3689,83.0,4.4,49.23,Freelancer
+85,Graphic Design,Freelancer,Beginner,North America,10,18,169,58.56,3.3,20.59,Fiverr
+86,App Development,PeoplePerHour,Beginner,Europe,1,13,15,50.45,4.0,33.3,Freelancer
+87,UI/UX Design,PeoplePerHour,Intermediate,Europe,60,36,2780,80.92,4.1,52.09,Fiverr
+88,SEO,Upwork,Beginner,Middle East,14,14,227,54.66,4.0,18.3,Fiverr
+89,SEO,PeoplePerHour,Beginner,Middle East,10,13,145,70.07,3.0,18.34,Fiverr
+90,Graphic Design,Fiverr,Intermediate,North America,46,21,995,80.57,3.8,57.38,Upwork
+91,Digital Marketing,PeoplePerHour,Expert,Asia,162,78,16543,88.89,4.5,62.44,Upwork
+92,Web Development,Upwork,Intermediate,Australia,78,48,5450,75.39,4.0,41.92,Freelancer
+93,Data Science,PeoplePerHour,Intermediate,Middle East,45,49,2449,80.17,3.9,53.27,Freelancer
+94,Digital Marketing,Upwork,Intermediate,North America,30,23,1039,76.02,3.9,52.6,Upwork
+95,App Development,Toptal,Expert,Australia,277,81,29564,97.14,4.6,74.31,Toptal
+96,SEO,PeoplePerHour,Intermediate,Asia,96,34,4292,85.97,4.2,51.62,PeoplePerHour
+97,UI/UX Design,Freelancer,Expert,Australia,281,86,18143,87.87,4.5,86.37,Toptal
+98,SEO,PeoplePerHour,Beginner,Middle East,4,7,28,66.07,3.8,32.77,Freelancer
+99,SEO,Fiverr,Beginner,Australia,5,8,35,58.63,3.9,19.07,PeoplePerHour
+100,App Development,Toptal,Beginner,Europe,24,18,651,74.63,3.6,14.55,Fiverr
+101,Web Development,Fiverr,Intermediate,Asia,51,41,1900,85.03,4.6,45.77,Upwork
+102,Graphic Design,Fiverr,Intermediate,Europe,70,23,1420,74.93,4.2,49.54,PeoplePerHour
+103,App Development,PeoplePerHour,Beginner,North America,2,12,25,65.01,3.8,14.38,PeoplePerHour
+104,Digital Marketing,Fiverr,Intermediate,Europe,83,47,3728,83.28,3.9,48.09,Upwork
+105,UI/UX Design,Freelancer,Beginner,Asia,7,15,80,65.26,4.1,19.92,PeoplePerHour
+106,UI/UX Design,Upwork,Beginner,Australia,3,7,28,71.04,4.0,33.88,Fiverr
+107,App Development,PeoplePerHour,Beginner,Asia,25,5,114,67.62,3.7,21.49,Fiverr
+108,Digital Marketing,Toptal,Expert,Europe,374,61,36829,89.4,4.9,88.67,Upwork
+109,Web Development,Toptal,Intermediate,North America,50,27,2351,83.66,4.4,49.12,Fiverr
+110,Digital Marketing,Freelancer,Expert,Middle East,146,75,9749,85.62,4.7,89.98,Upwork
+111,SEO,PeoplePerHour,Intermediate,North America,88,35,3142,87.0,4.2,55.86,PeoplePerHour
+112,App Development,Upwork,Intermediate,North America,89,31,3449,78.66,4.5,45.91,Freelancer
+113,SEO,Upwork,Intermediate,Asia,62,32,2961,85.95,4.3,36.99,Upwork
+114,Data Science,Freelancer,Expert,Middle East,195,67,11297,96.18,5.0,67.27,Upwork
+115,Content Writing,Toptal,Intermediate,Australia,39,34,1593,71.65,4.1,45.68,PeoplePerHour
+116,Content Writing,Fiverr,Beginner,Middle East,16,13,222,50.45,4.2,20.69,Fiverr
+117,Digital Marketing,Freelancer,Expert,Middle East,479,92,41460,90.85,4.9,88.07,Toptal
+118,Web Development,Toptal,Beginner,Australia,22,17,498,65.19,3.6,15.77,Fiverr
+119,Web Development,Fiverr,Expert,Middle East,153,54,7184,98.57,4.9,87.47,PeoplePerHour
+120,App Development,Freelancer,Expert,Asia,102,137,13044,96.42,4.5,62.83,Upwork
+121,Data Science,PeoplePerHour,Beginner,Asia,3,12,32,56.82,3.6,11.11,PeoplePerHour
+122,SEO,Upwork,Intermediate,North America,67,21,1624,74.68,4.4,44.88,Upwork
+123,Content Writing,Toptal,Beginner,Asia,8,6,76,72.07,3.6,32.66,Freelancer
+124,UI/UX Design,Freelancer,Expert,Asia,315,55,16892,96.16,4.8,84.77,PeoplePerHour
+125,Graphic Design,PeoplePerHour,Intermediate,Europe,92,23,2295,82.58,4.0,56.45,Fiverr
+126,SEO,Fiverr,Beginner,North America,7,9,50,54.02,4.0,30.8,Freelancer
+127,UI/UX Design,PeoplePerHour,Intermediate,Asia,46,28,1206,72.09,4.1,30.27,PeoplePerHour
+128,Graphic Design,Fiverr,Intermediate,Europe,89,47,4636,73.23,4.4,53.66,Upwork
+129,Digital Marketing,Freelancer,Beginner,Australia,17,10,175,64.55,3.4,25.52,Fiverr
+130,UI/UX Design,PeoplePerHour,Intermediate,North America,81,22,1951,83.65,3.8,30.66,Upwork
+131,Graphic Design,Freelancer,Intermediate,Europe,75,21,1432,78.43,4.6,33.07,PeoplePerHour
+132,Content Writing,PeoplePerHour,Beginner,Europe,14,19,237,55.75,3.2,31.7,PeoplePerHour
+133,Content Writing,PeoplePerHour,Expert,Middle East,183,108,25167,90.57,4.5,89.44,Toptal
+134,SEO,Fiverr,Beginner,Asia,24,13,272,59.21,4.0,21.83,PeoplePerHour
+135,Web Development,PeoplePerHour,Expert,North America,149,95,18191,95.65,4.7,59.59,Toptal
+136,Graphic Design,Toptal,Expert,Asia,305,143,58240,93.38,4.7,63.66,Upwork
+137,Digital Marketing,PeoplePerHour,Beginner,North America,17,17,330,50.29,3.1,19.81,Fiverr
+138,UI/UX Design,Freelancer,Intermediate,Asia,70,47,3537,70.71,4.2,33.15,Upwork
+139,UI/UX Design,Toptal,Intermediate,Europe,61,27,2057,86.94,3.9,46.03,PeoplePerHour
+140,Content Writing,Toptal,Beginner,Europe,7,10,112,55.02,3.8,30.54,Fiverr
+141,UI/UX Design,Freelancer,Beginner,North America,9,10,93,73.41,3.1,23.53,Freelancer
+142,App Development,Toptal,Expert,North America,183,56,12548,92.74,4.7,82.43,Toptal
+143,Digital Marketing,Fiverr,Intermediate,Europe,41,41,2000,74.45,3.9,56.15,Upwork
+144,Digital Marketing,PeoplePerHour,Beginner,Middle East,19,11,233,54.04,3.0,26.33,Fiverr
+145,Graphic Design,Freelancer,Beginner,North America,29,7,209,51.8,3.0,16.44,Fiverr
+146,SEO,Fiverr,Intermediate,Australia,33,24,796,83.24,4.4,45.15,Freelancer
+147,Web Development,Toptal,Beginner,Europe,2,8,21,64.94,4.0,26.38,PeoplePerHour
+148,Content Writing,Toptal,Beginner,Europe,21,12,329,68.33,3.2,27.9,PeoplePerHour
+149,Digital Marketing,Fiverr,Beginner,Middle East,13,10,134,60.93,3.1,20.13,Freelancer
+150,Digital Marketing,Fiverr,Beginner,Asia,25,15,416,74.24,3.3,26.42,Fiverr
+151,UI/UX Design,Toptal,Expert,North America,294,59,22332,91.19,4.5,70.71,Upwork
+152,Content Writing,Toptal,Intermediate,Australia,86,20,2749,73.01,3.9,31.1,PeoplePerHour
+153,Content Writing,Upwork,Expert,Australia,255,105,41583,97.1,4.7,73.9,Toptal
+154,Web Development,PeoplePerHour,Expert,Middle East,218,50,12396,88.15,4.4,58.1,Toptal
+155,Digital Marketing,Fiverr,Beginner,Europe,27,12,318,50.12,4.1,25.98,PeoplePerHour
+156,SEO,Freelancer,Intermediate,Australia,52,25,1251,70.54,4.0,51.14,Upwork
+157,App Development,PeoplePerHour,Beginner,Middle East,5,10,52,74.08,3.3,26.54,PeoplePerHour
+158,Data Science,Fiverr,Beginner,Europe,15,12,192,64.27,3.0,33.27,Freelancer
+159,Graphic Design,PeoplePerHour,Intermediate,Asia,91,45,4336,81.84,4.6,31.45,Fiverr
+160,UI/UX Design,PeoplePerHour,Expert,Middle East,423,80,43200,94.11,4.8,87.4,Toptal
+161,Content Writing,Upwork,Beginner,Middle East,1,15,18,53.01,3.7,10.14,Fiverr
+162,SEO,PeoplePerHour,Beginner,Middle East,1,13,14,55.94,3.4,15.68,Fiverr
+163,Data Science,Fiverr,Expert,Asia,184,52,8960,97.09,4.7,71.77,Toptal
+164,Digital Marketing,PeoplePerHour,Beginner,Middle East,12,19,272,61.92,3.5,23.74,Freelancer
+165,Graphic Design,PeoplePerHour,Expert,North America,402,129,50133,86.0,5.0,77.91,Toptal
+166,Content Writing,Freelancer,Beginner,Middle East,16,8,118,63.08,3.8,33.24,Freelancer
+167,App Development,Toptal,Intermediate,Europe,33,36,1995,84.82,4.2,33.7,PeoplePerHour
+168,SEO,Upwork,Intermediate,Europe,65,43,3672,77.64,3.9,54.47,Upwork
+169,SEO,Freelancer,Beginner,Middle East,28,10,286,55.7,3.3,25.27,Fiverr
+170,UI/UX Design,Upwork,Beginner,Middle East,18,8,207,68.3,4.0,26.79,PeoplePerHour
+171,App Development,Upwork,Intermediate,Middle East,78,34,2790,83.26,4.5,36.5,Upwork
+172,SEO,Freelancer,Intermediate,North America,86,29,2158,78.94,4.6,34.09,Freelancer
+173,Data Science,PeoplePerHour,Intermediate,Asia,53,30,1591,72.31,3.9,51.73,Freelancer
+174,Data Science,Toptal,Beginner,Asia,3,8,35,60.03,3.4,18.59,Freelancer
+175,Digital Marketing,Fiverr,Intermediate,Australia,61,46,2608,79.72,4.5,49.53,Freelancer
+176,Graphic Design,Fiverr,Expert,Europe,390,130,59980,95.23,4.6,57.1,Upwork
+177,Content Writing,PeoplePerHour,Intermediate,Asia,91,42,5013,77.61,4.5,30.04,Upwork
+178,Graphic Design,PeoplePerHour,Beginner,North America,22,12,292,74.81,4.1,23.5,PeoplePerHour
+179,Data Science,Fiverr,Expert,Asia,137,65,8341,87.23,4.3,59.12,Toptal
+180,Web Development,PeoplePerHour,Beginner,Asia,1,13,14,57.64,3.5,21.18,Freelancer
+181,Graphic Design,Freelancer,Intermediate,Australia,41,24,1019,86.75,3.9,54.52,Upwork
+182,Data Science,Freelancer,Expert,Australia,172,63,11536,89.52,4.3,60.38,Toptal
+183,App Development,Fiverr,Expert,Asia,388,103,34766,97.92,4.6,76.22,Upwork
+184,Graphic Design,Freelancer,Beginner,Asia,21,17,267,53.04,3.6,22.65,Fiverr
+185,Digital Marketing,Toptal,Beginner,Australia,29,6,276,52.64,3.8,15.4,Freelancer
+186,Graphic Design,Freelancer,Intermediate,Europe,31,29,786,78.72,4.4,48.58,Upwork
+187,Web Development,Freelancer,Beginner,Australia,14,18,271,52.53,3.8,11.56,Freelancer
+188,Web Development,PeoplePerHour,Intermediate,Australia,81,48,4113,81.8,4.5,51.73,PeoplePerHour
+189,UI/UX Design,PeoplePerHour,Beginner,North America,22,16,374,70.69,3.9,29.23,Fiverr
+190,Graphic Design,PeoplePerHour,Beginner,Middle East,23,14,317,53.43,3.6,15.38,Fiverr
+191,Content Writing,PeoplePerHour,Expert,Middle East,263,81,21240,90.2,4.5,77.61,Toptal
+192,Content Writing,Fiverr,Beginner,Europe,16,8,125,68.43,3.6,19.4,Fiverr
+193,Content Writing,Fiverr,Expert,Asia,116,113,11951,94.22,5.0,83.31,Toptal
+194,App Development,Fiverr,Beginner,Middle East,11,16,203,62.39,3.5,21.25,Fiverr
+195,SEO,PeoplePerHour,Beginner,Australia,23,5,104,67.01,3.1,12.12,Freelancer
+196,UI/UX Design,Freelancer,Beginner,Middle East,21,8,177,59.69,3.6,34.79,PeoplePerHour
+197,Graphic Design,Toptal,Beginner,Europe,5,9,56,66.51,3.9,16.63,Fiverr
+198,Digital Marketing,Upwork,Beginner,Asia,2,13,27,66.68,3.0,16.39,Fiverr
+199,Web Development,Fiverr,Intermediate,Europe,50,29,1693,72.25,4.2,33.42,Freelancer
+200,UI/UX Design,Toptal,Beginner,Europe,17,19,472,73.2,3.3,19.3,Fiverr
+201,Web Development,Fiverr,Expert,Australia,271,134,40903,87.76,4.9,77.6,Toptal
+202,SEO,Upwork,Beginner,Europe,13,9,132,55.53,4.2,28.7,Freelancer
+203,UI/UX Design,Freelancer,Beginner,North America,22,13,215,63.49,3.9,12.7,Freelancer
+204,App Development,Freelancer,Beginner,Australia,22,17,345,63.56,3.7,22.71,Fiverr
+205,Content Writing,Toptal,Intermediate,Middle East,37,34,2258,78.31,3.8,37.4,PeoplePerHour
+206,UI/UX Design,Freelancer,Intermediate,Europe,39,21,700,83.36,4.5,48.45,Freelancer
+207,Web Development,Toptal,Intermediate,Europe,87,45,5562,70.64,4.4,36.07,Fiverr
+208,Graphic Design,Freelancer,Expert,North America,231,107,19022,90.4,4.8,82.31,Toptal
+209,Data Science,PeoplePerHour,Beginner,Middle East,6,14,106,54.17,3.2,19.69,Fiverr
+210,Content Writing,Freelancer,Beginner,Europe,20,11,179,64.02,3.7,26.91,PeoplePerHour
+211,Digital Marketing,Freelancer,Intermediate,North America,53,41,1969,76.02,4.4,51.23,PeoplePerHour
+212,UI/UX Design,PeoplePerHour,Beginner,Asia,1,11,14,52.22,3.3,24.96,Freelancer
+213,Digital Marketing,PeoplePerHour,Beginner,Australia,16,8,154,54.46,3.8,34.78,Freelancer
+214,App Development,PeoplePerHour,Beginner,Middle East,18,14,299,54.13,3.8,24.65,Freelancer
+215,Graphic Design,PeoplePerHour,Expert,North America,134,91,15037,91.02,4.9,84.47,Toptal
+216,App Development,PeoplePerHour,Intermediate,Europe,68,23,1485,78.94,4.1,51.89,PeoplePerHour
+217,Digital Marketing,Toptal,Beginner,Australia,25,12,407,73.92,3.1,11.43,Fiverr
+218,Graphic Design,Toptal,Expert,Europe,499,129,96076,95.63,4.6,82.18,Toptal
+219,UI/UX Design,Freelancer,Beginner,Europe,25,15,301,58.65,3.4,29.3,Fiverr
+220,UI/UX Design,Freelancer,Expert,Middle East,253,91,18702,90.86,4.5,80.58,PeoplePerHour
+221,Graphic Design,Fiverr,Beginner,Asia,19,7,114,74.3,3.7,18.74,Fiverr
+222,Digital Marketing,Fiverr,Beginner,Asia,24,5,129,52.87,4.0,28.07,Fiverr
+223,Web Development,Fiverr,Beginner,Europe,10,5,49,54.14,4.1,31.25,Freelancer
+224,UI/UX Design,Freelancer,Intermediate,Australia,69,43,2667,72.01,4.1,59.34,PeoplePerHour
+225,UI/UX Design,PeoplePerHour,Beginner,Australia,20,18,454,62.98,3.2,31.95,PeoplePerHour
+226,Graphic Design,PeoplePerHour,Intermediate,Europe,55,47,2596,80.04,4.2,32.82,Upwork
+227,App Development,Toptal,Expert,Australia,188,72,17759,90.56,4.4,70.44,Toptal
+228,UI/UX Design,Toptal,Expert,Australia,171,134,29668,96.17,4.6,87.03,Upwork
+229,Digital Marketing,Toptal,Beginner,North America,3,17,62,72.43,3.2,22.68,Freelancer
+230,UI/UX Design,PeoplePerHour,Intermediate,North America,33,24,954,84.37,4.6,55.71,Upwork
+231,SEO,Upwork,Intermediate,Middle East,59,40,2653,81.42,3.9,56.46,Freelancer
+232,Graphic Design,PeoplePerHour,Intermediate,Asia,54,23,1277,84.81,4.0,41.37,Fiverr
+233,Web Development,Toptal,Expert,North America,476,109,77645,91.6,4.9,71.07,Toptal
+234,Graphic Design,Toptal,Beginner,Europe,28,9,355,70.65,3.1,16.0,Fiverr
+235,SEO,Fiverr,Intermediate,Asia,77,42,2915,80.39,4.4,54.19,PeoplePerHour
+236,Web Development,Toptal,Intermediate,Europe,69,21,2601,70.07,4.3,35.01,Freelancer
+237,SEO,Freelancer,Intermediate,Asia,67,34,2262,76.49,3.9,52.89,Freelancer
+238,Digital Marketing,Toptal,Beginner,Asia,28,7,301,66.62,3.3,32.68,Freelancer
+239,Graphic Design,Fiverr,Intermediate,Australia,91,40,2973,76.85,4.6,33.32,Freelancer
+240,UI/UX Design,Fiverr,Expert,Asia,209,132,32695,97.75,4.8,83.17,Toptal
+241,SEO,Upwork,Beginner,Asia,19,16,331,71.82,3.1,27.59,Freelancer
+242,Data Science,Upwork,Beginner,Australia,14,13,193,64.96,3.4,17.5,Freelancer
+243,Digital Marketing,Toptal,Expert,Asia,219,135,36093,87.59,4.4,63.38,Upwork
+244,Graphic Design,Freelancer,Expert,Europe,354,134,46749,94.22,4.5,62.71,Toptal
+245,Web Development,PeoplePerHour,Beginner,North America,2,5,10,71.97,3.7,22.94,Fiverr
+246,Digital Marketing,Upwork,Beginner,Australia,22,17,435,65.18,3.8,24.79,Freelancer
+247,SEO,Toptal,Beginner,Australia,3,17,76,66.31,4.1,25.02,Freelancer
+248,SEO,Upwork,Beginner,Middle East,6,16,116,51.14,3.2,16.92,PeoplePerHour
+249,Web Development,Freelancer,Beginner,North America,20,17,271,55.17,3.6,10.14,Fiverr
+250,Graphic Design,Toptal,Beginner,Europe,21,11,315,60.96,3.3,19.92,Fiverr
+251,UI/UX Design,PeoplePerHour,Beginner,Asia,21,12,299,58.63,3.6,31.86,Fiverr
+252,Graphic Design,Freelancer,Beginner,Middle East,8,5,37,60.55,3.5,32.69,Freelancer
+253,UI/UX Design,Upwork,Expert,Australia,107,118,13397,97.08,4.3,80.12,PeoplePerHour
+254,Digital Marketing,Fiverr,Beginner,Australia,1,18,19,61.41,3.4,13.03,Fiverr
+255,Web Development,Toptal,Beginner,Asia,2,11,26,66.71,3.8,19.05,Freelancer
+256,App Development,Freelancer,Expert,Asia,127,88,11382,87.41,4.7,80.93,Upwork
+257,Data Science,Fiverr,Beginner,Australia,11,7,78,62.15,3.7,11.09,Fiverr
+258,SEO,Upwork,Intermediate,Asia,57,25,1884,76.97,4.5,42.12,Upwork
+259,Data Science,Fiverr,Intermediate,Australia,61,21,1188,84.8,4.5,57.5,Freelancer
+260,UI/UX Design,Fiverr,Beginner,Australia,1,16,13,63.15,3.6,14.14,Freelancer
+261,Web Development,Upwork,Expert,North America,301,78,29418,94.04,4.7,66.92,Toptal
+262,Web Development,Upwork,Intermediate,Middle East,63,27,1917,85.15,4.3,46.79,Upwork
+263,App Development,PeoplePerHour,Beginner,North America,11,7,81,53.39,3.1,15.22,PeoplePerHour
+264,Graphic Design,Fiverr,Beginner,Middle East,21,19,369,57.23,4.1,12.9,PeoplePerHour
+265,SEO,Toptal,Expert,Asia,176,78,22845,93.5,4.4,56.08,PeoplePerHour
+266,Content Writing,PeoplePerHour,Intermediate,Middle East,82,21,1662,85.01,4.2,39.07,Upwork
+267,Web Development,PeoplePerHour,Beginner,Australia,12,9,142,70.77,3.7,14.13,Freelancer
+268,Content Writing,Fiverr,Intermediate,North America,46,48,2173,83.22,4.0,39.77,PeoplePerHour
+269,SEO,PeoplePerHour,Beginner,Middle East,5,5,29,63.58,3.3,34.1,PeoplePerHour
+270,Content Writing,Toptal,Beginner,North America,28,11,548,51.44,3.8,21.67,Fiverr
+271,Graphic Design,Freelancer,Intermediate,Australia,81,31,1991,85.54,4.3,41.26,Upwork
+272,UI/UX Design,Freelancer,Intermediate,Asia,80,38,2836,86.1,4.2,43.3,Freelancer
+273,SEO,PeoplePerHour,Intermediate,Asia,74,27,2534,77.9,4.5,56.79,Upwork
+274,Graphic Design,PeoplePerHour,Intermediate,Middle East,51,42,2167,82.38,4.4,50.78,Upwork
+275,UI/UX Design,Toptal,Expert,North America,385,105,68604,98.4,4.3,89.92,Upwork
+276,SEO,Freelancer,Intermediate,Asia,30,24,728,71.24,3.8,58.11,PeoplePerHour
+277,Web Development,Toptal,Intermediate,Asia,75,21,2408,75.05,4.3,30.73,Upwork
+278,Data Science,Toptal,Intermediate,Europe,90,32,4911,71.82,4.5,50.45,Upwork
+279,Digital Marketing,Toptal,Beginner,Europe,24,17,717,57.38,3.3,17.03,PeoplePerHour
+280,Data Science,Freelancer,Beginner,Middle East,1,11,9,63.72,3.3,10.84,Fiverr
+281,Web Development,Upwork,Intermediate,Europe,83,29,3532,71.29,4.3,37.26,PeoplePerHour
+282,UI/UX Design,Toptal,Beginner,Europe,23,16,501,53.97,4.1,30.59,Freelancer
+283,Web Development,Upwork,Beginner,Europe,26,17,567,67.88,3.7,32.39,Freelancer
+284,Data Science,PeoplePerHour,Expert,Middle East,238,77,20737,96.57,4.4,74.77,PeoplePerHour
+285,App Development,Freelancer,Intermediate,Asia,85,25,1826,87.35,3.9,50.61,Freelancer
+286,Graphic Design,Upwork,Intermediate,Europe,52,34,1957,74.58,4.5,35.48,Upwork
+287,Digital Marketing,Upwork,Beginner,Middle East,19,8,188,65.86,4.2,12.62,Fiverr
+288,UI/UX Design,Upwork,Intermediate,Europe,42,33,1915,77.5,4.5,55.51,Upwork
+289,Graphic Design,Upwork,Expert,Middle East,492,83,56162,86.91,4.8,80.85,Toptal
+290,Content Writing,Toptal,Intermediate,Asia,50,23,1735,75.17,4.1,31.74,Upwork
+291,Digital Marketing,PeoplePerHour,Intermediate,Middle East,53,24,1531,85.09,4.4,58.47,Upwork
+292,Data Science,Upwork,Expert,Australia,128,73,11233,91.5,5.0,73.17,Upwork
+293,Digital Marketing,Upwork,Intermediate,Europe,56,31,1969,80.36,3.9,41.48,Upwork
+294,SEO,PeoplePerHour,Beginner,Europe,20,11,246,66.05,3.7,24.2,Freelancer
+295,Digital Marketing,Freelancer,Beginner,North America,1,12,12,65.15,3.3,15.18,Fiverr
+296,Content Writing,Upwork,Expert,Europe,304,77,35819,95.46,4.6,57.02,PeoplePerHour
+297,Content Writing,Toptal,Intermediate,Australia,46,41,3147,74.06,4.0,34.22,Freelancer
+298,Content Writing,Freelancer,Beginner,Middle East,8,12,101,72.66,3.2,26.07,PeoplePerHour
+299,Data Science,Toptal,Intermediate,Asia,55,33,2324,72.65,3.8,48.93,Freelancer
+300,App Development,Freelancer,Expert,Middle East,145,70,9305,86.07,4.5,83.24,Toptal
+301,Content Writing,Freelancer,Beginner,Middle East,12,12,131,72.44,3.8,13.42,PeoplePerHour
+302,SEO,Toptal,Intermediate,Asia,97,35,5234,87.13,4.6,51.35,Fiverr
+303,Graphic Design,PeoplePerHour,Intermediate,North America,84,42,4241,73.85,3.8,30.43,PeoplePerHour
+304,Content Writing,Fiverr,Intermediate,North America,95,40,3511,87.41,4.1,55.63,PeoplePerHour
+305,Data Science,Upwork,Intermediate,Asia,73,46,3891,70.22,3.8,40.71,Fiverr
+306,Graphic Design,PeoplePerHour,Beginner,Australia,2,12,25,62.87,4.0,16.35,Fiverr
+307,Digital Marketing,PeoplePerHour,Beginner,Australia,22,13,347,59.95,4.1,34.83,Fiverr
+308,Web Development,Freelancer,Beginner,Middle East,3,18,58,51.44,3.5,16.89,Freelancer
+309,Content Writing,Toptal,Intermediate,Europe,94,23,3250,74.33,4.0,57.55,Upwork
+310,Graphic Design,Upwork,Beginner,Europe,17,5,120,53.7,3.8,15.62,Fiverr
+311,UI/UX Design,Freelancer,Intermediate,Australia,48,45,1866,72.59,4.1,57.11,PeoplePerHour
+312,Data Science,Toptal,Expert,Australia,341,64,37384,87.87,4.7,61.51,Toptal
+313,Digital Marketing,Upwork,Beginner,Europe,3,19,69,62.67,3.5,30.27,PeoplePerHour
+314,App Development,PeoplePerHour,Expert,Europe,422,53,28844,92.22,4.6,56.59,Toptal
+315,SEO,PeoplePerHour,Expert,Asia,153,109,14749,90.07,4.8,62.02,Toptal
+316,Digital Marketing,Freelancer,Expert,Australia,431,141,53001,88.14,4.8,80.97,PeoplePerHour
+317,App Development,PeoplePerHour,Intermediate,North America,86,38,3960,76.68,4.5,54.2,Fiverr
+318,Content Writing,PeoplePerHour,Beginner,North America,10,11,142,67.73,3.2,29.52,Freelancer
+319,App Development,Upwork,Beginner,Australia,25,19,536,53.25,3.7,29.52,Freelancer
+320,Web Development,Upwork,Intermediate,Europe,44,27,1685,82.86,4.2,57.63,Freelancer
+321,Data Science,Upwork,Beginner,North America,29,13,415,53.55,3.3,26.63,Fiverr
+322,Web Development,Toptal,Intermediate,Middle East,93,42,6408,78.93,4.1,34.89,PeoplePerHour
+323,App Development,Upwork,Beginner,Australia,8,7,74,69.94,3.7,31.08,Fiverr
+324,Content Writing,Freelancer,Intermediate,Asia,69,36,1948,70.93,4.2,51.55,PeoplePerHour
+325,UI/UX Design,Freelancer,Expert,North America,188,92,16641,87.2,4.5,65.15,PeoplePerHour
+326,Content Writing,Freelancer,Expert,North America,309,100,26593,88.47,4.4,61.54,Toptal
+327,Content Writing,Freelancer,Intermediate,Asia,86,24,1548,85.8,4.3,37.41,Upwork
+328,Web Development,Freelancer,Intermediate,North America,76,21,1215,76.87,4.6,53.55,PeoplePerHour
+329,SEO,Freelancer,Expert,Middle East,128,69,7790,89.55,5.0,87.02,Toptal
+330,App Development,Upwork,Beginner,Europe,28,9,307,60.09,3.9,27.61,Fiverr
+331,Digital Marketing,Freelancer,Intermediate,Europe,64,44,2639,74.83,4.0,49.7,Fiverr
+332,SEO,Freelancer,Beginner,Australia,9,15,110,52.3,3.7,25.59,Freelancer
+333,App Development,Freelancer,Beginner,North America,9,14,117,67.67,3.7,17.82,Fiverr
+334,Content Writing,Toptal,Expert,Europe,365,138,83784,93.57,4.4,87.87,Toptal
+335,Digital Marketing,Fiverr,Beginner,Middle East,1,16,18,50.38,3.7,16.33,Fiverr
+336,Digital Marketing,Upwork,Expert,Europe,387,81,37931,88.01,4.8,72.43,Upwork
+337,Digital Marketing,Freelancer,Beginner,Asia,15,16,223,56.47,3.5,28.09,Fiverr
+338,Web Development,Freelancer,Intermediate,Europe,69,37,1865,81.77,4.5,31.5,Fiverr
+339,Web Development,Upwork,Beginner,North America,8,6,64,58.87,3.5,15.38,Freelancer
+340,Data Science,Fiverr,Expert,North America,418,85,38911,92.62,4.4,76.59,Upwork
+341,Data Science,Freelancer,Expert,Asia,489,122,61420,96.2,4.5,85.28,PeoplePerHour
+342,App Development,Freelancer,Intermediate,Middle East,89,45,4013,85.01,4.2,46.05,Upwork
+343,App Development,Fiverr,Intermediate,North America,86,45,3139,73.62,4.3,42.23,Freelancer
+344,Digital Marketing,Upwork,Expert,Europe,201,50,13923,87.23,4.4,57.47,Toptal
+345,SEO,Freelancer,Expert,Australia,390,132,47321,96.28,4.3,87.36,Toptal
+346,Web Development,PeoplePerHour,Intermediate,Europe,54,39,2439,84.91,4.0,54.28,PeoplePerHour
+347,Web Development,Fiverr,Beginner,Asia,21,5,105,72.59,3.1,30.72,Fiverr
+348,Content Writing,Fiverr,Expert,Australia,412,136,61006,85.19,4.5,71.07,Toptal
+349,Digital Marketing,PeoplePerHour,Beginner,Middle East,5,6,26,68.31,3.6,14.03,Fiverr
+350,Graphic Design,Fiverr,Expert,Europe,214,59,10392,88.11,4.7,76.27,Toptal
+351,Data Science,Freelancer,Beginner,Australia,8,12,92,74.66,3.5,28.85,PeoplePerHour
+352,UI/UX Design,Fiverr,Beginner,Europe,19,6,122,63.67,3.7,10.55,PeoplePerHour
+353,Content Writing,PeoplePerHour,Beginner,Europe,7,5,45,52.86,3.9,26.97,Freelancer
+354,Web Development,Upwork,Intermediate,North America,32,44,1471,80.09,4.3,50.66,Upwork
+355,Digital Marketing,Upwork,Intermediate,Asia,70,48,3814,78.73,4.1,53.75,Freelancer
+356,App Development,Upwork,Expert,North America,280,60,19288,90.74,4.8,55.54,Toptal
+357,UI/UX Design,Toptal,Beginner,Australia,28,19,954,63.64,4.2,21.26,Freelancer
+358,Digital Marketing,PeoplePerHour,Intermediate,Middle East,32,22,763,76.31,4.1,32.06,Upwork
+359,Digital Marketing,Freelancer,Intermediate,North America,59,46,2740,73.92,4.3,44.52,Upwork
+360,Content Writing,Upwork,Intermediate,Asia,87,45,4357,84.08,4.4,54.09,Freelancer
+361,Content Writing,Freelancer,Intermediate,Middle East,38,46,1639,76.25,4.1,34.76,Upwork
+362,Content Writing,Fiverr,Expert,Middle East,161,135,19146,87.19,4.6,80.07,Toptal
+363,Graphic Design,Upwork,Beginner,North America,12,6,79,68.11,3.9,23.95,Freelancer
+364,Graphic Design,Fiverr,Intermediate,Asia,67,49,3320,79.6,4.3,52.45,Upwork
+365,UI/UX Design,Toptal,Intermediate,Middle East,36,46,2743,74.76,4.3,54.45,PeoplePerHour
+366,Data Science,Toptal,Expert,Australia,260,125,56144,91.05,4.3,64.09,Toptal
+367,Graphic Design,PeoplePerHour,Intermediate,Europe,35,35,1313,77.72,4.0,45.43,PeoplePerHour
+368,Content Writing,Fiverr,Expert,North America,281,146,48141,94.9,5.0,83.93,PeoplePerHour
+369,Graphic Design,PeoplePerHour,Expert,Middle East,262,140,46669,93.0,4.5,66.13,PeoplePerHour
+370,Content Writing,Freelancer,Intermediate,Australia,64,35,1861,70.28,3.8,57.5,PeoplePerHour
+371,SEO,Freelancer,Beginner,North America,21,9,185,60.06,3.5,11.73,Freelancer
+372,App Development,Fiverr,Beginner,Asia,16,8,129,64.92,4.1,33.23,Fiverr
+373,Graphic Design,PeoplePerHour,Expert,Australia,487,99,62563,97.05,4.6,87.9,Upwork
+374,Content Writing,Fiverr,Beginner,Europe,23,12,328,73.13,3.8,11.36,Freelancer
+375,Data Science,Fiverr,Intermediate,Asia,33,26,841,77.45,4.0,31.27,Freelancer
+376,Data Science,Fiverr,Beginner,Asia,27,11,301,67.49,4.0,30.07,PeoplePerHour
+377,UI/UX Design,Fiverr,Intermediate,Middle East,66,21,1161,85.01,4.3,32.36,PeoplePerHour
+378,Graphic Design,Toptal,Beginner,Europe,17,18,405,65.17,4.1,32.07,Freelancer
+379,Content Writing,Freelancer,Expert,North America,314,102,33406,89.01,4.9,89.9,Toptal
+380,SEO,Upwork,Intermediate,Middle East,49,49,3610,76.26,4.1,41.88,Freelancer
+381,Content Writing,Freelancer,Intermediate,Europe,87,37,2511,74.13,4.2,38.06,Upwork
+382,Content Writing,Toptal,Expert,Asia,171,89,20996,91.16,4.5,82.94,Toptal
+383,Data Science,Toptal,Expert,Australia,224,98,36573,89.23,5.0,60.95,PeoplePerHour
+384,Data Science,Fiverr,Expert,North America,401,141,48491,96.25,4.4,75.32,Upwork
+385,Graphic Design,Toptal,Beginner,Asia,23,5,163,74.61,3.5,27.88,Fiverr
+386,Data Science,PeoplePerHour,Beginner,Europe,12,7,104,69.43,4.0,17.85,Freelancer
+387,Web Development,Upwork,Expert,Europe,181,140,35025,91.59,4.8,74.59,Upwork
+388,Web Development,Freelancer,Expert,Australia,444,108,43331,92.19,4.9,86.15,PeoplePerHour
+389,Content Writing,Upwork,Intermediate,Australia,68,47,4744,86.78,4.4,38.38,Upwork
+390,Content Writing,Freelancer,Beginner,Middle East,2,10,17,72.58,3.7,24.42,Freelancer
+391,Data Science,Freelancer,Expert,North America,276,125,25153,95.21,4.7,66.82,PeoplePerHour
+392,SEO,PeoplePerHour,Expert,Australia,144,62,8453,97.19,4.9,76.96,Upwork
+393,Web Development,Upwork,Beginner,Asia,26,12,474,55.93,4.1,33.62,Freelancer
+394,SEO,Freelancer,Intermediate,Middle East,57,36,1918,83.69,3.9,44.62,Freelancer
+395,SEO,PeoplePerHour,Expert,Middle East,437,143,69031,87.39,4.3,62.16,Toptal
+396,Digital Marketing,Upwork,Intermediate,Australia,81,40,4710,75.01,4.5,57.85,Fiverr
+397,Graphic Design,Fiverr,Beginner,Australia,13,5,61,52.79,3.7,17.03,Fiverr
+398,UI/UX Design,Fiverr,Beginner,North America,11,11,137,66.29,3.3,23.91,PeoplePerHour
+399,UI/UX Design,Fiverr,Beginner,Middle East,22,7,143,52.19,3.3,20.46,Fiverr
+400,App Development,Freelancer,Intermediate,North America,35,36,1308,82.21,4.1,55.44,Fiverr
+401,Digital Marketing,Fiverr,Expert,Australia,368,107,47095,85.14,4.8,79.72,Upwork
+402,App Development,Toptal,Beginner,North America,1,16,28,52.22,4.2,23.53,PeoplePerHour
+403,App Development,Toptal,Beginner,North America,15,13,286,54.07,3.7,13.76,PeoplePerHour
+404,App Development,Freelancer,Beginner,Europe,26,13,257,66.19,3.3,14.43,Fiverr
+405,Graphic Design,Upwork,Beginner,Australia,21,13,391,56.24,3.9,31.4,Fiverr
+406,Digital Marketing,Upwork,Intermediate,Europe,32,49,2229,76.16,4.1,54.93,Upwork
+407,Web Development,Toptal,Beginner,Europe,14,14,299,64.9,3.5,14.11,Fiverr
+408,Web Development,Freelancer,Beginner,Australia,18,15,234,52.65,4.0,23.08,Freelancer
+409,App Development,Upwork,Expert,North America,291,110,49612,86.46,4.7,71.24,Toptal
+410,Content Writing,PeoplePerHour,Beginner,Europe,8,5,38,50.81,3.8,23.31,Fiverr
+411,Graphic Design,PeoplePerHour,Beginner,Australia,9,14,117,50.79,3.9,16.0,Fiverr
+412,Web Development,Toptal,Intermediate,Middle East,30,34,1726,74.55,4.3,40.78,PeoplePerHour
+413,Data Science,Freelancer,Beginner,Asia,22,5,112,55.23,3.1,21.67,Fiverr
+414,Data Science,PeoplePerHour,Intermediate,Middle East,42,46,2493,78.26,4.0,57.98,Upwork
+415,Web Development,Upwork,Intermediate,Middle East,49,45,3357,74.5,4.3,48.58,Upwork
+416,Data Science,PeoplePerHour,Beginner,Australia,15,11,170,65.32,4.1,26.54,Fiverr
+417,Digital Marketing,Freelancer,Intermediate,Australia,53,27,1213,81.01,4.1,37.66,Upwork
+418,Content Writing,Fiverr,Intermediate,Middle East,97,35,3014,80.01,3.8,57.22,Upwork
+419,UI/UX Design,PeoplePerHour,Intermediate,North America,37,41,1926,79.04,4.4,58.74,Upwork
+420,UI/UX Design,Toptal,Expert,Europe,385,106,66883,95.53,4.7,78.71,Toptal
+421,Graphic Design,PeoplePerHour,Intermediate,Europe,33,48,1775,83.83,4.2,43.01,Upwork
+422,Web Development,PeoplePerHour,Expert,North America,422,112,46456,96.6,4.8,79.38,Toptal
+423,Graphic Design,PeoplePerHour,Expert,North America,292,71,18479,90.6,4.8,64.31,PeoplePerHour
+424,Digital Marketing,Toptal,Intermediate,Asia,52,37,3367,71.18,4.5,42.6,Freelancer
+425,Web Development,Toptal,Beginner,Asia,14,14,241,68.11,3.8,18.51,PeoplePerHour
+426,Graphic Design,Toptal,Beginner,Europe,11,7,103,50.59,4.0,34.37,Fiverr
+427,UI/UX Design,Fiverr,Expert,Europe,153,131,21896,87.99,4.6,55.34,PeoplePerHour
+428,UI/UX Design,Upwork,Expert,Europe,287,125,50544,90.57,5.0,74.05,Toptal
+429,SEO,Toptal,Intermediate,North America,92,36,4163,74.04,4.0,54.52,Fiverr
+430,Digital Marketing,PeoplePerHour,Intermediate,Middle East,52,49,2737,73.8,4.4,31.54,Freelancer
+431,Graphic Design,Toptal,Intermediate,Australia,50,38,2585,84.5,4.4,34.62,Upwork
+432,Digital Marketing,Fiverr,Intermediate,Europe,83,24,2104,70.62,4.1,50.91,Upwork
+433,Content Writing,Toptal,Expert,Australia,428,85,61687,88.22,4.6,63.42,Upwork
+434,Web Development,Toptal,Beginner,Middle East,23,8,229,68.45,3.4,26.78,Fiverr
+435,App Development,Upwork,Beginner,Australia,10,7,83,69.85,3.8,24.45,PeoplePerHour
+436,Content Writing,Fiverr,Intermediate,Europe,95,21,2341,75.95,4.3,55.52,Upwork
+437,Graphic Design,Upwork,Beginner,Middle East,7,8,87,50.41,4.0,11.0,PeoplePerHour
+438,Web Development,Toptal,Expert,Europe,359,73,44765,86.44,4.4,89.27,Upwork
+439,Digital Marketing,Freelancer,Intermediate,Asia,95,41,3005,83.78,3.8,30.04,Upwork
+440,UI/UX Design,PeoplePerHour,Intermediate,Europe,71,27,2278,74.52,4.3,36.37,Upwork
+441,Graphic Design,Upwork,Expert,Europe,421,138,84794,90.76,4.4,55.97,Upwork
+442,UI/UX Design,Toptal,Intermediate,Europe,80,20,2846,79.87,3.9,38.88,Freelancer
+443,Content Writing,Toptal,Intermediate,Australia,53,48,4274,76.53,4.2,55.19,Upwork
+444,App Development,Toptal,Beginner,Australia,4,17,94,68.17,3.9,34.86,Freelancer
+445,Content Writing,Toptal,Intermediate,North America,45,42,2286,73.92,4.3,49.01,Freelancer
+446,Data Science,Toptal,Beginner,Middle East,14,11,227,53.18,3.2,30.34,PeoplePerHour
+447,Digital Marketing,Fiverr,Beginner,North America,23,8,199,68.22,3.9,12.96,Fiverr
+448,Web Development,Toptal,Beginner,Middle East,20,15,428,64.14,3.6,12.13,Freelancer
+449,Content Writing,PeoplePerHour,Beginner,Asia,23,12,361,62.0,3.2,12.03,PeoplePerHour
+450,Graphic Design,PeoplePerHour,Beginner,North America,14,8,122,61.6,3.4,21.91,Fiverr
+451,Digital Marketing,PeoplePerHour,Intermediate,Asia,89,22,2372,72.31,4.3,50.8,PeoplePerHour
+452,Digital Marketing,Freelancer,Intermediate,North America,72,32,2170,73.36,3.8,38.54,Freelancer
+453,Data Science,Freelancer,Beginner,Australia,10,12,119,63.09,3.3,17.45,Fiverr
+454,UI/UX Design,Freelancer,Expert,North America,306,61,13718,92.62,4.5,77.32,PeoplePerHour
+455,Graphic Design,Freelancer,Intermediate,Australia,71,25,1849,72.77,4.6,46.34,Upwork
+456,SEO,Freelancer,Expert,Australia,495,74,26649,94.82,4.7,67.55,PeoplePerHour
+457,UI/UX Design,Upwork,Expert,Middle East,215,103,27778,94.46,4.6,81.47,Toptal
+458,Data Science,Upwork,Beginner,Europe,11,16,229,74.23,3.5,11.55,Fiverr
+459,Data Science,Freelancer,Intermediate,Asia,59,22,934,86.94,4.5,43.56,Fiverr
+460,Graphic Design,PeoplePerHour,Intermediate,Australia,67,45,2915,78.2,4.1,51.91,Upwork
+461,App Development,Fiverr,Beginner,Middle East,6,6,29,71.7,3.4,14.06,Freelancer
+462,Digital Marketing,Freelancer,Intermediate,Australia,79,20,1444,85.69,4.3,40.36,PeoplePerHour
+463,Graphic Design,Freelancer,Intermediate,Asia,57,37,1970,75.33,3.9,34.54,Freelancer
+464,Web Development,Fiverr,Intermediate,Asia,59,23,1510,71.44,4.2,48.9,PeoplePerHour
+465,Content Writing,PeoplePerHour,Beginner,Europe,23,14,349,58.14,3.5,25.08,PeoplePerHour
+466,App Development,PeoplePerHour,Beginner,Europe,10,5,45,70.24,4.1,10.55,PeoplePerHour
+467,SEO,PeoplePerHour,Beginner,Middle East,2,19,48,66.1,3.5,11.36,Freelancer
+468,Digital Marketing,PeoplePerHour,Expert,Australia,194,108,25810,96.49,4.9,75.58,Toptal
+469,Data Science,Fiverr,Expert,Europe,284,74,20302,85.2,4.5,85.32,Toptal
+470,Graphic Design,Upwork,Intermediate,Middle East,61,41,3307,84.85,4.4,38.5,PeoplePerHour
+471,App Development,PeoplePerHour,Beginner,North America,10,7,77,55.06,3.5,11.28,Fiverr
+472,Graphic Design,Freelancer,Beginner,Europe,15,8,110,62.64,3.1,11.78,Freelancer
+473,UI/UX Design,Upwork,Intermediate,Middle East,44,40,2243,84.0,4.5,57.08,Freelancer
+474,App Development,Freelancer,Intermediate,Asia,79,44,2810,73.06,3.9,33.7,Freelancer
+475,Web Development,Freelancer,Intermediate,Middle East,54,30,1168,72.57,4.1,46.64,Upwork
+476,Web Development,Toptal,Intermediate,North America,38,34,1626,77.48,3.8,40.06,Upwork
+477,Graphic Design,Fiverr,Intermediate,Middle East,98,32,3194,71.75,3.9,53.93,Freelancer
+478,App Development,Toptal,Beginner,Europe,25,19,844,66.19,4.0,18.12,Freelancer
+479,Content Writing,Toptal,Intermediate,Asia,72,38,4482,87.61,3.9,53.97,Upwork
+480,Digital Marketing,Toptal,Intermediate,North America,81,47,5518,85.6,3.8,50.76,Upwork
+481,UI/UX Design,PeoplePerHour,Intermediate,Australia,51,41,1986,72.43,4.3,41.88,Upwork
+482,SEO,PeoplePerHour,Intermediate,Middle East,94,44,4711,76.38,4.0,51.93,PeoplePerHour
+483,Content Writing,Freelancer,Beginner,Asia,25,9,229,54.97,3.4,15.62,Fiverr
+484,Graphic Design,Fiverr,Intermediate,Australia,35,46,1618,75.95,4.4,42.37,Upwork
+485,Content Writing,PeoplePerHour,Intermediate,Australia,46,24,1412,82.49,3.9,39.57,Freelancer
+486,Content Writing,PeoplePerHour,Beginner,Europe,3,12,40,54.36,3.6,12.29,Freelancer
+487,Content Writing,PeoplePerHour,Beginner,Asia,25,8,228,50.56,4.0,24.43,PeoplePerHour
+488,Graphic Design,Freelancer,Intermediate,North America,30,28,721,75.89,3.9,35.44,PeoplePerHour
+489,Web Development,PeoplePerHour,Intermediate,Middle East,99,45,4935,81.08,3.9,32.63,Upwork
+490,Digital Marketing,Fiverr,Beginner,Australia,9,17,140,65.12,3.5,31.59,Fiverr
+491,Web Development,Freelancer,Intermediate,Middle East,34,42,1540,80.16,4.3,50.37,Fiverr
+492,App Development,PeoplePerHour,Beginner,North America,14,19,236,51.43,3.2,10.02,PeoplePerHour
+493,Digital Marketing,PeoplePerHour,Intermediate,Europe,81,47,4696,79.22,4.3,57.95,Freelancer
+494,Content Writing,PeoplePerHour,Beginner,North America,23,9,198,53.78,3.2,18.21,Fiverr
+495,Web Development,PeoplePerHour,Intermediate,Australia,99,29,3329,76.61,3.9,36.2,Upwork
+496,Data Science,Freelancer,Beginner,Asia,15,8,127,68.78,4.1,31.15,Fiverr
+497,SEO,Freelancer,Expert,North America,309,121,38478,89.44,4.9,85.64,Toptal
+498,Graphic Design,Fiverr,Expert,Asia,314,55,15413,96.95,4.5,56.88,Upwork
+499,SEO,Freelancer,Beginner,Australia,11,7,73,71.54,3.2,33.81,Fiverr
+500,Data Science,Freelancer,Expert,Australia,313,145,43750,97.02,4.4,79.68,Upwork
+501,Digital Marketing,Freelancer,Expert,Middle East,382,56,21721,98.43,4.5,58.09,Toptal
+502,App Development,PeoplePerHour,Intermediate,Australia,88,24,2517,80.88,4.2,54.86,PeoplePerHour
+503,Data Science,Freelancer,Expert,Middle East,194,110,22174,97.31,4.8,58.94,Toptal
+504,SEO,Freelancer,Intermediate,Australia,37,42,1665,82.51,4.3,55.9,Upwork
+505,Content Writing,Toptal,Intermediate,Asia,91,21,2823,74.6,4.2,35.15,Upwork
+506,SEO,PeoplePerHour,Intermediate,North America,31,41,1354,71.32,4.3,47.86,Freelancer
+507,Content Writing,Freelancer,Expert,Europe,372,92,33836,88.88,4.3,87.58,Upwork
+508,Web Development,Upwork,Intermediate,Australia,80,35,2912,70.99,4.0,42.56,Upwork
+509,Digital Marketing,Fiverr,Beginner,North America,1,18,18,68.1,4.1,20.76,Fiverr
+510,App Development,Freelancer,Beginner,Asia,10,16,118,52.77,3.0,34.86,Fiverr
+511,App Development,Upwork,Beginner,Europe,13,10,187,68.48,3.8,30.38,PeoplePerHour
+512,Data Science,Freelancer,Beginner,Europe,4,14,45,74.72,3.6,34.67,Freelancer
+513,Web Development,Toptal,Expert,Australia,433,78,40899,97.02,4.5,88.39,Toptal
+514,Digital Marketing,Freelancer,Beginner,Asia,17,10,126,53.43,3.6,14.62,Fiverr
+515,Digital Marketing,Freelancer,Beginner,Middle East,11,10,116,72.63,3.6,18.25,Fiverr
+516,UI/UX Design,Fiverr,Beginner,Asia,14,10,127,66.85,4.0,32.9,Freelancer
+517,Web Development,Toptal,Beginner,Europe,1,17,22,70.53,3.7,11.95,PeoplePerHour
+518,Content Writing,Toptal,Intermediate,Europe,94,35,5884,85.06,4.2,30.43,PeoplePerHour
+519,Content Writing,Toptal,Beginner,Middle East,14,8,155,63.61,3.2,27.28,Fiverr
+520,Content Writing,Toptal,Expert,Asia,228,133,43912,87.18,4.7,58.06,Toptal
+521,SEO,Fiverr,Beginner,Australia,26,15,422,68.37,3.8,31.32,Fiverr
+522,App Development,Fiverr,Beginner,Middle East,3,14,49,65.69,3.2,13.65,PeoplePerHour
+523,Graphic Design,Fiverr,Intermediate,Europe,36,30,1131,84.77,4.2,50.14,Fiverr
+524,App Development,Fiverr,Intermediate,Middle East,89,49,4610,72.38,4.0,37.12,Upwork
+525,UI/UX Design,Upwork,Intermediate,North America,93,47,6554,78.44,4.4,35.4,Upwork
+526,SEO,Upwork,Intermediate,Europe,54,20,1205,80.98,4.0,41.6,Upwork
+527,UI/UX Design,Upwork,Beginner,Middle East,2,13,28,59.93,3.3,30.31,Fiverr
+528,App Development,Fiverr,Intermediate,Middle East,84,37,2861,75.08,3.9,56.3,PeoplePerHour
+529,Content Writing,Fiverr,Beginner,Asia,4,17,55,73.8,3.9,24.94,PeoplePerHour
+530,SEO,Freelancer,Intermediate,Middle East,48,42,1904,71.57,4.2,50.74,Upwork
+531,UI/UX Design,PeoplePerHour,Beginner,Asia,19,14,284,64.22,3.9,30.3,Fiverr
+532,SEO,Fiverr,Beginner,Australia,21,8,184,65.03,3.4,23.61,Fiverr
+533,Web Development,Upwork,Beginner,Europe,29,12,401,61.61,3.7,22.01,Freelancer
+534,App Development,Fiverr,Intermediate,Asia,74,45,3480,76.85,3.9,45.94,Upwork
+535,Digital Marketing,Upwork,Expert,Australia,368,82,38111,93.66,4.8,78.34,Upwork
+536,UI/UX Design,Fiverr,Beginner,Middle East,17,11,194,70.98,3.7,13.83,Freelancer
+537,Digital Marketing,Fiverr,Expert,North America,143,83,11051,94.08,4.3,86.41,Toptal
+538,Graphic Design,PeoplePerHour,Beginner,North America,20,10,191,71.74,3.1,29.42,PeoplePerHour
+539,UI/UX Design,Freelancer,Beginner,Middle East,9,9,67,65.88,3.2,15.29,Fiverr
+540,Graphic Design,Fiverr,Intermediate,North America,43,42,1829,74.77,4.4,35.79,Upwork
+541,App Development,Fiverr,Beginner,North America,19,18,370,62.06,3.1,14.36,Freelancer
+542,Web Development,Toptal,Intermediate,North America,41,21,1355,83.72,4.3,35.76,Freelancer
+543,SEO,Toptal,Intermediate,Europe,82,30,3521,83.1,4.5,37.72,PeoplePerHour
+544,Content Writing,Fiverr,Beginner,Middle East,18,16,313,51.74,4.1,19.7,Fiverr
+545,Data Science,PeoplePerHour,Intermediate,Australia,91,29,2421,70.22,4.2,52.22,Freelancer
+546,UI/UX Design,PeoplePerHour,Intermediate,Middle East,68,44,3735,78.7,4.1,32.25,Upwork
+547,UI/UX Design,Fiverr,Beginner,Asia,10,8,65,51.55,3.7,12.98,Fiverr
+548,Data Science,PeoplePerHour,Intermediate,Asia,31,40,1406,74.72,4.1,31.2,Freelancer
+549,Data Science,Fiverr,Beginner,Middle East,12,18,221,55.78,3.5,34.83,PeoplePerHour
+550,Web Development,PeoplePerHour,Intermediate,Australia,48,29,1328,82.33,4.0,36.04,Upwork
+551,Digital Marketing,Fiverr,Beginner,Europe,16,13,237,65.26,3.7,16.24,Fiverr
+552,Graphic Design,Fiverr,Intermediate,Australia,57,21,1146,79.59,4.5,50.85,Upwork
+553,App Development,Toptal,Beginner,Australia,15,13,249,72.0,3.8,32.48,Freelancer
+554,App Development,Fiverr,Intermediate,Australia,44,22,1013,73.31,4.4,44.22,Upwork
+555,Content Writing,PeoplePerHour,Intermediate,Middle East,69,32,2757,73.71,4.6,40.26,Fiverr
+556,SEO,PeoplePerHour,Beginner,Australia,26,16,533,70.42,4.1,12.17,Freelancer
+557,Data Science,Toptal,Expert,Middle East,465,147,86095,87.62,4.6,72.08,PeoplePerHour
+558,Data Science,Toptal,Intermediate,Asia,80,27,3093,73.69,4.4,52.16,Upwork
+559,Graphic Design,Fiverr,Beginner,Australia,18,19,359,51.17,3.4,20.13,Fiverr
+560,Web Development,PeoplePerHour,Expert,North America,162,84,12773,94.15,4.5,75.76,Toptal
+561,App Development,Toptal,Beginner,Australia,5,8,70,57.23,3.4,26.59,Fiverr
+562,UI/UX Design,Freelancer,Intermediate,Europe,91,36,2953,81.97,4.1,51.03,Freelancer
+563,App Development,Upwork,Intermediate,North America,84,30,3753,86.38,4.4,47.46,PeoplePerHour
+564,Digital Marketing,Toptal,Intermediate,North America,78,41,4261,72.0,3.8,51.81,PeoplePerHour
+565,Data Science,PeoplePerHour,Beginner,Australia,21,9,182,57.27,3.6,31.45,Fiverr
+566,Data Science,Toptal,Beginner,Australia,13,7,154,55.04,3.0,11.88,Fiverr
+567,SEO,Fiverr,Intermediate,Asia,98,32,3163,78.1,4.0,40.56,PeoplePerHour
+568,Web Development,Toptal,Expert,Middle East,312,79,35706,86.11,4.3,55.68,Toptal
+569,UI/UX Design,Freelancer,Beginner,Australia,1,6,6,52.8,3.7,24.21,Freelancer
+570,Digital Marketing,Fiverr,Intermediate,Asia,87,20,1427,78.77,4.6,31.72,Fiverr
+571,Data Science,Upwork,Expert,Middle East,297,67,29186,98.33,4.9,79.82,Upwork
+572,Graphic Design,Upwork,Intermediate,Asia,84,32,3791,71.34,3.9,56.09,Freelancer
+573,Data Science,Freelancer,Beginner,Asia,9,11,77,50.15,4.0,33.71,Fiverr
+574,App Development,Freelancer,Intermediate,Asia,76,46,3608,79.61,4.4,52.46,Upwork
+575,Data Science,Freelancer,Beginner,Australia,13,12,115,51.39,3.2,11.44,PeoplePerHour
+576,Digital Marketing,Freelancer,Beginner,Middle East,10,6,46,74.76,3.7,19.27,Freelancer
+577,Web Development,Upwork,Beginner,Australia,15,13,237,50.81,3.4,22.85,Freelancer
+578,Digital Marketing,Upwork,Beginner,Middle East,10,5,63,56.52,3.0,26.21,Freelancer
+579,Data Science,Freelancer,Intermediate,North America,78,26,1731,80.25,4.5,47.49,PeoplePerHour
+580,App Development,Toptal,Intermediate,Asia,80,46,6550,87.25,4.0,40.44,PeoplePerHour
+581,Web Development,Toptal,Beginner,North America,22,18,670,56.67,3.1,15.76,Fiverr
+582,Web Development,Upwork,Intermediate,Australia,34,29,1425,82.8,3.8,52.92,Freelancer
+583,SEO,Toptal,Expert,Australia,417,120,60281,85.04,4.9,68.33,Toptal
+584,App Development,PeoplePerHour,Intermediate,Europe,44,31,1280,70.55,4.5,43.81,Upwork
+585,App Development,Freelancer,Beginner,Australia,16,17,265,55.5,3.3,31.94,Fiverr
+586,Digital Marketing,Freelancer,Intermediate,Europe,50,28,1129,77.04,4.6,58.64,PeoplePerHour
+587,UI/UX Design,Freelancer,Beginner,Australia,8,13,81,52.29,3.9,10.31,Freelancer
+588,Web Development,Freelancer,Intermediate,Europe,81,44,2741,74.07,3.9,55.99,Freelancer
+589,Graphic Design,Freelancer,Expert,Australia,168,137,21623,94.7,5.0,62.88,Upwork
+590,UI/UX Design,Fiverr,Beginner,Middle East,3,7,21,56.52,3.6,28.06,Fiverr
+591,Digital Marketing,Fiverr,Intermediate,North America,95,32,2974,86.73,3.9,49.57,Upwork
+592,Digital Marketing,Upwork,Intermediate,Middle East,99,42,4408,75.43,4.5,48.85,Freelancer
+593,UI/UX Design,PeoplePerHour,Expert,Asia,213,71,16202,92.4,4.3,77.36,Toptal
+594,SEO,Fiverr,Beginner,North America,18,16,290,55.51,3.1,24.63,Fiverr
+595,Content Writing,Upwork,Beginner,Middle East,28,11,338,71.7,4.0,25.65,Fiverr
+596,Graphic Design,Fiverr,Beginner,Europe,21,19,391,53.34,3.5,30.53,PeoplePerHour
+597,UI/UX Design,Freelancer,Intermediate,Middle East,80,41,3134,77.86,4.2,53.67,Freelancer
+598,Data Science,Fiverr,Beginner,Asia,7,9,66,74.36,4.2,11.63,PeoplePerHour
+599,Web Development,Freelancer,Intermediate,Australia,30,26,793,86.41,4.2,31.2,Upwork
+600,Digital Marketing,PeoplePerHour,Intermediate,Middle East,31,28,915,78.35,4.4,58.41,Upwork
+601,Content Writing,Upwork,Beginner,Asia,10,7,83,66.55,4.0,28.74,Freelancer
+602,App Development,PeoplePerHour,Beginner,North America,16,5,86,64.94,4.0,32.27,Fiverr
+603,Content Writing,Fiverr,Intermediate,Europe,91,45,4177,77.58,4.5,56.31,Upwork
+604,UI/UX Design,PeoplePerHour,Beginner,Middle East,20,12,272,62.85,3.7,25.8,Freelancer
+605,Data Science,Fiverr,Expert,Australia,464,133,49801,87.58,4.3,75.57,PeoplePerHour
+606,Digital Marketing,PeoplePerHour,Beginner,Asia,27,13,398,56.86,3.0,28.38,Freelancer
+607,SEO,PeoplePerHour,Intermediate,Europe,56,23,1177,82.49,4.0,52.78,Freelancer
+608,App Development,Toptal,Beginner,Middle East,6,7,71,64.47,3.7,29.54,Freelancer
+609,Digital Marketing,PeoplePerHour,Intermediate,Australia,94,20,1792,75.65,4.6,31.0,Freelancer
+610,Data Science,Freelancer,Beginner,Australia,26,17,353,62.09,3.0,33.03,PeoplePerHour
+611,UI/UX Design,Freelancer,Intermediate,Asia,40,21,654,84.99,4.2,57.35,Fiverr
+612,Graphic Design,Fiverr,Expert,Asia,314,99,27314,96.66,4.6,64.06,PeoplePerHour
+613,UI/UX Design,Fiverr,Expert,Australia,216,69,13733,98.24,4.8,65.56,Toptal
+614,Data Science,Toptal,Beginner,Asia,19,14,350,69.89,3.2,13.26,Freelancer
+615,Content Writing,Toptal,Beginner,Australia,21,8,223,54.12,3.1,19.15,Fiverr
+616,Digital Marketing,PeoplePerHour,Beginner,Middle East,16,5,76,62.76,3.2,20.62,Fiverr
+617,UI/UX Design,Freelancer,Intermediate,Europe,87,26,2369,74.39,4.4,33.21,PeoplePerHour
+618,UI/UX Design,Toptal,Intermediate,Australia,34,22,1290,83.72,4.5,58.22,Upwork
+619,Web Development,Upwork,Beginner,Australia,9,6,65,56.79,3.0,14.06,Fiverr
+620,App Development,PeoplePerHour,Intermediate,Australia,86,37,4016,71.72,4.5,58.06,Fiverr
+621,App Development,PeoplePerHour,Intermediate,Europe,87,39,3999,70.13,4.4,32.3,Freelancer
+622,Digital Marketing,PeoplePerHour,Beginner,Europe,5,16,80,53.39,4.2,34.11,Fiverr
+623,Data Science,Fiverr,Beginner,North America,25,14,352,56.52,3.1,19.99,Fiverr
+624,Graphic Design,PeoplePerHour,Expert,North America,492,104,62735,85.26,4.4,78.03,Upwork
+625,UI/UX Design,Fiverr,Beginner,Middle East,10,14,147,67.71,3.9,14.35,Fiverr
+626,SEO,Freelancer,Expert,Europe,225,106,24157,97.03,4.5,68.66,PeoplePerHour
+627,Digital Marketing,Fiverr,Beginner,Europe,18,14,225,53.61,3.1,10.42,PeoplePerHour
+628,App Development,Freelancer,Intermediate,Australia,37,49,1738,85.88,4.6,35.77,PeoplePerHour
+629,Graphic Design,Freelancer,Beginner,Europe,19,15,250,62.95,3.0,20.57,Freelancer
+630,Graphic Design,Upwork,Beginner,Europe,8,16,150,55.92,3.8,30.75,Fiverr
+631,Content Writing,Toptal,Intermediate,Asia,47,30,2098,73.68,4.3,40.76,Fiverr
+632,Web Development,Upwork,Intermediate,Asia,75,25,2553,86.28,3.8,47.82,PeoplePerHour
+633,Web Development,PeoplePerHour,Beginner,Europe,12,11,121,65.79,3.7,13.23,Fiverr
+634,Content Writing,PeoplePerHour,Intermediate,Middle East,38,42,1698,72.96,4.1,57.8,PeoplePerHour
+635,Data Science,Freelancer,Beginner,North America,23,10,180,57.14,3.7,12.74,PeoplePerHour
+636,Content Writing,Freelancer,Beginner,Australia,1,9,7,66.84,3.7,32.31,Fiverr
+637,Content Writing,Freelancer,Intermediate,North America,87,42,2939,73.82,4.0,38.44,Freelancer
+638,Graphic Design,Fiverr,Beginner,North America,24,6,124,50.18,3.8,30.64,Fiverr
+639,Data Science,Upwork,Beginner,Middle East,22,7,192,57.72,3.4,29.24,PeoplePerHour
+640,App Development,Freelancer,Intermediate,Australia,57,23,1333,86.16,4.5,32.62,Fiverr
+641,Digital Marketing,Fiverr,Beginner,Middle East,21,13,281,73.81,3.1,13.75,Freelancer
+642,Data Science,PeoplePerHour,Expert,Australia,110,80,10322,87.0,4.3,74.84,PeoplePerHour
+643,Content Writing,Fiverr,Beginner,Middle East,29,9,288,67.84,4.0,26.68,Fiverr
+644,App Development,Upwork,Beginner,Asia,19,5,130,71.5,3.3,25.19,Fiverr
+645,Data Science,PeoplePerHour,Intermediate,Middle East,76,44,4024,72.15,4.3,58.03,Upwork
+646,Web Development,Fiverr,Intermediate,Europe,68,39,2596,87.34,4.5,52.94,Upwork
+647,UI/UX Design,Fiverr,Beginner,Europe,28,17,425,58.9,3.9,15.84,Freelancer
+648,Web Development,Fiverr,Expert,Asia,362,67,20538,90.85,4.3,65.12,Toptal
+649,Content Writing,PeoplePerHour,Beginner,Asia,25,5,139,54.79,3.6,19.04,Fiverr
+650,Data Science,Freelancer,Expert,Middle East,250,131,34598,89.74,4.3,74.4,Upwork
+651,Data Science,Upwork,Expert,North America,183,83,21944,92.8,5.0,82.06,Toptal
+652,Content Writing,PeoplePerHour,Intermediate,Asia,36,35,1356,75.82,4.2,46.55,Upwork
+653,App Development,Freelancer,Beginner,Asia,6,13,56,61.44,3.9,15.15,Freelancer
+654,Graphic Design,Toptal,Expert,Asia,356,104,62606,98.23,4.9,75.42,Toptal
+655,App Development,Fiverr,Intermediate,North America,46,48,2281,79.35,4.0,33.71,Upwork
+656,Graphic Design,Upwork,Beginner,Australia,14,6,98,56.74,3.8,26.47,PeoplePerHour
+657,App Development,Freelancer,Beginner,Australia,11,7,63,74.99,4.0,29.67,Freelancer
+658,Digital Marketing,Freelancer,Beginner,Middle East,11,6,69,51.94,3.0,12.56,Fiverr
+659,SEO,Freelancer,Expert,North America,293,77,20404,86.52,4.9,82.41,Toptal
+660,Data Science,Fiverr,Intermediate,North America,92,30,2958,82.11,3.9,51.74,Freelancer
+661,Web Development,PeoplePerHour,Intermediate,North America,50,35,1736,72.79,4.0,37.47,Upwork
+662,Data Science,Upwork,Beginner,North America,21,9,278,53.55,3.1,25.65,Fiverr
+663,App Development,Freelancer,Expert,Australia,357,115,35316,95.12,4.7,72.47,Toptal
+664,Data Science,Upwork,Beginner,North America,6,12,112,56.42,3.1,12.52,Fiverr
+665,SEO,Freelancer,Intermediate,Asia,73,37,2814,71.69,4.6,48.33,Upwork
+666,Graphic Design,Fiverr,Beginner,Middle East,28,14,452,62.09,3.4,29.72,Freelancer
+667,Content Writing,Toptal,Beginner,Middle East,17,5,141,56.7,3.6,24.14,Fiverr
+668,SEO,Toptal,Expert,Australia,152,127,29865,86.7,5.0,82.32,Toptal
+669,Digital Marketing,PeoplePerHour,Intermediate,Europe,49,45,2586,72.86,4.1,42.58,Upwork
+670,SEO,Fiverr,Intermediate,Europe,77,28,1803,77.47,3.9,35.63,Upwork
+671,Web Development,Freelancer,Expert,North America,290,123,38404,90.44,4.3,87.12,Upwork
+672,UI/UX Design,Fiverr,Intermediate,North America,77,24,1950,79.02,4.6,32.92,Upwork
+673,Data Science,Fiverr,Expert,Europe,324,142,47973,96.7,5.0,82.13,Upwork
+674,Data Science,Toptal,Intermediate,Middle East,56,38,2684,71.12,4.1,43.33,Upwork
+675,UI/UX Design,Upwork,Beginner,Asia,23,12,413,59.74,4.1,17.99,PeoplePerHour
+676,Digital Marketing,Fiverr,Beginner,North America,7,12,79,62.13,3.9,19.56,Fiverr
+677,UI/UX Design,Fiverr,Intermediate,Australia,62,36,2618,79.44,4.3,38.08,Upwork
+678,Content Writing,PeoplePerHour,Intermediate,Middle East,39,24,999,82.33,4.4,40.8,Upwork
+679,UI/UX Design,Fiverr,Intermediate,Asia,40,22,893,78.4,3.8,31.13,PeoplePerHour
+680,SEO,PeoplePerHour,Beginner,Asia,22,12,307,61.52,3.3,16.19,Freelancer
+681,Graphic Design,Toptal,Expert,Middle East,324,124,51798,88.76,5.0,61.14,Toptal
+682,SEO,Fiverr,Intermediate,Europe,84,27,2385,73.76,4.5,57.18,Freelancer
+683,App Development,Toptal,Expert,Asia,269,69,24604,94.3,4.5,87.74,PeoplePerHour
+684,Content Writing,PeoplePerHour,Intermediate,Middle East,83,35,3143,80.81,4.2,30.84,Upwork
+685,Data Science,Freelancer,Expert,Middle East,481,135,57107,94.08,4.8,77.18,Toptal
+686,Data Science,Freelancer,Beginner,Australia,29,14,301,67.11,4.1,15.09,PeoplePerHour
+687,Graphic Design,PeoplePerHour,Beginner,Australia,12,14,213,55.13,3.2,13.14,Fiverr
+688,UI/UX Design,Upwork,Intermediate,Europe,72,31,3168,72.47,4.1,47.6,Upwork
+689,UI/UX Design,Upwork,Beginner,Europe,22,8,239,68.37,3.3,22.27,Fiverr
+690,Digital Marketing,PeoplePerHour,Beginner,Europe,29,15,389,63.24,3.3,10.53,Freelancer
+691,SEO,PeoplePerHour,Intermediate,North America,62,41,2718,71.14,4.2,55.23,Fiverr
+692,Data Science,Upwork,Intermediate,North America,63,25,2036,87.67,4.4,56.5,Fiverr
+693,UI/UX Design,Fiverr,Expert,North America,417,108,47693,98.08,4.8,78.03,PeoplePerHour
+694,Graphic Design,Upwork,Intermediate,Europe,46,23,1365,72.11,4.2,33.81,Freelancer
+695,Graphic Design,Freelancer,Expert,Europe,270,101,23667,90.94,4.8,76.13,Toptal
+696,Web Development,Upwork,Expert,Middle East,410,73,32373,85.36,4.5,82.32,Toptal
+697,App Development,Freelancer,Beginner,North America,4,19,56,69.29,4.1,31.36,Freelancer
+698,UI/UX Design,Upwork,Expert,North America,227,80,25848,93.83,4.8,62.33,Upwork
+699,Digital Marketing,Freelancer,Intermediate,Middle East,68,35,2026,71.2,4.6,30.74,PeoplePerHour
+700,Content Writing,PeoplePerHour,Intermediate,North America,99,43,5409,70.16,3.9,37.51,Freelancer
+701,SEO,Fiverr,Intermediate,Europe,86,25,2200,87.41,4.0,44.84,Upwork
+702,Graphic Design,Fiverr,Intermediate,North America,94,20,2040,79.39,4.3,30.25,PeoplePerHour
+703,Graphic Design,Upwork,Beginner,Middle East,5,8,55,72.04,3.7,25.2,Fiverr
+704,Digital Marketing,Toptal,Expert,Middle East,217,126,34098,90.41,4.6,74.67,Toptal
+705,Digital Marketing,Upwork,Beginner,Australia,28,17,711,73.14,3.6,26.55,PeoplePerHour
+706,App Development,Fiverr,Intermediate,Asia,42,46,1778,70.88,4.0,53.72,Freelancer
+707,SEO,Freelancer,Expert,North America,290,97,25656,86.65,4.5,87.23,Upwork
+708,Web Development,Toptal,Beginner,Asia,2,13,36,52.92,3.2,23.42,PeoplePerHour
+709,SEO,Freelancer,Expert,Middle East,233,86,17476,94.42,4.7,78.2,Upwork
+710,UI/UX Design,Freelancer,Beginner,Middle East,22,10,164,69.49,3.9,34.32,Fiverr
+711,Digital Marketing,Fiverr,Intermediate,North America,81,23,1830,79.89,4.5,58.44,Upwork
+712,SEO,PeoplePerHour,Beginner,Australia,6,6,39,55.67,3.7,27.44,Fiverr
+713,Content Writing,Toptal,Intermediate,Asia,44,37,2361,85.57,4.1,35.35,Upwork
+714,App Development,Fiverr,Intermediate,Asia,30,21,522,84.55,4.1,53.88,Upwork
+715,Digital Marketing,Toptal,Beginner,Asia,14,12,262,71.83,3.0,30.77,Freelancer
+716,Content Writing,Fiverr,Beginner,Asia,11,5,52,71.61,3.4,27.35,Fiverr
+717,Digital Marketing,PeoplePerHour,Intermediate,Australia,88,29,2787,84.45,4.1,38.51,Upwork
+718,App Development,Freelancer,Beginner,Middle East,10,14,116,57.37,3.7,28.63,Fiverr
+719,App Development,Upwork,Expert,Australia,455,102,53534,88.18,4.5,72.44,Toptal
+720,App Development,Freelancer,Beginner,North America,15,18,274,55.77,3.3,29.31,Fiverr
+721,Content Writing,PeoplePerHour,Intermediate,Europe,91,41,3290,70.31,4.2,55.73,Freelancer
+722,Graphic Design,Upwork,Intermediate,Australia,33,24,882,82.76,3.9,56.66,Freelancer
+723,App Development,Freelancer,Expert,North America,420,59,24308,97.35,4.6,81.17,PeoplePerHour
+724,App Development,Upwork,Intermediate,Australia,35,44,1729,80.3,4.6,38.61,Upwork
+725,Data Science,PeoplePerHour,Beginner,Asia,29,18,525,63.99,3.6,25.27,Fiverr
+726,Content Writing,Toptal,Expert,Australia,406,129,64569,89.02,4.8,70.87,PeoplePerHour
+727,App Development,Upwork,Intermediate,Asia,33,34,1669,74.94,4.1,53.35,Fiverr
+728,Web Development,Fiverr,Intermediate,Europe,94,41,4622,71.92,4.4,37.79,Upwork
+729,Content Writing,Freelancer,Beginner,Europe,14,17,239,52.76,3.3,21.61,Fiverr
+730,SEO,Upwork,Intermediate,Middle East,88,32,4111,73.23,3.9,31.64,Freelancer
+731,App Development,PeoplePerHour,Beginner,Australia,26,10,340,71.49,3.9,22.06,Freelancer
+732,Data Science,Fiverr,Expert,Europe,205,81,15858,86.74,5.0,65.15,PeoplePerHour
+733,Digital Marketing,Fiverr,Expert,Europe,265,68,15619,93.67,4.4,88.88,PeoplePerHour
+734,App Development,Fiverr,Beginner,Asia,19,18,390,70.94,3.4,22.69,Fiverr
+735,SEO,Upwork,Intermediate,North America,99,36,4881,75.89,4.3,38.26,Fiverr
+736,App Development,Upwork,Expert,Europe,268,91,27294,87.81,4.8,66.02,Toptal
+737,Content Writing,Freelancer,Intermediate,Middle East,88,41,2942,77.82,4.0,35.73,PeoplePerHour
+738,Web Development,Upwork,Beginner,Australia,10,7,90,50.12,4.1,12.66,PeoplePerHour
+739,Graphic Design,PeoplePerHour,Intermediate,Middle East,49,37,1598,76.9,4.2,56.89,PeoplePerHour
+740,UI/UX Design,Fiverr,Intermediate,Middle East,37,38,1575,81.58,4.0,31.57,Upwork
+741,Graphic Design,Upwork,Intermediate,Middle East,66,31,2931,71.05,4.5,49.45,Upwork
+742,Digital Marketing,Freelancer,Intermediate,Australia,81,35,2703,80.19,4.3,31.19,Freelancer
+743,Content Writing,Fiverr,Beginner,Middle East,28,11,316,53.97,3.1,21.14,Fiverr
+744,App Development,Fiverr,Expert,Middle East,300,107,35480,97.14,4.8,56.64,Upwork
+745,Data Science,PeoplePerHour,Intermediate,Europe,72,36,2897,78.04,3.8,54.58,Upwork
+746,Content Writing,Upwork,Intermediate,North America,80,36,3626,75.74,4.6,57.99,PeoplePerHour
+747,SEO,Upwork,Expert,Australia,163,95,22132,85.85,4.6,74.13,Toptal
+748,Web Development,Toptal,Expert,Asia,165,132,32311,92.12,4.8,67.34,Toptal
+749,Content Writing,PeoplePerHour,Intermediate,Middle East,90,39,3984,74.33,4.0,32.5,Fiverr
+750,Web Development,Fiverr,Expert,Asia,318,114,34616,94.26,4.6,67.9,Upwork
+751,SEO,Freelancer,Expert,Australia,119,79,9168,88.48,4.3,60.84,Upwork
+752,Graphic Design,PeoplePerHour,Beginner,Middle East,27,16,562,58.91,3.9,23.77,PeoplePerHour
+753,Web Development,PeoplePerHour,Intermediate,Middle East,72,34,3025,83.19,4.3,30.09,Upwork
+754,Digital Marketing,Toptal,Intermediate,Middle East,41,31,1728,86.51,4.6,34.61,PeoplePerHour
+755,Content Writing,Upwork,Intermediate,Asia,79,49,4438,86.79,4.1,51.89,Upwork
+756,Web Development,Freelancer,Expert,Middle East,246,148,29450,91.77,4.6,59.19,PeoplePerHour
+757,Web Development,Fiverr,Expert,Europe,271,96,24851,91.11,4.7,70.75,Toptal
+758,App Development,Freelancer,Expert,Asia,122,121,13678,93.72,4.4,72.63,Toptal
+759,UI/UX Design,Upwork,Intermediate,Asia,93,26,2537,83.77,4.1,44.53,Freelancer
+760,UI/UX Design,Freelancer,Intermediate,Europe,56,28,1330,71.64,4.5,50.68,Upwork
+761,SEO,PeoplePerHour,Expert,Europe,393,96,49737,88.86,5.0,66.25,PeoplePerHour
+762,Data Science,Toptal,Beginner,Europe,10,13,164,63.2,4.2,28.1,Fiverr
+763,Graphic Design,PeoplePerHour,Intermediate,Australia,38,23,958,70.19,4.4,33.4,PeoplePerHour
+764,Data Science,Freelancer,Intermediate,Asia,51,35,1581,75.01,4.1,58.35,Upwork
+765,Data Science,Fiverr,Expert,Middle East,386,58,24847,94.37,4.4,88.1,Toptal
+766,Digital Marketing,Fiverr,Expert,North America,475,64,32292,97.48,4.7,57.7,Toptal
+767,Digital Marketing,PeoplePerHour,Expert,North America,489,64,36204,89.4,4.7,80.55,Toptal
+768,SEO,Freelancer,Intermediate,North America,85,40,3449,72.38,4.4,38.28,Fiverr
+769,Graphic Design,Freelancer,Expert,Europe,379,132,45051,91.66,5.0,81.97,Toptal
+770,Web Development,Toptal,Intermediate,Middle East,97,46,6698,74.11,4.5,47.78,Upwork
+771,App Development,Freelancer,Beginner,Europe,1,10,9,54.41,4.0,23.54,Fiverr
+772,UI/UX Design,Fiverr,Intermediate,Europe,39,26,989,71.49,4.5,38.8,Freelancer
+773,Graphic Design,Toptal,Expert,Europe,147,72,13382,86.0,4.9,82.36,Toptal
+774,Web Development,Toptal,Beginner,Asia,14,19,456,60.97,3.6,34.2,Fiverr
+775,App Development,Toptal,Intermediate,Europe,62,30,2760,77.96,3.8,46.32,Upwork
+776,Graphic Design,Fiverr,Expert,Europe,305,73,18231,97.68,4.4,73.62,Toptal
+777,Graphic Design,Fiverr,Beginner,Australia,25,17,433,72.86,3.3,32.6,Fiverr
+778,Digital Marketing,Fiverr,Intermediate,Middle East,40,28,1229,75.86,4.5,42.26,Upwork
+779,Content Writing,Freelancer,Beginner,Europe,26,9,242,74.1,3.8,10.59,Fiverr
+780,Data Science,PeoplePerHour,Beginner,Asia,15,5,83,66.48,3.1,12.61,PeoplePerHour
+781,Web Development,Upwork,Intermediate,Asia,85,34,3746,85.16,4.4,32.34,Upwork
+782,UI/UX Design,Fiverr,Expert,Asia,415,68,25882,89.89,5.0,83.06,Upwork
+783,Content Writing,Upwork,Intermediate,Australia,79,39,4753,84.99,4.0,53.68,Upwork
+784,SEO,Upwork,Beginner,Australia,24,10,368,74.73,3.0,26.37,Fiverr
+785,Data Science,Toptal,Intermediate,Asia,90,47,5675,73.74,4.5,52.28,Freelancer
+786,Digital Marketing,Upwork,Beginner,North America,29,9,360,58.81,3.3,11.24,Fiverr
+787,SEO,Freelancer,Expert,Australia,409,103,39727,89.9,4.6,59.49,Toptal
+788,Content Writing,Freelancer,Expert,North America,401,86,34271,85.59,4.6,74.06,Toptal
+789,App Development,Upwork,Expert,Europe,255,112,35244,91.35,4.7,84.74,Toptal
+790,Content Writing,Upwork,Intermediate,Middle East,45,35,1882,82.49,4.2,38.94,Freelancer
+791,Web Development,Freelancer,Beginner,Middle East,7,7,45,52.23,3.5,14.37,PeoplePerHour
+792,App Development,Fiverr,Beginner,Asia,16,18,251,50.61,3.4,28.05,Fiverr
+793,Data Science,Toptal,Intermediate,North America,35,36,1866,82.41,4.0,48.78,Upwork
+794,Data Science,PeoplePerHour,Intermediate,North America,32,23,792,87.47,3.9,47.91,Freelancer
+795,Digital Marketing,Upwork,Expert,Middle East,437,101,60046,97.1,4.5,61.75,Toptal
+796,SEO,PeoplePerHour,Beginner,Australia,20,9,210,61.73,3.4,12.52,Fiverr
+797,UI/UX Design,Fiverr,Beginner,Middle East,27,14,344,50.58,4.1,15.27,Fiverr
+798,Content Writing,PeoplePerHour,Intermediate,Australia,43,36,1880,83.56,4.6,53.16,PeoplePerHour
+799,Digital Marketing,PeoplePerHour,Expert,Middle East,140,75,10583,91.42,4.8,72.4,Toptal
+800,Graphic Design,Upwork,Expert,North America,377,95,44390,90.14,4.9,67.89,Toptal
+801,Web Development,Toptal,Intermediate,Asia,58,20,1878,76.05,4.0,30.6,Freelancer
+802,Digital Marketing,Fiverr,Beginner,Asia,13,19,246,61.17,3.4,13.46,Fiverr
+803,UI/UX Design,PeoplePerHour,Intermediate,Asia,98,43,4993,87.24,4.5,58.0,PeoplePerHour
+804,SEO,Toptal,Expert,Middle East,196,56,18656,96.9,4.4,78.41,Upwork
+805,Web Development,Upwork,Beginner,Europe,26,14,413,67.04,3.3,32.09,Freelancer
+806,UI/UX Design,PeoplePerHour,Intermediate,Europe,91,42,3909,76.08,4.2,52.45,PeoplePerHour
+807,App Development,Upwork,Intermediate,Europe,32,33,1247,83.02,4.0,55.38,Freelancer
+808,Content Writing,Freelancer,Expert,North America,184,82,11905,96.05,4.5,69.16,Toptal
+809,App Development,Freelancer,Intermediate,Europe,99,28,2100,78.26,4.0,58.25,Freelancer
+810,App Development,Fiverr,Intermediate,Asia,56,24,1432,79.14,4.2,54.32,PeoplePerHour
+811,UI/UX Design,Upwork,Beginner,Middle East,11,16,216,73.0,3.1,30.52,Fiverr
+812,Digital Marketing,Upwork,Intermediate,Australia,72,46,3446,86.5,4.4,50.15,Upwork
+813,Web Development,Freelancer,Intermediate,Asia,37,32,1254,74.0,4.5,48.25,Freelancer
+814,Content Writing,Freelancer,Expert,Asia,420,131,45181,98.86,4.4,55.41,PeoplePerHour
+815,UI/UX Design,Freelancer,Beginner,Middle East,1,19,19,72.86,4.0,31.19,Freelancer
+816,Web Development,Freelancer,Beginner,Asia,22,10,235,56.13,3.5,18.01,Freelancer
+817,Web Development,PeoplePerHour,Expert,Middle East,268,61,15433,95.21,4.5,78.84,Toptal
+818,App Development,Fiverr,Beginner,North America,13,8,85,65.08,3.4,34.59,Freelancer
+819,Data Science,Fiverr,Intermediate,North America,39,41,1384,78.1,4.1,43.15,Upwork
+820,UI/UX Design,Upwork,Intermediate,Australia,81,36,4264,80.65,3.9,34.42,Upwork
+821,Graphic Design,Upwork,Expert,Australia,194,126,35309,91.68,4.7,56.34,Upwork
+822,Web Development,Upwork,Intermediate,North America,95,35,4015,85.04,4.1,52.95,Upwork
+823,UI/UX Design,Freelancer,Expert,Australia,109,75,8645,95.49,5.0,57.57,Toptal
+824,SEO,Toptal,Intermediate,North America,59,48,4822,83.83,4.4,39.35,Upwork
+825,App Development,Toptal,Expert,North America,391,52,35347,93.15,4.4,71.17,PeoplePerHour
+826,Web Development,Toptal,Intermediate,Middle East,43,24,1535,82.51,4.4,40.21,Upwork
+827,SEO,Upwork,Beginner,Australia,22,18,441,64.55,3.1,13.61,Freelancer
+828,Content Writing,PeoplePerHour,Beginner,Australia,1,7,6,50.13,3.9,32.58,Fiverr
+829,Graphic Design,Upwork,Expert,North America,363,109,59144,87.52,5.0,68.48,Toptal
+830,Content Writing,PeoplePerHour,Intermediate,North America,43,47,2658,72.93,4.3,34.0,PeoplePerHour
+831,App Development,Upwork,Intermediate,Australia,90,31,3087,75.45,4.3,34.75,Freelancer
+832,Digital Marketing,Upwork,Intermediate,Asia,47,48,2805,86.05,4.0,48.42,Upwork
+833,Digital Marketing,PeoplePerHour,Intermediate,Asia,61,37,2452,84.18,4.5,49.44,Upwork
+834,Data Science,Upwork,Beginner,Middle East,3,14,54,50.64,3.4,30.08,PeoplePerHour
+835,App Development,Toptal,Expert,Australia,139,96,21448,89.11,4.6,84.84,Upwork
+836,Graphic Design,Freelancer,Beginner,Asia,10,8,62,66.31,3.9,10.02,PeoplePerHour
+837,Digital Marketing,Upwork,Beginner,Middle East,10,13,192,57.88,3.1,12.67,Freelancer
+838,Digital Marketing,Freelancer,Beginner,Asia,17,11,174,65.38,3.6,21.49,Fiverr
+839,App Development,Upwork,Intermediate,North America,92,30,3518,76.38,4.1,42.36,PeoplePerHour
+840,Data Science,Toptal,Expert,Middle East,220,93,24991,90.49,4.6,59.39,PeoplePerHour
+841,Content Writing,Upwork,Beginner,Asia,14,18,351,60.28,3.3,28.25,Fiverr
+842,Content Writing,Freelancer,Expert,Europe,400,56,18512,85.19,4.5,79.43,Upwork
+843,Graphic Design,PeoplePerHour,Intermediate,Middle East,85,27,2368,81.29,4.1,59.19,Upwork
+844,SEO,Upwork,Beginner,North America,9,11,125,58.22,3.7,31.78,Fiverr
+845,Data Science,Toptal,Beginner,Europe,26,15,517,63.74,4.1,12.62,PeoplePerHour
+846,Graphic Design,Fiverr,Beginner,Asia,27,13,379,70.04,3.5,22.27,PeoplePerHour
+847,Web Development,Toptal,Beginner,Australia,10,7,85,58.11,3.9,28.97,Fiverr
+848,Content Writing,Upwork,Expert,Australia,334,96,43501,94.37,4.8,70.13,Upwork
+849,Web Development,PeoplePerHour,Intermediate,Middle East,41,30,1425,87.5,3.8,39.48,Upwork
+850,App Development,Freelancer,Intermediate,Asia,43,39,1476,83.11,4.1,59.32,Upwork
+851,Graphic Design,PeoplePerHour,Intermediate,Europe,70,41,3446,72.95,4.1,34.23,Freelancer
+852,SEO,Freelancer,Beginner,Australia,7,7,51,51.97,3.8,29.62,PeoplePerHour
+853,SEO,Toptal,Expert,North America,298,111,42244,93.21,4.5,89.37,PeoplePerHour
+854,SEO,PeoplePerHour,Intermediate,Middle East,55,45,2217,74.21,3.9,37.78,Upwork
+855,SEO,PeoplePerHour,Beginner,Asia,9,9,95,68.29,3.9,15.01,Fiverr
+856,UI/UX Design,Toptal,Intermediate,Middle East,64,48,5369,75.36,4.3,34.11,Freelancer
+857,Graphic Design,Fiverr,Intermediate,Europe,32,21,731,73.77,4.2,57.25,Upwork
+858,App Development,Freelancer,Beginner,Europe,25,12,288,60.12,3.1,30.53,Fiverr
+859,App Development,Upwork,Intermediate,Asia,64,32,2419,79.4,4.1,39.01,PeoplePerHour
+860,Digital Marketing,PeoplePerHour,Beginner,North America,10,8,78,60.26,3.3,20.15,PeoplePerHour
+861,UI/UX Design,Freelancer,Beginner,Europe,10,7,57,69.85,4.0,31.28,Freelancer
+862,Data Science,Fiverr,Intermediate,Asia,93,20,2087,86.96,4.5,33.07,PeoplePerHour
+863,SEO,Freelancer,Intermediate,Australia,54,46,2108,82.71,4.5,49.57,PeoplePerHour
+864,UI/UX Design,Toptal,Intermediate,Australia,52,26,1746,72.21,4.1,41.9,Fiverr
+865,App Development,Freelancer,Beginner,Asia,26,8,174,56.02,3.2,27.89,Fiverr
+866,Web Development,Fiverr,Intermediate,Europe,71,34,2033,78.75,4.1,34.26,Upwork
+867,UI/UX Design,Toptal,Intermediate,Asia,99,42,6451,70.94,4.5,55.88,Freelancer
+868,Data Science,Fiverr,Intermediate,Middle East,81,22,2001,77.37,4.4,33.4,Upwork
+869,Digital Marketing,Upwork,Beginner,Australia,7,16,156,74.06,3.5,14.94,Freelancer
+870,App Development,Freelancer,Beginner,Australia,2,7,11,68.28,3.3,14.29,Freelancer
+871,Content Writing,PeoplePerHour,Beginner,Asia,25,8,178,58.45,3.1,16.56,PeoplePerHour
+872,App Development,Upwork,Intermediate,Middle East,98,49,6719,84.23,3.9,39.32,Freelancer
+873,Graphic Design,Fiverr,Expert,Middle East,406,110,41184,85.51,4.7,79.8,Toptal
+874,Graphic Design,Upwork,Beginner,Europe,4,17,95,52.58,4.1,29.88,Fiverr
+875,Digital Marketing,Freelancer,Intermediate,North America,48,40,1633,72.28,4.1,44.43,Upwork
+876,SEO,Freelancer,Beginner,Middle East,1,15,14,70.4,4.0,22.16,Fiverr
+877,Data Science,Upwork,Beginner,North America,21,15,364,51.41,4.0,17.37,Fiverr
+878,App Development,Toptal,Beginner,Asia,29,17,690,63.0,3.4,31.83,Fiverr
+879,Data Science,Fiverr,Beginner,Middle East,24,17,344,64.18,3.8,10.07,PeoplePerHour
+880,App Development,PeoplePerHour,Expert,Asia,100,113,13726,85.82,4.5,60.52,Toptal
+881,Content Writing,PeoplePerHour,Intermediate,Asia,55,35,2431,80.13,4.1,38.85,PeoplePerHour
+882,Data Science,Fiverr,Beginner,North America,1,19,18,54.21,3.7,34.39,Freelancer
+883,Digital Marketing,PeoplePerHour,Intermediate,Middle East,61,48,2583,74.56,4.5,33.05,Upwork
+884,App Development,Fiverr,Intermediate,Europe,91,32,3393,75.99,4.3,36.48,Freelancer
+885,Digital Marketing,Toptal,Expert,Europe,253,85,28517,86.45,4.4,59.55,Toptal
+886,Data Science,Freelancer,Expert,Australia,173,132,19257,94.2,4.6,76.4,Upwork
+887,Data Science,Freelancer,Beginner,Europe,9,17,143,66.23,3.2,10.84,Fiverr
+888,App Development,PeoplePerHour,Beginner,North America,6,11,60,64.69,4.0,21.03,Fiverr
+889,SEO,PeoplePerHour,Expert,Europe,191,85,21116,86.31,4.7,84.27,PeoplePerHour
+890,Data Science,Fiverr,Beginner,Middle East,10,11,96,56.48,3.9,15.37,Fiverr
+891,Data Science,Freelancer,Beginner,North America,23,7,138,61.92,3.3,10.73,Freelancer
+892,SEO,Freelancer,Expert,North America,162,107,15233,91.93,4.4,79.37,Toptal
+893,Data Science,PeoplePerHour,Expert,Australia,455,70,29803,97.65,4.4,61.2,Toptal
+894,App Development,Fiverr,Beginner,Australia,24,12,294,62.16,3.6,29.63,PeoplePerHour
+895,Graphic Design,Fiverr,Expert,Australia,426,121,51333,86.37,4.6,88.68,PeoplePerHour
+896,Web Development,Toptal,Expert,North America,280,90,35709,91.59,4.7,89.99,PeoplePerHour
+897,UI/UX Design,PeoplePerHour,Intermediate,Europe,67,47,3430,87.42,4.5,43.46,Upwork
+898,SEO,Upwork,Intermediate,North America,59,37,2657,75.29,4.0,45.01,Upwork
+899,Content Writing,PeoplePerHour,Intermediate,Australia,60,36,1986,78.85,4.6,40.0,Freelancer
+900,SEO,PeoplePerHour,Beginner,North America,4,7,28,54.39,3.1,24.44,Fiverr
+901,UI/UX Design,PeoplePerHour,Intermediate,Europe,74,42,3314,85.23,4.1,54.97,PeoplePerHour
+902,App Development,Toptal,Beginner,Asia,19,8,263,74.93,3.9,29.03,PeoplePerHour
+903,UI/UX Design,Freelancer,Expert,North America,296,145,43005,91.62,4.7,86.78,Toptal
+904,UI/UX Design,Freelancer,Intermediate,Middle East,30,35,943,70.55,4.4,31.39,Upwork
+905,Digital Marketing,PeoplePerHour,Intermediate,North America,91,39,4040,83.45,3.8,46.29,Upwork
+906,Web Development,Upwork,Expert,Asia,240,104,38377,98.23,4.4,77.5,Toptal
+907,UI/UX Design,PeoplePerHour,Expert,Asia,369,103,38378,98.94,4.5,70.29,Upwork
+908,Data Science,Upwork,Beginner,Australia,13,8,150,72.7,3.9,26.93,Freelancer
+909,SEO,PeoplePerHour,Beginner,Middle East,9,16,175,60.49,3.4,10.89,Fiverr
+910,Web Development,Fiverr,Beginner,Australia,8,17,126,72.47,4.1,31.69,Fiverr
+911,UI/UX Design,PeoplePerHour,Beginner,Asia,3,13,36,60.61,3.4,17.02,PeoplePerHour
+912,Graphic Design,PeoplePerHour,Beginner,Australia,24,10,283,57.2,3.2,26.29,Freelancer
+913,Content Writing,Toptal,Beginner,Asia,18,9,271,56.59,3.4,14.07,Fiverr
+914,Content Writing,Fiverr,Intermediate,Asia,33,46,1451,77.05,4.3,59.06,Upwork
+915,Graphic Design,Upwork,Intermediate,Europe,90,34,4482,75.14,4.6,52.02,Freelancer
+916,Data Science,Freelancer,Intermediate,Australia,81,25,2157,84.45,4.5,33.47,Fiverr
+917,Graphic Design,Upwork,Intermediate,Europe,44,31,1716,76.42,4.0,37.71,Freelancer
+918,Web Development,PeoplePerHour,Intermediate,Australia,72,30,2161,79.76,4.5,57.0,Freelancer
+919,UI/UX Design,Upwork,Beginner,Australia,2,19,52,57.02,4.2,16.7,Fiverr
+920,Web Development,Toptal,Beginner,Europe,3,7,36,72.13,3.3,21.59,Fiverr
+921,Web Development,Upwork,Intermediate,North America,57,38,2864,70.17,4.1,57.22,PeoplePerHour
+922,Content Writing,Upwork,Beginner,Asia,15,7,133,60.46,3.9,31.53,Fiverr
+923,UI/UX Design,Freelancer,Beginner,Asia,20,14,292,59.24,3.4,20.59,Freelancer
+924,Data Science,Toptal,Expert,Middle East,273,64,29860,87.26,5.0,61.3,Upwork
+925,Digital Marketing,Toptal,Intermediate,Middle East,89,44,6801,74.67,4.1,44.02,Upwork
+926,Data Science,PeoplePerHour,Beginner,North America,19,7,141,61.43,3.7,25.11,PeoplePerHour
+927,Content Writing,Toptal,Beginner,Asia,2,5,15,57.65,4.1,24.71,Fiverr
+928,Digital Marketing,Freelancer,Expert,Australia,325,127,32032,90.2,4.6,73.8,Toptal
+929,Content Writing,Fiverr,Intermediate,North America,82,46,3285,78.96,4.2,46.77,PeoplePerHour
+930,SEO,Fiverr,Expert,Australia,365,75,27371,92.17,4.7,56.2,Toptal
+931,Graphic Design,Toptal,Beginner,North America,23,9,290,50.23,4.0,14.4,Freelancer
+932,Digital Marketing,Freelancer,Beginner,Middle East,2,11,18,63.09,3.0,29.77,Fiverr
+933,Data Science,Upwork,Beginner,Australia,20,12,347,60.39,3.6,18.75,Freelancer
+934,Web Development,Toptal,Intermediate,North America,69,34,3860,81.48,4.2,51.52,PeoplePerHour
+935,Graphic Design,Upwork,Beginner,Australia,16,9,178,62.39,3.4,28.84,Fiverr
+936,Digital Marketing,Toptal,Intermediate,Asia,53,36,2578,76.41,4.0,35.28,PeoplePerHour
+937,UI/UX Design,Toptal,Beginner,Australia,25,6,205,53.02,3.5,17.19,Fiverr
+938,SEO,Fiverr,Intermediate,Australia,81,44,3917,83.69,4.2,57.95,PeoplePerHour
+939,UI/UX Design,Upwork,Beginner,North America,10,10,142,55.33,3.5,28.49,Fiverr
+940,Data Science,PeoplePerHour,Expert,Asia,334,75,23919,96.26,4.9,59.45,Toptal
+941,Content Writing,Freelancer,Intermediate,Australia,35,42,1237,72.27,4.6,36.92,PeoplePerHour
+942,App Development,Toptal,Beginner,Middle East,29,17,617,64.16,3.6,22.4,Freelancer
+943,UI/UX Design,Fiverr,Expert,Asia,457,81,37021,93.79,4.5,66.32,Toptal
+944,App Development,Upwork,Beginner,Middle East,12,7,124,56.46,3.6,34.8,Freelancer
+945,Data Science,PeoplePerHour,Intermediate,Europe,74,47,3511,80.9,3.9,31.1,Freelancer
+946,Digital Marketing,PeoplePerHour,Expert,North America,123,88,10962,98.9,4.4,57.53,PeoplePerHour
+947,Graphic Design,PeoplePerHour,Intermediate,Asia,80,40,2874,77.39,4.4,45.35,Fiverr
+948,SEO,PeoplePerHour,Intermediate,Middle East,70,36,2238,80.32,4.5,37.26,PeoplePerHour
+949,App Development,PeoplePerHour,Expert,Europe,248,81,25811,85.86,4.7,72.38,Toptal
+950,Data Science,PeoplePerHour,Beginner,Australia,9,18,201,61.36,3.3,30.89,Freelancer
+951,Graphic Design,PeoplePerHour,Intermediate,North America,58,47,2404,76.3,4.5,34.02,Freelancer
+952,Graphic Design,Fiverr,Beginner,North America,10,19,223,72.87,3.2,30.44,PeoplePerHour
+953,Web Development,Toptal,Intermediate,Australia,44,44,3309,77.19,3.9,41.86,Upwork
+954,Digital Marketing,Toptal,Beginner,Asia,14,12,235,73.56,3.6,18.13,Fiverr
+955,Digital Marketing,Toptal,Beginner,North America,29,18,869,65.72,3.7,34.66,Freelancer
+956,Data Science,Fiverr,Beginner,Asia,29,13,307,70.73,3.5,24.27,Freelancer
+957,Content Writing,Upwork,Expert,North America,241,136,37963,87.3,4.4,89.3,Toptal
+958,App Development,Fiverr,Intermediate,Middle East,63,27,1912,83.6,4.6,33.44,Upwork
+959,Content Writing,Freelancer,Expert,Middle East,183,77,14069,88.89,4.6,60.95,Upwork
+960,Content Writing,Toptal,Beginner,Middle East,10,6,72,71.33,3.3,22.99,Fiverr
+961,Web Development,Upwork,Intermediate,Middle East,67,28,2335,77.66,4.2,50.35,Freelancer
+962,Content Writing,Toptal,Beginner,Australia,28,8,355,68.01,3.8,18.32,Freelancer
+963,UI/UX Design,Fiverr,Intermediate,Australia,80,47,3314,86.97,4.5,47.63,Upwork
+964,Content Writing,Toptal,Intermediate,Australia,46,40,2484,76.73,4.3,31.42,Upwork
+965,Web Development,Upwork,Expert,Asia,414,69,39504,86.66,4.8,87.46,Toptal
+966,Web Development,PeoplePerHour,Beginner,North America,1,10,9,64.97,3.4,27.1,Freelancer
+967,Digital Marketing,Toptal,Beginner,North America,2,13,36,64.11,3.1,34.92,Fiverr
+968,App Development,Fiverr,Beginner,Asia,20,17,358,63.01,3.5,24.43,Freelancer
+969,Web Development,PeoplePerHour,Expert,Europe,271,97,34602,94.29,4.6,73.11,Toptal
+970,UI/UX Design,Fiverr,Beginner,North America,22,6,117,57.88,3.7,33.76,PeoplePerHour
+971,Data Science,Freelancer,Expert,Middle East,291,137,32667,95.39,4.8,61.23,PeoplePerHour
+972,Digital Marketing,Freelancer,Beginner,Europe,27,5,132,62.86,3.1,26.5,PeoplePerHour
+973,Digital Marketing,Upwork,Beginner,Middle East,3,6,27,68.87,3.4,13.46,Fiverr
+974,UI/UX Design,Freelancer,Intermediate,Australia,50,37,1524,78.78,4.4,45.4,PeoplePerHour
+975,Graphic Design,Toptal,Expert,Australia,198,144,47894,86.75,4.4,67.28,PeoplePerHour
+976,Data Science,PeoplePerHour,Intermediate,Australia,79,42,3614,79.5,4.2,43.83,Upwork
+977,Data Science,Toptal,Expert,Australia,357,96,59489,90.57,4.6,85.81,PeoplePerHour
+978,Graphic Design,Fiverr,Intermediate,Europe,84,43,3277,87.11,4.0,52.38,Freelancer
+979,Data Science,Toptal,Intermediate,Europe,77,42,5746,78.66,4.3,42.15,Upwork
+980,App Development,PeoplePerHour,Intermediate,North America,91,27,2699,77.33,4.1,46.33,Freelancer
+981,App Development,Toptal,Intermediate,Middle East,71,31,2784,73.79,4.1,37.2,Freelancer
+982,Data Science,Freelancer,Beginner,Asia,3,16,39,70.51,4.0,14.3,Fiverr
+983,SEO,PeoplePerHour,Beginner,North America,5,5,22,65.03,3.7,24.76,PeoplePerHour
+984,Graphic Design,Upwork,Beginner,Asia,26,10,270,66.9,3.8,28.02,Freelancer
+985,Content Writing,Upwork,Expert,Australia,279,149,54858,96.8,4.6,62.21,PeoplePerHour
+986,UI/UX Design,Freelancer,Intermediate,Europe,65,34,1989,80.79,4.2,57.99,Upwork
+987,Data Science,Freelancer,Beginner,Middle East,9,14,105,69.9,3.0,25.78,Freelancer
+988,Graphic Design,Freelancer,Beginner,Middle East,10,16,168,64.73,3.6,16.66,PeoplePerHour
+989,Digital Marketing,Freelancer,Expert,Australia,396,140,41027,86.68,4.4,81.51,Toptal
+990,UI/UX Design,Freelancer,Beginner,Australia,28,15,380,53.16,3.5,10.37,PeoplePerHour
+991,Digital Marketing,PeoplePerHour,Beginner,Australia,14,17,284,56.71,3.6,30.82,Fiverr
+992,SEO,Toptal,Beginner,North America,20,14,465,58.92,4.2,16.56,Fiverr
+993,Graphic Design,Freelancer,Beginner,Asia,11,7,74,64.16,4.1,17.95,Fiverr
+994,SEO,PeoplePerHour,Expert,Australia,147,149,28361,92.58,4.3,57.79,Toptal
+995,UI/UX Design,Upwork,Expert,Asia,103,85,11603,96.48,4.6,62.75,Upwork
+996,App Development,Upwork,Intermediate,Asia,99,24,3082,84.43,4.6,32.95,Upwork
+997,Graphic Design,Freelancer,Intermediate,Middle East,55,49,2277,78.88,4.5,41.92,Upwork
+998,UI/UX Design,Freelancer,Intermediate,Europe,53,39,2028,71.8,4.4,41.1,Freelancer
+999,App Development,Freelancer,Expert,Europe,181,54,7664,91.47,4.4,89.21,PeoplePerHour
+1000,Data Science,Upwork,Intermediate,Middle East,34,44,1823,83.0,3.9,47.71,Freelancer
+1001,UI/UX Design,PeoplePerHour,Expert,Asia,317,52,17379,88.52,4.7,85.79,Toptal
+1002,Graphic Design,Freelancer,Beginner,Asia,28,14,385,67.63,3.6,24.65,Fiverr
+1003,App Development,Freelancer,Beginner,Asia,21,10,212,54.85,3.3,22.63,Freelancer
+1004,UI/UX Design,Fiverr,Intermediate,Europe,37,34,1034,78.87,4.3,49.62,Fiverr
+1005,SEO,Upwork,Beginner,Asia,7,11,90,59.4,3.6,31.91,PeoplePerHour
+1006,App Development,Fiverr,Intermediate,Middle East,86,49,4147,83.09,4.1,30.24,Upwork
+1007,UI/UX Design,Freelancer,Intermediate,North America,57,22,1037,70.2,4.0,30.38,Upwork
+1008,Digital Marketing,PeoplePerHour,Intermediate,Australia,83,44,3327,82.08,4.4,33.31,Freelancer
+1009,Graphic Design,Fiverr,Beginner,Middle East,5,11,44,55.33,3.7,19.38,PeoplePerHour
+1010,Digital Marketing,Freelancer,Intermediate,Europe,63,39,2653,74.92,4.5,40.63,Freelancer
+1011,UI/UX Design,PeoplePerHour,Intermediate,Australia,83,35,3041,82.87,3.9,33.13,Upwork
+1012,Digital Marketing,PeoplePerHour,Beginner,Asia,18,14,237,58.08,3.4,21.21,Freelancer
+1013,Graphic Design,Toptal,Beginner,Europe,21,13,401,57.62,4.2,11.9,Freelancer
+1014,Digital Marketing,Toptal,Intermediate,Asia,59,28,2443,86.66,4.5,45.37,Upwork
+1015,UI/UX Design,Upwork,Beginner,North America,16,9,200,59.91,3.1,19.34,Freelancer
+1016,Digital Marketing,Fiverr,Beginner,North America,23,10,242,52.06,3.0,20.82,Freelancer
+1017,Digital Marketing,PeoplePerHour,Beginner,Australia,5,15,86,64.6,3.3,11.85,Fiverr
+1018,Graphic Design,Fiverr,Expert,Australia,264,130,35521,98.3,4.4,55.89,Toptal
+1019,Digital Marketing,Freelancer,Intermediate,Europe,90,36,2794,73.4,4.2,51.61,Freelancer
+1020,App Development,PeoplePerHour,Intermediate,North America,82,41,3487,76.54,4.2,59.37,Upwork
+1021,App Development,Fiverr,Expert,Middle East,134,78,10880,88.16,4.3,76.14,Upwork
+1022,UI/UX Design,Freelancer,Beginner,Australia,23,11,220,69.66,3.2,11.1,Fiverr
+1023,App Development,Fiverr,Expert,North America,164,96,17801,98.25,4.8,77.31,Upwork
+1024,App Development,Toptal,Intermediate,Middle East,87,37,4595,84.99,3.9,50.72,Freelancer
+1025,Digital Marketing,Fiverr,Intermediate,Europe,69,23,1400,78.81,4.0,56.15,Upwork
+1026,Digital Marketing,Fiverr,Intermediate,Asia,39,49,1539,72.82,4.6,42.16,Upwork
+1027,Content Writing,Fiverr,Intermediate,Australia,56,43,2049,77.32,4.1,53.73,Freelancer
+1028,UI/UX Design,Fiverr,Beginner,Middle East,14,11,179,72.87,3.1,11.38,Fiverr
+1029,Digital Marketing,PeoplePerHour,Beginner,Middle East,5,13,81,70.7,3.0,16.1,Fiverr
+1030,Content Writing,PeoplePerHour,Expert,North America,292,76,28526,96.9,4.8,65.17,Toptal
+1031,Digital Marketing,PeoplePerHour,Beginner,North America,13,13,166,59.68,3.7,30.07,Fiverr
+1032,Digital Marketing,PeoplePerHour,Expert,Middle East,165,115,16852,94.31,4.5,61.96,PeoplePerHour
+1033,Graphic Design,Fiverr,Expert,Asia,301,89,30357,86.31,4.7,60.68,Toptal
+1034,Content Writing,PeoplePerHour,Beginner,Asia,12,12,186,56.23,3.3,22.99,Freelancer
+1035,Digital Marketing,Fiverr,Expert,Middle East,429,122,43048,97.19,4.6,76.01,Toptal
+1036,Digital Marketing,Freelancer,Intermediate,Middle East,99,38,3494,82.57,4.1,34.8,Upwork
+1037,SEO,Toptal,Beginner,Australia,23,6,245,68.04,3.1,32.86,Fiverr
+1038,App Development,Fiverr,Intermediate,North America,53,20,1029,87.41,4.2,41.8,PeoplePerHour
+1039,Graphic Design,Freelancer,Beginner,Australia,11,7,74,60.02,3.2,14.99,Freelancer
+1040,Graphic Design,PeoplePerHour,Intermediate,Australia,39,36,1496,79.0,3.9,36.54,Freelancer
+1041,App Development,PeoplePerHour,Intermediate,Middle East,65,38,2737,71.32,4.3,53.79,Upwork
+1042,UI/UX Design,PeoplePerHour,Beginner,Middle East,28,14,368,70.53,3.2,14.65,Fiverr
+1043,Graphic Design,Toptal,Beginner,Middle East,19,10,300,65.12,3.8,10.46,Fiverr
+1044,UI/UX Design,Toptal,Intermediate,Asia,92,40,6475,82.38,4.4,39.2,Upwork
+1045,Content Writing,Fiverr,Beginner,North America,12,14,139,64.38,4.2,16.19,Fiverr
+1046,Web Development,Upwork,Expert,North America,239,58,14738,94.2,4.8,67.44,PeoplePerHour
+1047,Content Writing,Toptal,Beginner,Europe,11,5,82,56.78,3.2,27.03,Freelancer
+1048,Data Science,Toptal,Beginner,North America,17,8,170,72.65,3.0,20.79,Fiverr
+1049,Web Development,Toptal,Intermediate,Asia,38,36,2226,83.73,4.3,31.14,Freelancer
+1050,Digital Marketing,Upwork,Expert,Middle East,263,112,35311,88.32,4.8,89.0,Toptal
+1051,Web Development,Fiverr,Beginner,Europe,4,17,56,50.39,3.3,26.53,Fiverr
+1052,UI/UX Design,Fiverr,Expert,Australia,166,74,14066,92.02,4.5,77.7,Upwork
+1053,Data Science,Freelancer,Expert,North America,271,67,17771,90.57,4.6,55.42,Toptal
+1054,Content Writing,Fiverr,Expert,Australia,420,62,29031,96.05,4.6,59.14,PeoplePerHour
+1055,Data Science,Toptal,Expert,Australia,420,109,56129,96.41,4.4,76.8,Toptal
+1056,Web Development,Fiverr,Beginner,Middle East,2,18,36,64.01,3.4,13.87,PeoplePerHour
+1057,Web Development,Toptal,Expert,Asia,241,86,27423,89.69,4.3,65.08,Upwork
+1058,Web Development,Freelancer,Intermediate,Europe,54,47,2578,77.53,4.4,52.03,Freelancer
+1059,Data Science,PeoplePerHour,Beginner,North America,26,17,427,56.97,3.2,23.81,Fiverr
+1060,UI/UX Design,Fiverr,Expert,Europe,279,129,29391,86.4,4.8,78.79,PeoplePerHour
+1061,Digital Marketing,Upwork,Beginner,North America,21,16,459,73.25,3.4,34.09,PeoplePerHour
+1062,Data Science,Toptal,Beginner,Asia,8,10,106,65.16,3.5,33.46,Fiverr
+1063,Graphic Design,Fiverr,Beginner,Middle East,17,9,149,65.12,3.7,23.3,Fiverr
+1064,SEO,Upwork,Expert,Australia,260,82,30896,98.74,4.9,88.34,Toptal
+1065,Web Development,PeoplePerHour,Beginner,Middle East,17,18,281,54.97,3.1,30.93,Fiverr
+1066,UI/UX Design,PeoplePerHour,Beginner,Europe,18,16,285,61.0,3.6,26.82,Fiverr
+1067,Digital Marketing,Toptal,Beginner,Europe,23,17,582,66.67,3.3,24.7,Freelancer
+1068,App Development,Toptal,Intermediate,Middle East,95,37,6236,83.49,3.9,32.0,Fiverr
+1069,SEO,Upwork,Intermediate,Australia,64,21,1802,77.02,4.1,48.48,Upwork
+1070,SEO,Toptal,Intermediate,Asia,77,38,3651,73.96,4.2,50.26,Upwork
+1071,Graphic Design,Upwork,Intermediate,Middle East,46,25,1325,85.44,4.5,58.4,Upwork
+1072,SEO,Toptal,Beginner,North America,19,15,471,71.64,3.0,26.1,Freelancer
+1073,Graphic Design,Toptal,Intermediate,North America,40,21,1494,81.24,4.1,46.81,Freelancer
+1074,App Development,Fiverr,Intermediate,Australia,63,27,1498,70.62,4.4,38.37,Freelancer
+1075,UI/UX Design,Upwork,Intermediate,North America,55,21,1261,76.21,4.5,38.75,Freelancer
+1076,Content Writing,Upwork,Beginner,North America,26,18,492,65.58,3.6,12.92,Fiverr
+1077,Graphic Design,Toptal,Expert,Middle East,278,133,54299,97.65,4.6,73.37,Toptal
+1078,UI/UX Design,Fiverr,Expert,Middle East,245,138,35890,85.53,4.7,63.05,Toptal
+1079,Data Science,Toptal,Expert,Europe,402,148,83425,96.46,5.0,61.73,Toptal
+1080,Graphic Design,Toptal,Intermediate,North America,31,34,1285,80.59,4.2,49.67,Freelancer
+1081,Data Science,Upwork,Intermediate,North America,69,49,5213,75.62,4.1,44.6,Fiverr
+1082,SEO,Fiverr,Beginner,Asia,4,5,18,54.2,4.2,25.44,PeoplePerHour
+1083,Data Science,Toptal,Beginner,Australia,9,11,135,66.88,3.8,21.56,Freelancer
+1084,SEO,Freelancer,Intermediate,Europe,47,26,1315,83.45,4.5,58.74,Upwork
+1085,UI/UX Design,Freelancer,Beginner,Middle East,24,18,342,70.93,3.0,26.15,Fiverr
+1086,UI/UX Design,Upwork,Intermediate,Asia,33,23,910,81.25,4.5,50.36,Upwork
+1087,Content Writing,PeoplePerHour,Beginner,Middle East,14,8,122,72.35,4.1,31.37,PeoplePerHour
+1088,SEO,PeoplePerHour,Beginner,Australia,8,12,90,63.47,3.3,19.16,Fiverr
+1089,Graphic Design,Toptal,Expert,Europe,182,61,15617,90.48,4.9,59.4,Toptal
+1090,UI/UX Design,Upwork,Intermediate,North America,99,28,3559,77.64,4.5,46.26,Freelancer
+1091,Data Science,Fiverr,Intermediate,Europe,46,31,1639,76.77,4.3,44.84,PeoplePerHour
+1092,SEO,Upwork,Beginner,Europe,16,9,205,63.0,3.8,12.14,Fiverr
+1093,Content Writing,PeoplePerHour,Intermediate,North America,80,37,3857,80.76,4.0,55.53,Freelancer
+1094,UI/UX Design,Freelancer,Intermediate,Middle East,81,40,3389,87.57,4.1,33.56,Freelancer
+1095,SEO,PeoplePerHour,Intermediate,Middle East,62,39,3058,82.7,4.0,38.49,Upwork
+1096,UI/UX Design,PeoplePerHour,Intermediate,Asia,79,36,3579,73.49,4.0,45.38,Upwork
+1097,Graphic Design,Freelancer,Expert,Middle East,182,93,13854,89.86,4.6,55.59,Toptal
+1098,SEO,Toptal,Beginner,North America,25,10,302,74.17,3.2,29.68,PeoplePerHour
+1099,App Development,PeoplePerHour,Beginner,Middle East,10,16,153,73.06,3.8,15.89,PeoplePerHour
+1100,SEO,Freelancer,Beginner,Middle East,16,11,156,66.73,4.1,30.58,Fiverr
+1101,Web Development,Fiverr,Beginner,Australia,10,15,155,69.48,3.9,22.42,Fiverr
+1102,Web Development,Fiverr,Intermediate,Australia,87,35,2567,76.75,4.5,54.87,Upwork
+1103,Content Writing,Toptal,Intermediate,North America,40,25,1724,75.7,4.3,44.52,Fiverr
+1104,Digital Marketing,Toptal,Beginner,North America,3,12,44,59.2,3.1,27.84,Fiverr
+1105,SEO,PeoplePerHour,Beginner,Australia,9,6,57,72.82,3.2,19.73,PeoplePerHour
+1106,UI/UX Design,Toptal,Beginner,Asia,13,11,188,63.82,3.3,33.89,Fiverr
+1107,SEO,Fiverr,Intermediate,Asia,50,34,1385,75.22,4.3,40.61,Upwork
+1108,Digital Marketing,Upwork,Beginner,Australia,23,8,258,71.47,3.2,24.14,Fiverr
+1109,UI/UX Design,Upwork,Intermediate,Europe,43,27,1669,78.86,4.2,36.04,Upwork
+1110,Web Development,Toptal,Beginner,Middle East,22,10,381,59.42,3.1,25.84,PeoplePerHour
+1111,SEO,Freelancer,Expert,Asia,137,127,13307,91.27,4.5,66.84,PeoplePerHour
+1112,SEO,Upwork,Intermediate,Australia,72,22,2287,78.88,3.9,45.39,PeoplePerHour
+1113,Web Development,Freelancer,Intermediate,Asia,50,30,1387,70.35,4.5,34.28,Upwork
+1114,SEO,PeoplePerHour,Intermediate,Middle East,50,37,2155,79.82,3.8,52.37,Freelancer
+1115,UI/UX Design,Upwork,Expert,Asia,340,108,49839,98.62,4.4,64.42,Upwork
+1116,SEO,Upwork,Expert,Australia,208,126,32473,86.01,4.5,61.77,Upwork
+1117,SEO,Toptal,Intermediate,North America,67,26,2452,78.64,4.4,36.16,Upwork
+1118,Graphic Design,Freelancer,Expert,Australia,167,54,9440,87.14,4.4,77.46,Toptal
+1119,Data Science,Freelancer,Intermediate,North America,68,23,1212,84.81,4.5,48.7,Upwork
+1120,Data Science,Freelancer,Beginner,Asia,14,12,171,61.9,4.2,28.22,PeoplePerHour
+1121,Web Development,Fiverr,Expert,Europe,409,126,52054,90.18,4.3,73.34,Upwork
+1122,Web Development,Freelancer,Beginner,Asia,19,11,160,63.1,3.7,31.33,PeoplePerHour
+1123,Graphic Design,Freelancer,Expert,Australia,382,68,22580,98.42,4.8,81.17,Toptal
+1124,Content Writing,Upwork,Expert,Europe,269,57,22298,96.4,4.7,59.94,Toptal
+1125,UI/UX Design,PeoplePerHour,Intermediate,North America,74,34,2287,78.33,4.3,53.69,Upwork
+1126,Web Development,Toptal,Expert,Middle East,472,104,68536,94.98,4.5,59.26,Upwork
+1127,Web Development,Upwork,Intermediate,Asia,99,31,4585,83.32,4.4,46.03,Freelancer
+1128,Graphic Design,PeoplePerHour,Intermediate,Europe,32,22,797,78.02,4.4,56.03,Upwork
+1129,UI/UX Design,Fiverr,Beginner,Australia,17,9,172,50.08,4.2,24.8,PeoplePerHour
+1130,UI/UX Design,Toptal,Beginner,Asia,26,5,168,60.24,4.1,31.64,Fiverr
+1131,SEO,Toptal,Intermediate,North America,68,46,4823,71.31,4.1,51.3,Upwork
+1132,App Development,Toptal,Beginner,Europe,6,19,163,63.03,4.2,23.12,Freelancer
+1133,Data Science,Fiverr,Beginner,North America,2,10,23,58.86,4.1,32.52,PeoplePerHour
+1134,UI/UX Design,Toptal,Beginner,Australia,8,11,109,61.81,3.7,23.24,Fiverr
+1135,Data Science,Freelancer,Expert,Australia,456,100,41823,90.73,4.5,85.09,Upwork
+1136,Digital Marketing,Toptal,Beginner,Australia,13,12,273,55.27,4.1,18.39,Fiverr
+1137,Graphic Design,PeoplePerHour,Expert,Middle East,162,96,16403,88.59,5.0,75.79,PeoplePerHour
+1138,Digital Marketing,Toptal,Expert,Europe,295,138,58546,85.09,4.4,75.06,Toptal
+1139,Web Development,Toptal,Intermediate,Middle East,98,35,5592,82.28,4.5,50.81,Fiverr
+1140,Digital Marketing,Freelancer,Intermediate,Middle East,86,20,1763,87.01,4.0,32.22,PeoplePerHour
+1141,App Development,Freelancer,Intermediate,Europe,36,26,766,78.94,4.3,35.42,Freelancer
+1142,Content Writing,Fiverr,Expert,Europe,116,59,5484,97.35,4.6,75.61,Toptal
+1143,UI/UX Design,Upwork,Intermediate,Asia,72,46,5081,83.47,4.1,51.16,Freelancer
+1144,Data Science,Upwork,Beginner,Middle East,8,11,94,68.29,3.5,17.45,Fiverr
+1145,App Development,Toptal,Intermediate,Europe,95,21,2432,74.04,4.4,56.36,Upwork
+1146,SEO,Toptal,Beginner,Australia,4,14,86,61.08,3.2,34.55,Fiverr
+1147,SEO,Fiverr,Intermediate,Europe,79,34,2770,86.16,4.0,40.59,Fiverr
+1148,SEO,Fiverr,Intermediate,Asia,90,29,2851,87.94,4.0,55.54,Upwork
+1149,Web Development,Upwork,Intermediate,Asia,34,35,1535,80.87,3.9,53.96,PeoplePerHour
+1150,UI/UX Design,Freelancer,Beginner,Asia,13,9,103,54.14,3.9,15.72,Freelancer
+1151,Graphic Design,Toptal,Expert,Asia,348,70,33395,88.66,4.8,66.25,Upwork
+1152,Web Development,Fiverr,Beginner,North America,21,9,168,67.75,3.1,20.2,Freelancer
+1153,Graphic Design,Toptal,Intermediate,Asia,99,24,3469,78.68,4.3,44.17,Freelancer
+1154,Digital Marketing,Freelancer,Beginner,Middle East,13,8,86,61.06,3.6,17.8,Fiverr
+1155,Graphic Design,Upwork,Intermediate,Europe,88,33,4257,82.89,4.1,53.6,Upwork
+1156,Graphic Design,Upwork,Beginner,Asia,22,14,454,58.72,3.9,12.42,Fiverr
+1157,UI/UX Design,Freelancer,Expert,Europe,111,80,7420,87.32,4.5,73.88,Upwork
+1158,Web Development,Freelancer,Beginner,Middle East,23,10,201,64.43,4.1,27.51,Fiverr
+1159,App Development,Toptal,Beginner,Australia,26,8,272,70.42,3.8,22.68,Fiverr
+1160,Data Science,PeoplePerHour,Expert,Middle East,102,64,7373,98.46,4.7,82.88,Toptal
+1161,Data Science,PeoplePerHour,Expert,Europe,451,50,25672,97.16,4.5,59.51,PeoplePerHour
+1162,App Development,Fiverr,Expert,Europe,396,110,36671,97.0,4.4,70.73,Toptal
+1163,Data Science,Toptal,Expert,Europe,116,105,16050,86.62,4.8,70.14,PeoplePerHour
+1164,App Development,PeoplePerHour,Intermediate,Europe,47,45,2144,81.2,4.3,38.43,Fiverr
+1165,Graphic Design,PeoplePerHour,Intermediate,Australia,47,32,1783,71.45,4.1,48.01,Freelancer
+1166,Graphic Design,Toptal,Beginner,Middle East,26,18,733,71.39,3.1,30.86,Fiverr
+1167,Web Development,Upwork,Beginner,Europe,7,7,67,57.81,3.6,24.72,Freelancer
+1168,Data Science,Toptal,Intermediate,Australia,90,42,6554,74.14,3.8,49.54,Upwork
+1169,App Development,Freelancer,Beginner,Europe,7,14,94,52.04,3.8,21.63,PeoplePerHour
+1170,SEO,Toptal,Intermediate,Australia,64,36,2809,86.62,4.4,36.9,Upwork
+1171,Graphic Design,Freelancer,Intermediate,Middle East,31,26,760,86.28,4.0,30.77,Upwork
+1172,Data Science,Upwork,Beginner,Europe,17,15,395,73.73,4.0,18.79,PeoplePerHour
+1173,SEO,Toptal,Beginner,Asia,28,8,323,50.82,4.1,33.14,Fiverr
+1174,App Development,Toptal,Intermediate,Middle East,34,38,1666,78.74,4.1,56.74,Upwork
+1175,Data Science,Toptal,Beginner,Asia,11,10,193,56.17,3.8,28.5,Fiverr
+1176,Digital Marketing,Toptal,Intermediate,Europe,99,23,3674,83.66,4.2,39.01,Freelancer
+1177,UI/UX Design,Toptal,Beginner,Europe,25,13,483,66.96,3.8,25.37,PeoplePerHour
+1178,Web Development,Freelancer,Intermediate,North America,35,26,728,80.59,4.5,46.4,Freelancer
+1179,Graphic Design,Fiverr,Intermediate,North America,32,49,1502,87.89,3.9,37.22,PeoplePerHour
+1180,SEO,Fiverr,Expert,Australia,451,78,37511,97.49,4.3,86.34,Toptal
+1181,Web Development,Toptal,Intermediate,Middle East,97,21,2777,72.69,4.2,54.93,Upwork
+1182,SEO,Freelancer,Intermediate,Australia,51,31,1177,71.7,4.0,48.91,Freelancer
+1183,Data Science,Freelancer,Expert,Middle East,394,83,25509,94.98,4.3,68.52,Toptal
+1184,App Development,PeoplePerHour,Beginner,Asia,18,9,160,53.3,3.7,21.23,Fiverr
+1185,App Development,Upwork,Expert,Asia,329,141,50219,95.09,4.3,77.79,Toptal
+1186,SEO,Fiverr,Intermediate,Middle East,73,23,1617,76.63,3.8,39.01,Freelancer
+1187,Web Development,PeoplePerHour,Expert,Australia,496,84,45284,91.19,4.7,68.33,Toptal
+1188,Graphic Design,Fiverr,Beginner,Asia,7,17,110,69.86,3.0,18.31,Fiverr
+1189,Digital Marketing,PeoplePerHour,Intermediate,Australia,45,33,1374,85.75,4.4,40.87,PeoplePerHour
+1190,Graphic Design,Freelancer,Intermediate,Europe,77,37,2635,81.55,4.0,30.91,Freelancer
+1191,Content Writing,Toptal,Intermediate,Middle East,50,24,1960,73.69,4.1,49.03,Upwork
+1192,Data Science,Upwork,Beginner,Europe,6,18,165,60.26,4.0,28.56,PeoplePerHour
+1193,SEO,Toptal,Intermediate,Europe,85,45,5059,76.56,4.4,33.65,Upwork
+1194,Data Science,PeoplePerHour,Intermediate,Asia,73,21,1847,70.26,4.4,54.37,Upwork
+1195,SEO,Fiverr,Beginner,Middle East,15,15,209,54.49,3.8,26.8,Fiverr
+1196,Digital Marketing,Freelancer,Expert,Asia,150,134,21300,91.8,4.4,84.52,Upwork
+1197,App Development,Fiverr,Intermediate,Middle East,45,30,1509,81.56,3.8,51.71,Fiverr
+1198,Data Science,Fiverr,Intermediate,North America,77,34,2255,82.01,4.0,49.2,Freelancer
+1199,UI/UX Design,Toptal,Intermediate,Asia,99,47,7014,80.24,4.4,53.51,Upwork
+1200,Digital Marketing,PeoplePerHour,Expert,Asia,437,135,52559,97.62,4.9,82.18,Toptal
+1201,UI/UX Design,PeoplePerHour,Beginner,Europe,23,6,161,51.1,4.0,16.22,Fiverr
+1202,UI/UX Design,Freelancer,Beginner,Europe,26,14,372,62.34,3.8,16.78,Fiverr
+1203,Data Science,PeoplePerHour,Intermediate,Europe,78,46,3885,81.84,4.5,46.75,Upwork
+1204,UI/UX Design,Freelancer,Intermediate,North America,96,25,1925,79.04,4.3,40.3,Freelancer
+1205,Data Science,Freelancer,Expert,North America,145,111,16813,96.93,4.7,80.13,PeoplePerHour
+1206,SEO,PeoplePerHour,Beginner,North America,8,13,111,56.87,3.3,17.57,Freelancer
+1207,SEO,Toptal,Expert,North America,177,126,36973,93.91,4.9,73.65,Upwork
+1208,SEO,Freelancer,Beginner,North America,28,19,568,70.42,3.9,16.56,Fiverr
+1209,Data Science,PeoplePerHour,Expert,Europe,437,107,50922,85.66,4.7,62.9,PeoplePerHour
+1210,Content Writing,Freelancer,Expert,Middle East,354,113,35034,91.41,4.4,78.25,Toptal
+1211,UI/UX Design,Toptal,Intermediate,Europe,93,38,5244,75.08,4.0,58.35,Fiverr
+1212,SEO,PeoplePerHour,Intermediate,Europe,47,46,2637,83.16,4.3,33.92,Freelancer
+1213,Web Development,Fiverr,Beginner,Middle East,9,13,96,67.67,3.8,13.71,Freelancer
+1214,Data Science,Freelancer,Beginner,Middle East,29,8,216,58.5,3.6,21.58,Fiverr
+1215,Graphic Design,Freelancer,Expert,Europe,115,125,11099,97.2,4.6,88.31,PeoplePerHour
+1216,Content Writing,PeoplePerHour,Expert,Asia,404,91,34411,98.5,4.6,77.88,Toptal
+1217,Graphic Design,Fiverr,Expert,Europe,334,53,21110,90.21,4.5,80.52,Toptal
+1218,Content Writing,Upwork,Expert,Europe,393,129,57753,85.91,4.6,59.73,Toptal
+1219,Graphic Design,PeoplePerHour,Intermediate,Europe,95,31,2957,77.66,4.4,48.15,Freelancer
+1220,UI/UX Design,PeoplePerHour,Beginner,Australia,2,18,44,50.27,3.2,26.31,Freelancer
+1221,Digital Marketing,Fiverr,Intermediate,Australia,69,48,3761,72.65,4.2,56.44,Freelancer
+1222,Content Writing,Fiverr,Beginner,Asia,9,11,83,59.97,3.1,20.42,Fiverr
+1223,Web Development,PeoplePerHour,Beginner,Asia,3,15,58,68.95,3.6,27.6,Fiverr
+1224,Digital Marketing,Fiverr,Beginner,Asia,4,17,76,67.11,3.4,21.22,Fiverr
+1225,Content Writing,Fiverr,Expert,Asia,434,113,41530,90.97,4.5,86.53,Toptal
+1226,Content Writing,Fiverr,Expert,Asia,443,111,56288,96.64,4.9,69.51,Toptal
+1227,Content Writing,Fiverr,Intermediate,Asia,43,24,1184,71.81,4.1,39.21,Fiverr
+1228,Digital Marketing,Toptal,Beginner,Asia,26,16,711,73.29,3.8,16.56,Freelancer
+1229,Graphic Design,Fiverr,Expert,Australia,434,90,43490,92.56,4.5,69.25,PeoplePerHour
+1230,Content Writing,Toptal,Beginner,Australia,15,16,337,63.94,3.7,14.14,Fiverr
+1231,App Development,PeoplePerHour,Expert,Europe,256,102,29263,89.11,4.6,82.54,Upwork
+1232,Content Writing,Freelancer,Beginner,Middle East,17,5,86,72.11,3.8,18.52,Freelancer
+1233,Data Science,Upwork,Intermediate,North America,52,26,1926,70.76,4.3,55.64,Upwork
+1234,Digital Marketing,Freelancer,Beginner,Australia,23,17,394,73.39,3.5,27.72,Freelancer
+1235,App Development,Upwork,Beginner,North America,24,12,434,63.89,3.8,34.29,Fiverr
+1236,App Development,PeoplePerHour,Beginner,Europe,12,8,89,62.66,3.7,27.7,PeoplePerHour
+1237,App Development,Fiverr,Intermediate,Asia,79,39,3162,81.03,3.8,33.65,PeoplePerHour
+1238,SEO,Upwork,Expert,Asia,136,64,10926,97.05,4.9,59.28,PeoplePerHour
+1239,Graphic Design,PeoplePerHour,Expert,Australia,448,92,50930,89.81,4.7,61.59,PeoplePerHour
+1240,SEO,Upwork,Beginner,Australia,3,7,27,53.19,4.1,24.3,Fiverr
+1241,App Development,Fiverr,Expert,Middle East,341,84,30691,94.29,4.6,56.56,Upwork
+1242,Content Writing,PeoplePerHour,Expert,Asia,215,118,25201,95.62,4.5,60.29,Upwork
+1243,Content Writing,Upwork,Expert,Europe,368,76,30362,97.48,4.7,87.82,Toptal
+1244,Graphic Design,Toptal,Beginner,Middle East,25,18,647,59.06,3.3,33.22,Fiverr
+1245,UI/UX Design,Upwork,Beginner,Australia,26,12,380,52.89,3.1,29.01,Fiverr
+1246,UI/UX Design,Fiverr,Beginner,North America,1,10,11,50.56,4.0,27.36,Freelancer
+1247,Web Development,Freelancer,Expert,Europe,351,123,45867,89.01,4.5,68.34,Upwork
+1248,Content Writing,Toptal,Intermediate,Middle East,39,36,2436,78.21,4.5,41.42,Freelancer
+1249,App Development,Upwork,Beginner,Australia,6,14,102,64.36,4.0,27.2,Fiverr
+1250,Web Development,Freelancer,Beginner,Asia,2,6,9,55.5,3.4,25.42,Freelancer
+1251,App Development,Fiverr,Beginner,Asia,20,18,302,57.06,4.0,12.96,Freelancer
+1252,Data Science,Toptal,Intermediate,Middle East,66,35,3415,83.9,4.5,37.83,Upwork
+1253,Digital Marketing,Freelancer,Expert,Middle East,262,93,23122,91.94,4.4,67.1,Toptal
+1254,Digital Marketing,Toptal,Expert,Asia,389,147,75692,96.99,4.4,79.13,Toptal
+1255,Web Development,Upwork,Beginner,Europe,29,9,279,69.2,3.2,28.83,Freelancer
+1256,Digital Marketing,Fiverr,Expert,Middle East,386,76,28248,92.87,4.5,59.55,Toptal
+1257,Content Writing,PeoplePerHour,Expert,North America,432,53,23395,93.73,4.8,79.99,Toptal
+1258,Graphic Design,Upwork,Beginner,North America,1,8,12,50.96,3.2,32.31,Fiverr
+1259,Web Development,Toptal,Beginner,Australia,1,9,11,64.58,4.1,31.69,Fiverr
+1260,App Development,Upwork,Intermediate,North America,72,32,2458,74.48,4.1,49.02,Upwork
+1261,SEO,Toptal,Beginner,Middle East,10,19,242,55.99,3.3,34.67,Fiverr
+1262,UI/UX Design,PeoplePerHour,Expert,Australia,417,72,27671,89.27,5.0,79.65,Upwork
+1263,Digital Marketing,Upwork,Intermediate,Australia,46,28,1847,82.06,4.4,47.62,Freelancer
+1264,Graphic Design,Fiverr,Intermediate,Middle East,46,23,1267,73.19,4.1,41.2,Fiverr
+1265,SEO,PeoplePerHour,Intermediate,Middle East,64,43,2617,71.9,4.6,58.23,Upwork
+1266,UI/UX Design,Fiverr,Beginner,Asia,20,9,209,64.26,3.1,20.75,Freelancer
+1267,SEO,PeoplePerHour,Expert,Europe,337,120,49317,87.31,4.3,70.89,PeoplePerHour
+1268,Data Science,Fiverr,Intermediate,Europe,36,26,979,81.41,4.5,37.83,Upwork
+1269,Web Development,Upwork,Expert,North America,114,133,22779,96.4,4.5,89.07,Toptal
+1270,UI/UX Design,PeoplePerHour,Expert,Europe,123,62,9766,92.45,4.5,82.73,Upwork
+1271,Web Development,Fiverr,Expert,Middle East,131,82,11607,98.84,4.7,82.5,Upwork
+1272,App Development,Toptal,Intermediate,Asia,87,24,3040,81.24,4.5,58.1,PeoplePerHour
+1273,Web Development,Fiverr,Expert,Europe,271,90,28862,85.09,4.6,59.16,PeoplePerHour
+1274,Digital Marketing,Toptal,Intermediate,Europe,93,21,2906,71.16,4.4,37.22,Freelancer
+1275,Graphic Design,Toptal,Expert,North America,365,73,47889,92.37,4.4,69.07,PeoplePerHour
+1276,Digital Marketing,PeoplePerHour,Beginner,Australia,21,17,332,68.05,4.1,25.39,Fiverr
+1277,Content Writing,Toptal,Beginner,Middle East,23,10,338,57.95,3.2,12.56,Freelancer
+1278,Data Science,Fiverr,Intermediate,Asia,53,43,2202,72.93,4.1,35.57,PeoplePerHour
+1279,SEO,Fiverr,Intermediate,Australia,81,46,3183,76.66,3.9,32.95,Upwork
+1280,Data Science,Fiverr,Intermediate,North America,64,35,2423,85.2,4.5,39.88,Upwork
+1281,SEO,Fiverr,Beginner,Middle East,27,9,279,57.74,3.2,23.7,Fiverr
+1282,UI/UX Design,Upwork,Intermediate,Asia,95,36,4270,85.72,4.1,55.25,Freelancer
+1283,Web Development,PeoplePerHour,Intermediate,Middle East,49,28,1644,80.31,4.1,42.87,Fiverr
+1284,Web Development,Toptal,Expert,Middle East,224,60,23929,96.73,4.8,69.21,Toptal
+1285,UI/UX Design,Fiverr,Expert,Asia,217,77,14079,97.49,4.8,80.2,Toptal
+1286,Web Development,Fiverr,Expert,Middle East,176,144,22410,98.44,4.5,86.01,PeoplePerHour
+1287,Graphic Design,Upwork,Beginner,North America,26,17,645,72.89,3.4,27.64,Freelancer
+1288,Digital Marketing,Freelancer,Intermediate,Australia,96,21,1608,74.55,4.6,30.9,Fiverr
+1289,Data Science,Freelancer,Beginner,North America,23,18,365,55.17,3.7,18.94,PeoplePerHour
+1290,Graphic Design,Freelancer,Beginner,North America,10,13,129,54.0,3.3,18.25,Freelancer
+1291,Web Development,Freelancer,Intermediate,Australia,56,45,2401,80.16,4.6,53.79,Freelancer
+1292,Graphic Design,Upwork,Intermediate,Australia,36,22,1218,75.81,4.2,42.45,Upwork
+1293,Graphic Design,Toptal,Intermediate,Europe,69,27,2460,70.58,4.3,46.61,Upwork
+1294,Graphic Design,PeoplePerHour,Beginner,Asia,21,9,177,65.3,3.7,16.83,Fiverr
+1295,SEO,Freelancer,Intermediate,North America,54,24,988,76.12,4.5,31.49,Upwork
+1296,App Development,Upwork,Beginner,Europe,15,7,119,71.19,3.9,17.43,Fiverr
+1297,Digital Marketing,Toptal,Beginner,Asia,13,6,134,58.64,3.9,20.61,PeoplePerHour
+1298,Graphic Design,PeoplePerHour,Intermediate,North America,91,26,2739,80.43,4.3,36.21,PeoplePerHour
+1299,Web Development,Fiverr,Beginner,Asia,6,15,102,58.69,3.9,25.2,Fiverr
+1300,Content Writing,Fiverr,Expert,Europe,248,107,29494,87.93,4.6,60.47,PeoplePerHour
+1301,Web Development,Upwork,Intermediate,North America,57,27,1902,70.25,3.9,41.75,Upwork
+1302,Web Development,Freelancer,Beginner,Middle East,13,8,78,59.42,3.0,21.16,Fiverr
+1303,SEO,Upwork,Intermediate,Middle East,84,31,3452,78.73,3.9,38.34,PeoplePerHour
+1304,App Development,PeoplePerHour,Beginner,North America,29,5,139,65.98,4.0,11.48,PeoplePerHour
+1305,Data Science,Upwork,Beginner,Middle East,4,16,89,61.24,4.0,14.04,Fiverr
+1306,UI/UX Design,Upwork,Beginner,Middle East,21,16,410,51.71,3.0,32.46,Freelancer
+1307,Digital Marketing,Upwork,Intermediate,Europe,80,22,2455,87.7,4.3,43.29,Freelancer
+1308,Web Development,Upwork,Beginner,Asia,18,10,230,52.51,3.4,19.48,Fiverr
+1309,UI/UX Design,Upwork,Expert,Asia,214,61,18815,86.56,4.4,71.56,PeoplePerHour
+1310,Data Science,PeoplePerHour,Beginner,Australia,7,14,91,51.32,4.0,33.18,Fiverr
+1311,Data Science,Upwork,Beginner,Asia,8,7,58,69.4,3.8,15.32,Fiverr
+1312,Web Development,Toptal,Intermediate,Australia,41,44,2648,81.39,4.0,43.1,PeoplePerHour
+1313,Web Development,Upwork,Beginner,Europe,8,5,42,64.25,3.2,30.94,PeoplePerHour
+1314,Data Science,Upwork,Expert,Asia,475,124,74054,90.45,4.6,89.65,Toptal
+1315,SEO,Toptal,Expert,Europe,284,55,24598,89.75,4.6,86.08,Toptal
+1316,UI/UX Design,Fiverr,Beginner,Europe,17,19,298,62.4,3.5,33.86,Fiverr
+1317,Data Science,Freelancer,Intermediate,Australia,56,21,1106,79.09,4.6,35.17,PeoplePerHour
+1318,App Development,PeoplePerHour,Intermediate,Middle East,52,22,1494,73.39,3.8,59.1,Freelancer
+1319,App Development,Toptal,Beginner,North America,18,11,248,66.37,3.1,12.59,Fiverr
+1320,Web Development,Freelancer,Beginner,Europe,19,11,200,53.75,3.8,18.09,Fiverr
+1321,Graphic Design,Fiverr,Expert,North America,456,141,57935,85.9,4.4,77.97,PeoplePerHour
+1322,App Development,Fiverr,Intermediate,Australia,67,21,1315,83.93,3.9,43.91,PeoplePerHour
+1323,Digital Marketing,Toptal,Beginner,Australia,2,19,46,70.76,3.4,17.04,PeoplePerHour
+1324,Content Writing,Freelancer,Beginner,Asia,26,13,281,51.6,3.9,23.18,PeoplePerHour
+1325,App Development,Upwork,Intermediate,Europe,85,43,4296,73.7,4.4,43.54,Fiverr
+1326,App Development,Freelancer,Expert,Asia,298,123,29829,90.35,4.7,80.8,Toptal
+1327,UI/UX Design,PeoplePerHour,Intermediate,Asia,65,46,2789,73.42,3.9,47.3,Freelancer
+1328,Digital Marketing,Toptal,Intermediate,Australia,92,23,3446,77.21,3.9,30.04,PeoplePerHour
+1329,App Development,PeoplePerHour,Intermediate,Middle East,34,32,1177,72.71,4.2,50.37,PeoplePerHour
+1330,Web Development,Fiverr,Expert,Europe,247,70,16429,90.94,4.3,66.14,Toptal
+1331,UI/UX Design,Fiverr,Beginner,Middle East,12,6,57,65.36,4.1,15.8,Fiverr
+1332,Web Development,Toptal,Beginner,Europe,2,8,24,69.78,3.6,24.19,Freelancer
+1333,Digital Marketing,Upwork,Intermediate,Europe,32,33,1527,87.46,4.5,53.92,Freelancer
+1334,SEO,Fiverr,Beginner,North America,4,11,50,68.92,3.5,15.3,Fiverr
+1335,Web Development,Freelancer,Intermediate,Asia,44,28,1057,71.03,4.2,53.86,Upwork
+1336,App Development,Toptal,Intermediate,North America,59,43,4268,77.08,3.9,36.79,PeoplePerHour
+1337,Digital Marketing,Fiverr,Beginner,Australia,25,6,168,66.39,3.7,29.14,PeoplePerHour
+1338,SEO,Toptal,Beginner,Europe,16,10,274,74.56,3.8,33.91,Fiverr
+1339,UI/UX Design,Freelancer,Expert,Asia,290,102,25826,96.1,4.6,71.38,PeoplePerHour
+1340,Digital Marketing,Upwork,Beginner,North America,5,15,90,56.81,4.1,30.71,PeoplePerHour
+1341,Data Science,Upwork,Beginner,Asia,10,17,224,64.13,3.5,19.91,Fiverr
+1342,Content Writing,Toptal,Beginner,North America,22,9,309,73.65,3.3,16.42,Fiverr
+1343,Web Development,PeoplePerHour,Intermediate,Australia,89,42,4162,72.42,4.0,49.87,Freelancer
+1344,Graphic Design,PeoplePerHour,Intermediate,North America,63,46,3400,76.89,4.1,50.18,PeoplePerHour
+1345,Data Science,Fiverr,Beginner,Asia,6,19,96,53.25,4.2,30.29,Fiverr
+1346,SEO,PeoplePerHour,Beginner,Middle East,27,17,480,64.3,3.1,14.01,Fiverr
+1347,UI/UX Design,Toptal,Expert,North America,296,145,74203,87.92,4.8,88.18,Upwork
+1348,App Development,PeoplePerHour,Beginner,Europe,18,14,283,50.79,3.8,20.96,Freelancer
+1349,UI/UX Design,Freelancer,Intermediate,Australia,33,23,783,84.77,4.2,48.11,PeoplePerHour
+1350,Digital Marketing,Freelancer,Beginner,Asia,10,16,165,74.66,3.6,30.66,Freelancer
+1351,Digital Marketing,Toptal,Intermediate,Asia,85,39,5797,73.63,4.0,37.21,Upwork
+1352,Web Development,PeoplePerHour,Intermediate,Europe,42,30,1575,75.01,3.9,34.95,Upwork
+1353,UI/UX Design,PeoplePerHour,Intermediate,Europe,31,29,1061,74.91,3.9,31.56,Upwork
+1354,App Development,Fiverr,Beginner,Europe,25,16,455,51.19,3.1,33.55,PeoplePerHour
+1355,Web Development,PeoplePerHour,Intermediate,Australia,96,21,2081,80.86,4.3,49.65,Freelancer
+1356,Content Writing,Freelancer,Expert,Europe,130,130,14217,86.01,4.4,75.4,Toptal
+1357,Digital Marketing,Freelancer,Beginner,Middle East,26,9,189,55.57,3.2,21.01,PeoplePerHour
+1358,Web Development,Toptal,Expert,North America,254,71,27212,94.56,4.6,75.7,Upwork
+1359,Web Development,Upwork,Intermediate,Asia,91,34,3392,72.52,4.1,38.52,PeoplePerHour
+1360,App Development,Upwork,Intermediate,Europe,72,22,1777,73.26,4.4,43.71,Upwork
+1361,Data Science,Fiverr,Intermediate,Middle East,80,29,2424,71.01,4.2,32.5,PeoplePerHour
+1362,Content Writing,Toptal,Beginner,Asia,3,13,51,68.36,3.1,15.53,Fiverr
+1363,UI/UX Design,Freelancer,Intermediate,Europe,48,28,1008,86.76,4.3,52.02,Fiverr
+1364,Graphic Design,PeoplePerHour,Expert,Asia,465,66,32029,88.48,4.4,81.25,Toptal
+1365,SEO,Upwork,Beginner,Australia,23,7,223,68.17,4.0,26.77,Freelancer
+1366,App Development,Upwork,Beginner,North America,29,9,306,63.57,3.5,16.92,PeoplePerHour
+1367,SEO,Upwork,Beginner,North America,17,11,235,65.28,3.2,19.4,Fiverr
+1368,Data Science,Fiverr,Expert,Middle East,345,139,53690,97.56,4.4,63.76,Upwork
+1369,Graphic Design,Freelancer,Intermediate,Australia,35,21,580,87.58,3.9,48.02,Freelancer
+1370,Data Science,Upwork,Beginner,North America,20,11,234,60.87,3.7,11.45,Freelancer
+1371,UI/UX Design,Freelancer,Beginner,North America,27,10,199,64.92,3.3,24.81,Fiverr
+1372,Content Writing,Freelancer,Beginner,Middle East,15,18,215,59.4,3.2,20.35,Freelancer
+1373,Data Science,Toptal,Expert,Australia,313,107,43676,85.33,4.6,58.88,Toptal
+1374,Data Science,PeoplePerHour,Intermediate,Australia,96,39,4156,73.84,4.4,58.79,Freelancer
+1375,Web Development,Freelancer,Intermediate,North America,30,35,1059,72.77,4.2,46.13,Freelancer
+1376,SEO,Toptal,Beginner,North America,6,19,151,55.2,4.0,25.61,Fiverr
+1377,Data Science,PeoplePerHour,Expert,Middle East,214,75,17875,86.96,4.9,69.0,Upwork
+1378,SEO,Freelancer,Intermediate,Asia,62,44,2618,71.36,4.6,43.05,Freelancer
+1379,SEO,Fiverr,Beginner,Australia,2,12,21,71.67,4.0,34.07,Fiverr
+1380,Web Development,Fiverr,Expert,North America,206,130,25980,92.86,4.6,80.03,Toptal
+1381,Digital Marketing,Fiverr,Expert,North America,493,128,73417,89.74,4.4,85.12,Toptal
+1382,SEO,PeoplePerHour,Expert,Europe,419,139,61560,94.37,4.5,75.1,Toptal
+1383,Web Development,Fiverr,Intermediate,Australia,67,38,2971,86.96,4.3,49.37,PeoplePerHour
+1384,Data Science,Toptal,Beginner,North America,20,12,401,53.13,3.4,24.12,PeoplePerHour
+1385,Digital Marketing,Fiverr,Beginner,Australia,24,10,219,63.95,3.1,14.25,Fiverr
+1386,SEO,Toptal,Beginner,Australia,12,19,285,57.75,3.6,15.4,PeoplePerHour
+1387,Digital Marketing,PeoplePerHour,Beginner,Asia,7,15,138,67.67,4.2,32.33,Fiverr
+1388,UI/UX Design,PeoplePerHour,Beginner,Middle East,20,6,138,51.52,3.3,20.65,Freelancer
+1389,SEO,Upwork,Intermediate,Middle East,74,33,2912,82.96,3.9,48.98,Upwork
+1390,SEO,Fiverr,Beginner,North America,25,12,277,51.92,3.4,32.49,Fiverr
+1391,Graphic Design,Fiverr,Intermediate,North America,81,20,1608,86.83,3.9,31.02,Fiverr
+1392,Web Development,Fiverr,Expert,Australia,475,123,50501,85.14,4.8,89.32,PeoplePerHour
+1393,UI/UX Design,Upwork,Intermediate,Middle East,33,22,1117,77.47,3.8,39.64,PeoplePerHour
+1394,Data Science,Toptal,Expert,Europe,206,67,18677,92.84,4.7,63.47,Toptal
+1395,App Development,Fiverr,Beginner,Europe,1,9,9,61.89,3.4,18.08,Fiverr
+1396,Content Writing,Toptal,Intermediate,Asia,81,23,2431,87.57,4.1,36.23,Fiverr
+1397,Web Development,Fiverr,Beginner,Middle East,29,14,420,60.18,4.2,24.48,Fiverr
+1398,SEO,Toptal,Beginner,Australia,9,9,144,60.45,3.2,13.85,Freelancer
+1399,Content Writing,Fiverr,Expert,North America,127,80,11966,92.09,4.5,73.54,PeoplePerHour
+1400,App Development,Toptal,Beginner,Europe,10,6,102,67.32,3.3,18.91,Fiverr
+1401,Data Science,PeoplePerHour,Beginner,North America,29,6,227,68.95,3.7,16.86,Fiverr
+1402,Graphic Design,Toptal,Expert,Middle East,101,105,14029,87.3,4.3,66.54,Toptal
+1403,App Development,Toptal,Beginner,Asia,10,17,207,70.89,3.0,30.05,PeoplePerHour
+1404,Data Science,PeoplePerHour,Beginner,Asia,13,14,234,64.17,3.2,26.37,Freelancer
+1405,SEO,Fiverr,Intermediate,Asia,81,34,2939,73.09,4.3,51.1,Upwork
+1406,App Development,Fiverr,Intermediate,Asia,97,41,4697,86.88,3.8,56.56,Upwork
+1407,Web Development,Freelancer,Beginner,Europe,25,14,289,59.3,3.8,33.11,PeoplePerHour
+1408,Web Development,Fiverr,Beginner,North America,6,14,87,53.11,4.1,13.51,Freelancer
+1409,SEO,Freelancer,Beginner,Middle East,15,17,232,59.89,3.2,24.04,Freelancer
+1410,Graphic Design,PeoplePerHour,Beginner,Asia,29,18,567,68.36,3.9,20.48,Fiverr
+1411,Data Science,Upwork,Beginner,Europe,29,17,765,58.4,3.1,20.54,Fiverr
+1412,Data Science,Freelancer,Beginner,Australia,6,17,100,52.03,3.4,34.16,Fiverr
+1413,Web Development,PeoplePerHour,Intermediate,Asia,48,26,1468,81.31,4.5,34.45,PeoplePerHour
+1414,Web Development,Upwork,Beginner,Australia,6,14,120,62.16,3.3,14.98,PeoplePerHour
+1415,UI/UX Design,Toptal,Beginner,Europe,18,14,410,72.43,3.5,15.85,Fiverr
+1416,Digital Marketing,Fiverr,Beginner,Middle East,10,6,53,70.69,3.0,26.88,PeoplePerHour
+1417,Content Writing,Toptal,Expert,Asia,288,122,56377,86.4,4.4,79.57,Upwork
+1418,Data Science,PeoplePerHour,Beginner,Asia,27,10,340,62.69,3.4,34.78,Fiverr
+1419,Data Science,Toptal,Expert,Europe,471,105,67886,85.48,4.6,61.81,Toptal
+1420,Data Science,Freelancer,Intermediate,North America,39,48,1464,87.26,4.5,35.04,Upwork
+1421,UI/UX Design,Fiverr,Expert,North America,405,123,41140,94.67,4.6,84.89,Upwork
+1422,App Development,Toptal,Beginner,Middle East,8,18,218,71.98,3.5,17.29,Fiverr
+1423,UI/UX Design,Freelancer,Intermediate,Europe,87,33,2390,81.74,4.5,41.38,PeoplePerHour
+1424,App Development,Upwork,Intermediate,Asia,76,48,3831,74.72,4.4,35.32,Freelancer
+1425,Content Writing,PeoplePerHour,Intermediate,Middle East,33,35,1238,74.1,3.9,43.0,Upwork
+1426,App Development,Upwork,Beginner,North America,26,13,403,61.18,3.8,11.26,Fiverr
+1427,App Development,PeoplePerHour,Beginner,Europe,1,5,5,60.42,3.9,31.41,Fiverr
+1428,Content Writing,Fiverr,Expert,Asia,107,58,5455,98.78,4.9,74.42,Toptal
+1429,Digital Marketing,Fiverr,Intermediate,Europe,88,32,2512,85.38,3.9,33.95,Freelancer
+1430,App Development,Freelancer,Beginner,North America,5,14,66,60.15,4.0,10.8,PeoplePerHour
+1431,UI/UX Design,Fiverr,Expert,Middle East,135,142,21516,96.0,4.7,85.0,Toptal
+1432,SEO,Fiverr,Expert,North America,404,86,33993,86.17,4.4,80.66,Toptal
+1433,Graphic Design,PeoplePerHour,Intermediate,Europe,93,46,5438,73.13,3.9,39.91,Upwork
+1434,Content Writing,Toptal,Beginner,Europe,18,5,140,59.27,3.9,20.27,Fiverr
+1435,Digital Marketing,Upwork,Beginner,Asia,15,6,123,69.19,4.1,18.86,PeoplePerHour
+1436,Digital Marketing,PeoplePerHour,Intermediate,Middle East,66,25,1999,78.27,3.9,58.79,PeoplePerHour
+1437,SEO,PeoplePerHour,Beginner,Europe,4,15,58,67.87,3.5,29.27,Fiverr
+1438,Data Science,Upwork,Intermediate,Asia,37,34,1817,79.37,4.1,58.8,Upwork
+1439,Data Science,Upwork,Beginner,Europe,5,14,86,72.82,3.9,15.68,PeoplePerHour
+1440,Data Science,Fiverr,Expert,Australia,330,81,30288,93.35,4.9,61.02,Toptal
+1441,SEO,Freelancer,Beginner,Australia,8,5,33,64.87,3.0,11.62,Freelancer
+1442,UI/UX Design,Upwork,Beginner,Australia,25,8,248,57.51,3.6,21.64,PeoplePerHour
+1443,App Development,Upwork,Beginner,Asia,4,16,99,64.31,3.2,29.84,Fiverr
+1444,Data Science,Freelancer,Expert,Australia,354,143,44542,88.91,4.5,72.41,PeoplePerHour
+1445,App Development,Upwork,Intermediate,Asia,78,23,2076,86.7,3.9,41.12,PeoplePerHour
+1446,SEO,Upwork,Beginner,Australia,14,6,113,73.25,3.7,29.91,Fiverr
+1447,App Development,Toptal,Expert,Middle East,321,133,76176,92.12,4.4,87.83,PeoplePerHour
+1448,Digital Marketing,Freelancer,Expert,Europe,199,122,26142,86.71,4.9,57.09,Toptal
+1449,Web Development,Toptal,Beginner,Europe,7,9,85,54.68,4.0,19.76,Fiverr
+1450,App Development,Upwork,Beginner,Europe,1,7,10,66.54,4.1,27.93,Fiverr
+1451,Data Science,Freelancer,Beginner,Middle East,28,5,110,70.28,3.3,30.07,Fiverr
+1452,Content Writing,Freelancer,Beginner,Europe,25,8,174,58.91,3.7,23.9,Fiverr
+1453,App Development,Toptal,Expert,Australia,371,107,66231,85.42,5.0,73.44,Upwork
+1454,Graphic Design,Freelancer,Expert,Australia,448,73,23798,86.87,4.4,81.83,Toptal
+1455,App Development,Upwork,Beginner,North America,23,15,386,72.72,4.0,34.31,Fiverr
+1456,Digital Marketing,Freelancer,Intermediate,Middle East,39,46,1609,86.91,3.9,35.95,Freelancer
+1457,SEO,Upwork,Beginner,Middle East,2,7,21,57.73,4.1,17.46,Freelancer
+1458,Digital Marketing,Toptal,Intermediate,Asia,78,39,5208,76.74,4.0,33.43,Upwork
+1459,Digital Marketing,Fiverr,Intermediate,Europe,53,43,1843,70.87,4.5,42.54,Freelancer
+1460,SEO,Toptal,Expert,Europe,192,139,40952,94.64,4.7,71.65,Upwork
+1461,App Development,Toptal,Intermediate,Europe,48,31,1786,79.36,4.3,43.48,Upwork
+1462,Content Writing,Upwork,Intermediate,Middle East,58,47,3090,76.87,4.1,55.59,Upwork
+1463,Digital Marketing,Fiverr,Intermediate,North America,55,31,1381,75.13,4.5,55.85,Upwork
+1464,Graphic Design,Upwork,Expert,Europe,255,107,40429,97.44,4.6,66.03,PeoplePerHour
+1465,Graphic Design,Fiverr,Beginner,Europe,26,11,284,64.33,4.2,17.27,Freelancer
+1466,Digital Marketing,Upwork,Expert,Europe,286,147,60248,91.94,4.9,66.92,Toptal
+1467,Graphic Design,PeoplePerHour,Expert,North America,250,92,25242,95.6,4.5,86.16,PeoplePerHour
+1468,Data Science,Freelancer,Beginner,Australia,13,18,244,57.79,3.3,17.93,Fiverr
+1469,Graphic Design,Fiverr,Beginner,Asia,16,9,127,59.97,3.2,22.77,Fiverr
+1470,Data Science,Upwork,Beginner,Middle East,19,18,379,56.26,3.2,13.4,Fiverr
+1471,SEO,Fiverr,Intermediate,Middle East,42,24,1079,81.77,3.9,39.57,Fiverr
+1472,UI/UX Design,Toptal,Beginner,Europe,16,6,170,66.91,3.9,17.96,Fiverr
+1473,Digital Marketing,Upwork,Beginner,Europe,15,11,239,50.34,3.6,11.4,PeoplePerHour
+1474,Data Science,PeoplePerHour,Intermediate,Middle East,36,31,1100,77.0,4.2,56.81,Upwork
+1475,Graphic Design,Fiverr,Beginner,Australia,17,7,108,67.43,4.2,10.34,Fiverr
+1476,UI/UX Design,Upwork,Expert,Asia,484,76,57262,95.59,4.3,84.3,PeoplePerHour
+1477,SEO,Toptal,Beginner,Australia,22,8,313,72.72,4.0,32.37,Fiverr
+1478,SEO,Toptal,Expert,Europe,433,80,60450,89.23,4.6,73.48,Toptal
+1479,App Development,Freelancer,Beginner,Europe,4,16,51,62.21,3.8,13.03,Fiverr
+1480,Content Writing,Toptal,Beginner,Europe,27,16,553,51.85,3.0,21.72,Fiverr
+1481,Digital Marketing,Upwork,Expert,Asia,397,114,47729,86.62,4.4,81.4,Toptal
+1482,Digital Marketing,Freelancer,Expert,Europe,362,81,26718,90.97,4.4,79.46,Toptal
+1483,Web Development,PeoplePerHour,Intermediate,Europe,84,44,4105,75.14,4.5,32.17,PeoplePerHour
+1484,Graphic Design,Freelancer,Beginner,Middle East,10,12,97,72.12,3.9,26.74,Freelancer
+1485,Digital Marketing,Freelancer,Beginner,Middle East,22,5,92,72.06,3.5,11.67,Freelancer
+1486,UI/UX Design,Freelancer,Intermediate,Australia,57,25,1259,81.97,4.4,51.34,Upwork
+1487,Web Development,Fiverr,Beginner,Europe,17,17,236,67.08,3.9,32.39,Freelancer
+1488,Graphic Design,Fiverr,Expert,Asia,320,93,28295,96.39,4.7,84.34,Upwork
+1489,App Development,Upwork,Beginner,Europe,1,7,9,71.22,3.2,24.51,PeoplePerHour
+1490,Content Writing,Toptal,Beginner,Middle East,21,9,243,61.17,3.2,11.2,Fiverr
+1491,App Development,PeoplePerHour,Beginner,Middle East,28,16,531,68.62,3.0,26.26,Fiverr
+1492,Web Development,Fiverr,Beginner,North America,4,13,43,60.73,4.0,13.77,Fiverr
+1493,Content Writing,PeoplePerHour,Intermediate,Middle East,79,26,2684,79.58,4.5,59.93,PeoplePerHour
+1494,Content Writing,PeoplePerHour,Beginner,Asia,21,7,180,58.39,3.4,22.66,Fiverr
+1495,App Development,Toptal,Expert,Asia,295,123,63116,94.15,4.8,78.98,Toptal
+1496,Data Science,Fiverr,Intermediate,Europe,55,28,1293,77.11,4.3,31.21,PeoplePerHour
+1497,Graphic Design,PeoplePerHour,Beginner,Europe,25,11,311,67.06,4.0,13.31,Freelancer
+1498,Content Writing,Toptal,Beginner,Australia,3,9,44,60.61,4.1,22.45,Fiverr
+1499,Data Science,Fiverr,Beginner,North America,23,6,150,55.04,3.1,10.52,PeoplePerHour
+1500,Digital Marketing,Freelancer,Expert,Middle East,352,50,12794,95.82,4.5,62.31,PeoplePerHour
+1501,UI/UX Design,Fiverr,Beginner,Middle East,29,9,225,64.8,3.6,22.35,Freelancer
+1502,Data Science,Freelancer,Intermediate,Europe,98,22,2148,84.67,4.5,37.34,Freelancer
+1503,Digital Marketing,PeoplePerHour,Intermediate,Europe,54,21,1047,77.78,4.2,55.0,PeoplePerHour
+1504,Digital Marketing,PeoplePerHour,Beginner,Asia,5,11,62,50.48,3.8,19.61,Freelancer
+1505,SEO,PeoplePerHour,Intermediate,Middle East,46,49,2429,72.64,4.5,34.39,PeoplePerHour
+1506,SEO,PeoplePerHour,Expert,North America,419,104,49991,88.42,4.7,64.63,PeoplePerHour
+1507,UI/UX Design,Fiverr,Expert,Australia,454,58,22611,90.36,4.7,70.47,Upwork
+1508,Graphic Design,Fiverr,Beginner,Australia,29,10,325,64.38,3.1,14.45,Fiverr
+1509,Web Development,Fiverr,Beginner,Australia,19,18,329,63.13,3.8,34.25,Fiverr
+1510,Content Writing,Fiverr,Beginner,Europe,4,7,23,57.42,3.7,16.23,PeoplePerHour
+1511,Digital Marketing,Freelancer,Intermediate,Australia,83,43,3170,86.89,3.8,52.49,Upwork
+1512,Data Science,Fiverr,Beginner,North America,15,9,114,58.91,3.8,28.23,Freelancer
+1513,Content Writing,PeoplePerHour,Beginner,Asia,17,10,177,57.14,3.3,28.97,Fiverr
+1514,Data Science,Toptal,Expert,Australia,489,131,102238,92.52,4.6,72.9,Upwork
+1515,Content Writing,Fiverr,Intermediate,North America,80,44,4055,77.37,3.9,52.7,PeoplePerHour
+1516,Graphic Design,Fiverr,Expert,North America,471,112,52176,86.3,4.8,57.44,Toptal
+1517,Graphic Design,Upwork,Expert,Middle East,218,105,26380,96.42,4.9,82.22,PeoplePerHour
+1518,UI/UX Design,PeoplePerHour,Intermediate,Middle East,36,43,1598,74.64,3.9,39.46,PeoplePerHour
+1519,Data Science,Toptal,Intermediate,Australia,49,32,2646,81.29,4.1,31.83,Freelancer
+1520,Graphic Design,Freelancer,Beginner,Asia,14,8,103,55.84,3.7,15.56,Fiverr
+1521,Data Science,Fiverr,Beginner,Europe,27,8,255,71.62,4.1,10.6,Fiverr
+1522,Data Science,Upwork,Expert,North America,310,52,23791,93.8,4.9,74.28,Toptal
+1523,SEO,Freelancer,Intermediate,Asia,96,38,3382,82.42,4.4,51.14,Upwork
+1524,SEO,Freelancer,Beginner,Asia,10,7,70,73.48,3.3,22.74,Fiverr
+1525,SEO,Toptal,Expert,Australia,299,122,65562,86.37,4.3,81.36,Toptal
+1526,App Development,Freelancer,Expert,Asia,475,142,55303,98.37,4.5,65.11,Upwork
+1527,UI/UX Design,PeoplePerHour,Beginner,North America,4,14,58,67.97,3.3,14.16,PeoplePerHour
+1528,Web Development,Fiverr,Intermediate,Middle East,41,48,1959,76.45,4.0,36.12,Upwork
+1529,UI/UX Design,Fiverr,Intermediate,Australia,68,39,2195,82.41,4.3,43.48,Freelancer
+1530,Web Development,PeoplePerHour,Expert,Australia,198,112,20226,85.56,4.5,68.1,Toptal
+1531,UI/UX Design,Fiverr,Intermediate,North America,79,36,2481,82.69,3.9,49.49,Upwork
+1532,SEO,PeoplePerHour,Intermediate,North America,83,27,2616,73.68,4.0,36.8,Upwork
+1533,Data Science,Freelancer,Intermediate,North America,53,23,1246,76.8,4.4,58.76,Upwork
+1534,Data Science,Upwork,Intermediate,Europe,30,46,1702,75.52,4.6,47.35,Fiverr
+1535,App Development,Toptal,Expert,North America,327,132,61220,85.63,4.4,69.82,Toptal
+1536,SEO,Fiverr,Intermediate,North America,69,38,2120,84.42,4.0,47.46,Freelancer
+1537,Graphic Design,Upwork,Expert,Australia,146,103,21736,91.48,5.0,81.94,PeoplePerHour
+1538,Data Science,PeoplePerHour,Intermediate,Middle East,67,26,1766,86.64,4.5,55.32,Freelancer
+1539,Web Development,Upwork,Intermediate,Middle East,71,34,2970,84.93,4.5,54.44,Freelancer
+1540,Data Science,Freelancer,Expert,Australia,188,120,18213,86.49,4.4,76.2,PeoplePerHour
+1541,Content Writing,Toptal,Beginner,Asia,6,6,44,55.19,3.3,20.81,Fiverr
+1542,Data Science,Toptal,Beginner,Middle East,21,11,411,65.33,3.8,28.35,Freelancer
+1543,App Development,Upwork,Beginner,Middle East,14,14,253,65.83,3.2,10.22,Fiverr
+1544,UI/UX Design,PeoplePerHour,Intermediate,Europe,68,41,3336,70.38,4.5,57.58,Upwork
+1545,SEO,Freelancer,Intermediate,Asia,80,23,1589,77.64,3.9,54.93,Upwork
+1546,UI/UX Design,Fiverr,Intermediate,North America,44,33,1377,85.96,3.9,44.2,Fiverr
+1547,Content Writing,Toptal,Beginner,Asia,14,8,191,51.07,4.2,19.1,Fiverr
+1548,App Development,Freelancer,Expert,Middle East,146,78,8402,97.91,4.3,81.84,Upwork
+1549,Digital Marketing,Toptal,Beginner,Europe,18,17,470,70.13,3.2,20.47,PeoplePerHour
+1550,UI/UX Design,Fiverr,Beginner,North America,11,9,86,72.79,3.9,12.63,Fiverr
+1551,Digital Marketing,Fiverr,Beginner,Asia,5,9,49,66.93,4.1,25.96,Freelancer
+1552,App Development,PeoplePerHour,Beginner,North America,25,19,624,67.24,4.1,33.97,Fiverr
+1553,SEO,Upwork,Expert,Asia,213,111,35774,90.3,4.9,62.73,Toptal
+1554,UI/UX Design,Toptal,Beginner,Middle East,11,16,272,59.37,3.6,20.67,Freelancer
+1555,Digital Marketing,Freelancer,Intermediate,Australia,36,40,1341,72.56,4.3,53.19,Freelancer
+1556,Web Development,PeoplePerHour,Intermediate,Asia,76,32,2518,80.77,3.9,38.55,Freelancer
+1557,Content Writing,Toptal,Intermediate,North America,30,23,1011,87.43,4.3,59.51,Freelancer
+1558,Data Science,Upwork,Intermediate,Europe,87,34,4444,84.9,4.2,34.47,Fiverr
+1559,UI/UX Design,Upwork,Intermediate,Australia,97,35,3827,82.59,4.1,43.0,Upwork
+1560,Web Development,PeoplePerHour,Beginner,Europe,22,17,387,51.06,3.6,20.47,Freelancer
+1561,UI/UX Design,Fiverr,Expert,Europe,231,106,26031,93.3,5.0,85.66,Upwork
+1562,Digital Marketing,Fiverr,Beginner,Asia,24,17,370,74.77,3.2,16.34,Fiverr
+1563,Graphic Design,Fiverr,Expert,Europe,159,61,8017,88.08,4.5,55.72,PeoplePerHour
+1564,UI/UX Design,PeoplePerHour,Expert,Australia,130,78,12640,86.97,4.6,66.39,Toptal
+1565,Graphic Design,PeoplePerHour,Beginner,Australia,23,19,550,64.36,3.4,22.82,Fiverr
+1566,Data Science,Freelancer,Beginner,Asia,21,12,211,69.21,3.9,25.45,Freelancer
+1567,Content Writing,Fiverr,Intermediate,Middle East,51,35,1444,76.24,4.5,51.69,Upwork
+1568,SEO,Toptal,Intermediate,Australia,38,45,2604,84.2,4.1,46.07,Upwork
+1569,Graphic Design,Upwork,Intermediate,North America,47,21,1478,85.76,4.0,48.8,Upwork
+1570,Content Writing,Fiverr,Intermediate,Australia,30,23,582,85.71,4.2,30.67,PeoplePerHour
+1571,Data Science,Freelancer,Beginner,Australia,24,15,344,59.29,4.0,14.77,PeoplePerHour
+1572,SEO,PeoplePerHour,Beginner,Middle East,7,8,63,53.1,4.1,14.32,Freelancer
+1573,Web Development,PeoplePerHour,Intermediate,Asia,49,49,2168,78.49,4.0,31.68,Freelancer
+1574,Graphic Design,PeoplePerHour,Intermediate,Middle East,61,35,2203,87.23,4.4,41.95,Fiverr
+1575,App Development,Upwork,Expert,Middle East,401,101,44367,87.14,4.4,73.72,Upwork
+1576,Content Writing,PeoplePerHour,Intermediate,Asia,36,26,970,70.33,3.8,56.64,PeoplePerHour
+1577,Web Development,Upwork,Intermediate,Middle East,33,29,1047,72.04,4.1,43.72,Freelancer
+1578,UI/UX Design,Freelancer,Intermediate,Asia,73,27,1959,75.43,3.9,34.22,PeoplePerHour
+1579,Content Writing,PeoplePerHour,Intermediate,Asia,83,49,4567,80.23,4.1,59.34,Freelancer
+1580,SEO,PeoplePerHour,Intermediate,Australia,43,26,1392,87.0,4.1,50.39,Fiverr
+1581,App Development,Upwork,Intermediate,Australia,32,32,1477,87.21,4.5,47.4,Freelancer
+1582,Data Science,PeoplePerHour,Intermediate,North America,88,24,2361,78.18,4.4,42.07,Upwork
+1583,Content Writing,Freelancer,Expert,Europe,130,136,13182,98.52,4.9,87.91,Toptal
+1584,Content Writing,Upwork,Beginner,Middle East,22,17,435,74.27,3.3,22.14,Freelancer
+1585,UI/UX Design,PeoplePerHour,Intermediate,Australia,45,27,1505,83.56,4.0,44.95,PeoplePerHour
+1586,Content Writing,Upwork,Beginner,Australia,24,14,428,62.12,4.1,17.42,PeoplePerHour
+1587,Content Writing,Toptal,Intermediate,North America,96,45,5781,73.15,4.1,36.73,Upwork
+1588,UI/UX Design,PeoplePerHour,Expert,Middle East,328,65,25357,88.02,4.7,57.35,Upwork
+1589,Content Writing,Upwork,Expert,North America,104,103,12725,92.06,4.8,75.58,PeoplePerHour
+1590,Data Science,PeoplePerHour,Beginner,Middle East,18,14,306,55.82,4.1,28.53,Fiverr
+1591,SEO,Upwork,Intermediate,Asia,68,47,4464,83.94,4.3,30.68,Fiverr
+1592,UI/UX Design,Upwork,Expert,Asia,103,53,5891,91.53,4.6,86.14,Toptal
+1593,Graphic Design,Toptal,Expert,Asia,112,127,19895,86.04,4.6,86.35,Toptal
+1594,App Development,Fiverr,Intermediate,Australia,89,47,4699,72.89,3.9,36.15,PeoplePerHour
+1595,UI/UX Design,Upwork,Intermediate,Middle East,58,39,2733,75.87,4.4,37.39,Freelancer
+1596,Web Development,PeoplePerHour,Intermediate,Middle East,37,26,943,74.48,4.3,30.55,Upwork
+1597,Digital Marketing,Freelancer,Beginner,Asia,14,14,199,59.65,4.1,26.3,PeoplePerHour
+1598,Content Writing,Freelancer,Beginner,Australia,23,7,173,55.03,3.1,18.63,Fiverr
+1599,Web Development,PeoplePerHour,Intermediate,Europe,65,26,2135,70.69,4.1,50.2,Freelancer
+1600,SEO,PeoplePerHour,Beginner,Australia,18,18,339,62.58,3.9,31.94,Fiverr
+1601,Content Writing,Freelancer,Beginner,North America,21,14,248,56.26,4.1,28.89,Freelancer
+1602,Digital Marketing,Fiverr,Intermediate,Australia,42,24,1205,82.52,4.4,37.77,Upwork
+1603,Graphic Design,Toptal,Expert,Australia,302,122,57034,95.77,4.8,84.92,PeoplePerHour
+1604,Graphic Design,Upwork,Beginner,Middle East,6,15,116,54.44,3.1,27.07,Fiverr
+1605,Content Writing,PeoplePerHour,Expert,North America,177,136,29335,92.66,4.5,78.49,PeoplePerHour
+1606,Graphic Design,Freelancer,Expert,Australia,327,64,21886,85.45,4.8,84.06,Upwork
+1607,Data Science,PeoplePerHour,Beginner,Europe,18,6,118,52.5,4.1,17.61,Freelancer
+1608,Graphic Design,PeoplePerHour,Intermediate,Middle East,97,30,2631,82.29,4.5,36.93,Upwork
+1609,Web Development,Freelancer,Expert,North America,372,148,48926,85.12,4.4,79.12,Toptal
+1610,SEO,Toptal,Expert,Australia,406,70,45541,97.46,4.6,81.04,Toptal
+1611,UI/UX Design,Fiverr,Intermediate,Asia,36,25,730,71.66,4.0,33.0,Freelancer
+1612,App Development,Upwork,Beginner,Asia,4,11,50,62.58,3.1,27.06,Fiverr
+1613,SEO,Toptal,Beginner,Europe,5,13,114,72.07,3.7,31.69,Fiverr
+1614,Data Science,Fiverr,Intermediate,Australia,96,25,2358,80.72,4.1,36.78,Freelancer
+1615,Data Science,PeoplePerHour,Intermediate,North America,34,31,1013,82.05,3.8,43.98,Upwork
+1616,App Development,PeoplePerHour,Beginner,Middle East,28,6,183,61.87,3.7,21.15,Fiverr
+1617,Digital Marketing,Fiverr,Beginner,Australia,29,10,279,71.6,3.1,17.97,Fiverr
+1618,Graphic Design,Toptal,Intermediate,Asia,63,39,3682,87.12,4.0,51.35,PeoplePerHour
+1619,Data Science,Fiverr,Beginner,Europe,13,11,159,66.56,3.5,17.92,PeoplePerHour
+1620,Content Writing,Toptal,Beginner,Asia,8,15,152,74.99,3.9,29.04,PeoplePerHour
+1621,Data Science,Upwork,Expert,Asia,396,139,66790,94.53,4.5,76.02,Toptal
+1622,SEO,PeoplePerHour,Beginner,Middle East,3,6,22,53.97,3.1,14.9,Freelancer
+1623,Web Development,Toptal,Intermediate,Europe,87,42,4642,75.88,4.0,45.71,Upwork
+1624,Content Writing,Toptal,Expert,Australia,332,107,57949,87.94,4.4,60.45,Upwork
+1625,Graphic Design,PeoplePerHour,Beginner,North America,15,10,145,56.21,3.5,30.45,PeoplePerHour
+1626,Data Science,Toptal,Beginner,North America,29,19,705,62.21,3.5,29.89,Freelancer
+1627,Web Development,Toptal,Expert,Australia,340,60,25674,85.81,4.7,73.88,PeoplePerHour
+1628,Digital Marketing,Fiverr,Intermediate,Middle East,91,31,2478,77.31,4.6,43.95,Fiverr
+1629,Data Science,PeoplePerHour,Intermediate,North America,82,30,3224,77.0,4.6,59.3,Fiverr
+1630,Data Science,PeoplePerHour,Expert,North America,361,147,65565,91.63,5.0,60.46,Toptal
+1631,App Development,Upwork,Beginner,Australia,6,7,58,64.57,3.4,25.27,PeoplePerHour
+1632,SEO,Freelancer,Expert,Europe,455,52,22457,94.37,4.9,75.08,Toptal
+1633,Digital Marketing,Upwork,Beginner,North America,19,16,353,60.23,3.5,33.86,PeoplePerHour
+1634,UI/UX Design,Upwork,Intermediate,Australia,39,42,2163,75.31,4.3,41.26,Upwork
+1635,Data Science,PeoplePerHour,Intermediate,Middle East,93,49,5408,82.89,4.6,40.46,PeoplePerHour
+1636,Graphic Design,Fiverr,Beginner,Australia,29,8,215,51.63,4.2,18.72,PeoplePerHour
+1637,Digital Marketing,Upwork,Expert,Middle East,339,69,32825,98.04,4.9,57.37,PeoplePerHour
+1638,SEO,Freelancer,Beginner,Australia,4,5,20,50.54,3.3,28.93,Freelancer
+1639,Digital Marketing,Fiverr,Beginner,North America,17,6,101,63.83,3.8,14.22,PeoplePerHour
+1640,App Development,Upwork,Expert,Asia,428,136,73607,91.53,4.5,81.79,Toptal
+1641,Content Writing,Toptal,Beginner,Europe,3,10,43,56.82,3.0,28.0,PeoplePerHour
+1642,UI/UX Design,Fiverr,Beginner,Europe,1,19,22,51.97,3.8,13.45,Freelancer
+1643,Data Science,Upwork,Beginner,Europe,14,13,282,63.33,3.6,26.84,Freelancer
+1644,Graphic Design,Upwork,Expert,Middle East,203,100,21539,87.62,4.7,78.78,Toptal
+1645,Web Development,Upwork,Expert,Middle East,263,116,45108,87.81,4.9,66.28,Toptal
+1646,Graphic Design,Freelancer,Expert,Middle East,249,125,25674,91.53,4.9,60.24,PeoplePerHour
+1647,App Development,Fiverr,Expert,Middle East,173,76,11322,96.23,4.7,78.96,Upwork
+1648,Graphic Design,Fiverr,Intermediate,Australia,87,20,1912,83.21,4.0,39.53,Upwork
+1649,Web Development,Fiverr,Expert,North America,154,52,8940,85.61,4.6,59.56,Toptal
+1650,Web Development,Fiverr,Intermediate,Australia,88,31,2853,81.01,3.9,55.93,Upwork
+1651,Graphic Design,PeoplePerHour,Intermediate,Asia,45,27,1530,84.36,3.8,51.02,Upwork
+1652,Data Science,Toptal,Intermediate,Middle East,70,35,3236,75.86,4.6,58.48,Upwork
+1653,UI/UX Design,Fiverr,Intermediate,Europe,35,41,1675,86.1,4.0,35.69,Upwork
+1654,Digital Marketing,Toptal,Expert,Australia,402,72,50535,95.51,5.0,67.82,Upwork
+1655,Content Writing,Toptal,Intermediate,Europe,73,25,2788,71.25,4.2,32.47,PeoplePerHour
+1656,Graphic Design,PeoplePerHour,Beginner,Europe,25,12,287,59.69,3.1,14.77,Fiverr
+1657,Digital Marketing,Fiverr,Beginner,North America,9,7,61,67.64,3.4,28.79,Freelancer
+1658,SEO,PeoplePerHour,Beginner,Middle East,17,17,300,55.87,3.1,24.73,PeoplePerHour
+1659,UI/UX Design,Fiverr,Beginner,North America,22,13,282,57.3,3.9,32.35,Freelancer
+1660,Data Science,Toptal,Beginner,Asia,4,19,93,57.25,4.2,30.41,Freelancer
+1661,Data Science,Freelancer,Expert,Middle East,213,77,15681,94.94,4.7,73.01,Toptal
+1662,Web Development,Toptal,Beginner,Europe,16,10,231,57.11,3.8,23.37,Freelancer
+1663,Content Writing,Toptal,Intermediate,North America,58,20,1509,87.0,4.4,52.63,Upwork
+1664,SEO,PeoplePerHour,Expert,Asia,164,123,24835,95.84,4.6,65.33,Upwork
+1665,Content Writing,PeoplePerHour,Beginner,Europe,7,9,64,55.34,3.3,15.83,Freelancer
+1666,Graphic Design,PeoplePerHour,Intermediate,Middle East,42,22,1136,73.01,4.3,43.9,Freelancer
+1667,Graphic Design,Fiverr,Expert,Asia,432,138,50344,86.55,4.5,62.28,Toptal
+1668,SEO,Toptal,Intermediate,North America,70,33,3807,72.06,4.0,33.89,PeoplePerHour
+1669,App Development,Fiverr,Beginner,Europe,10,7,59,52.11,3.1,23.4,Freelancer
+1670,Content Writing,Upwork,Intermediate,Australia,84,40,4034,83.24,4.0,40.58,PeoplePerHour
+1671,Graphic Design,Freelancer,Intermediate,Europe,80,29,2373,79.57,4.0,57.8,Freelancer
+1672,UI/UX Design,Toptal,Intermediate,Europe,48,32,2744,85.91,3.9,42.85,Freelancer
+1673,Content Writing,PeoplePerHour,Intermediate,Australia,73,47,3667,71.73,4.5,52.58,Freelancer
+1674,Web Development,Toptal,Beginner,Middle East,15,5,108,64.43,3.7,26.0,Fiverr
+1675,Web Development,PeoplePerHour,Expert,North America,337,131,46160,88.53,4.6,89.41,Toptal
+1676,Content Writing,Upwork,Beginner,Europe,16,13,266,71.84,3.6,13.61,Freelancer
+1677,App Development,Freelancer,Beginner,Asia,17,10,139,63.17,3.4,34.74,Fiverr
+1678,App Development,PeoplePerHour,Beginner,North America,11,15,153,68.99,3.9,29.72,PeoplePerHour
+1679,Web Development,Freelancer,Intermediate,Asia,63,22,1423,79.55,3.9,38.56,Freelancer
+1680,Graphic Design,Upwork,Intermediate,North America,87,21,1942,70.51,4.0,42.97,Freelancer
+1681,Graphic Design,Freelancer,Intermediate,Middle East,76,39,2155,71.79,4.5,30.01,PeoplePerHour
+1682,App Development,Toptal,Beginner,Europe,10,15,257,67.68,3.3,32.02,Freelancer
+1683,SEO,Toptal,Intermediate,Australia,39,45,2488,84.12,4.5,41.28,Freelancer
+1684,Data Science,PeoplePerHour,Expert,Europe,450,94,46001,90.65,4.8,87.12,Upwork
+1685,Content Writing,Freelancer,Intermediate,Australia,87,22,1836,73.99,3.9,42.5,Freelancer
+1686,Graphic Design,Upwork,Expert,Asia,263,109,42992,91.36,4.9,79.31,Toptal
+1687,Web Development,Toptal,Beginner,North America,14,16,275,68.62,3.5,12.09,Freelancer
+1688,Web Development,Upwork,Beginner,Australia,22,11,343,73.57,3.6,12.82,Freelancer
+1689,Graphic Design,Toptal,Beginner,North America,16,12,253,58.54,4.2,29.97,Fiverr
+1690,Graphic Design,Upwork,Beginner,North America,27,12,441,71.76,3.8,16.12,Freelancer
+1691,Web Development,Freelancer,Intermediate,Australia,92,31,2407,73.14,4.0,47.49,PeoplePerHour
+1692,UI/UX Design,Toptal,Expert,Asia,117,135,22405,90.35,4.9,64.71,Toptal
+1693,UI/UX Design,Toptal,Intermediate,Middle East,65,31,3301,75.36,4.2,37.74,Upwork
+1694,App Development,Toptal,Intermediate,Middle East,60,22,2040,86.23,4.2,58.24,PeoplePerHour
+1695,Content Writing,PeoplePerHour,Beginner,Middle East,9,11,106,64.73,3.9,29.34,Fiverr
+1696,Data Science,Upwork,Intermediate,Asia,60,43,2715,74.15,4.0,55.53,Freelancer
+1697,Graphic Design,Upwork,Beginner,Europe,14,16,291,69.93,3.1,14.56,PeoplePerHour
+1698,Content Writing,Fiverr,Beginner,North America,6,18,125,50.88,3.8,23.37,Fiverr
+1699,UI/UX Design,Toptal,Beginner,Asia,29,17,676,72.13,4.0,19.54,Fiverr
+1700,Data Science,Upwork,Intermediate,Europe,92,46,6281,79.21,4.5,31.12,Freelancer
+1701,Content Writing,PeoplePerHour,Beginner,Europe,28,6,167,51.03,3.1,18.13,Fiverr
+1702,App Development,Toptal,Beginner,Middle East,16,5,132,53.6,3.2,16.16,PeoplePerHour
+1703,Digital Marketing,Toptal,Beginner,Australia,6,7,72,56.57,3.7,30.55,Freelancer
+1704,Content Writing,Freelancer,Beginner,Middle East,29,19,469,71.98,3.2,31.54,Fiverr
+1705,UI/UX Design,Freelancer,Beginner,Europe,3,14,38,53.37,3.3,34.34,Fiverr
+1706,App Development,Freelancer,Intermediate,North America,50,35,1409,80.61,3.9,37.78,Freelancer
+1707,Data Science,Toptal,Expert,Middle East,495,126,103280,89.69,4.5,60.29,PeoplePerHour
+1708,App Development,Toptal,Intermediate,Australia,76,44,5554,77.67,4.0,36.64,Freelancer
+1709,Web Development,Toptal,Beginner,North America,2,10,35,64.61,3.5,10.86,Fiverr
+1710,UI/UX Design,PeoplePerHour,Expert,Asia,392,87,34596,88.36,5.0,81.08,Upwork
+1711,SEO,PeoplePerHour,Intermediate,North America,76,28,2463,79.22,4.5,58.4,Upwork
+1712,Web Development,Freelancer,Expert,North America,276,149,32786,98.44,4.5,80.39,Upwork
+1713,SEO,Fiverr,Beginner,North America,10,10,119,59.5,3.1,18.38,Fiverr
+1714,Data Science,Upwork,Intermediate,Middle East,43,28,1321,87.88,4.6,44.69,Freelancer
+1715,UI/UX Design,Upwork,Intermediate,Europe,67,41,2953,72.94,4.0,37.42,Fiverr
+1716,UI/UX Design,Toptal,Expert,Asia,307,83,32870,98.61,4.6,65.84,Toptal
+1717,Content Writing,Toptal,Expert,Asia,242,57,22822,97.91,4.4,74.84,Upwork
+1718,Data Science,Upwork,Intermediate,Asia,94,27,3115,83.05,3.8,35.24,Fiverr
+1719,Digital Marketing,Upwork,Beginner,Europe,10,14,164,60.89,3.7,25.72,PeoplePerHour
+1720,Digital Marketing,Freelancer,Beginner,North America,18,16,273,65.52,4.1,18.78,Freelancer
+1721,Web Development,Freelancer,Expert,Australia,495,58,29321,88.47,4.5,89.68,Upwork
+1722,Content Writing,Fiverr,Expert,Middle East,259,131,31584,98.32,4.9,85.41,Upwork
+1723,Graphic Design,Freelancer,Intermediate,North America,91,46,3830,78.49,4.5,49.36,Upwork
+1724,Web Development,Upwork,Expert,Europe,150,140,32740,87.22,4.6,63.05,Toptal
+1725,Web Development,Toptal,Expert,Australia,186,130,42161,89.43,5.0,83.36,Toptal
+1726,Digital Marketing,Toptal,Intermediate,Asia,30,41,2145,86.35,4.2,52.39,Fiverr
+1727,Content Writing,Fiverr,Beginner,North America,7,14,92,53.71,3.5,34.11,Fiverr
+1728,Graphic Design,Fiverr,Beginner,Europe,9,18,141,53.95,3.6,34.16,Fiverr
+1729,Content Writing,Fiverr,Intermediate,North America,80,46,3897,71.01,4.1,53.34,Freelancer
+1730,SEO,Toptal,Beginner,Europe,9,15,205,65.92,3.3,20.46,PeoplePerHour
+1731,Content Writing,PeoplePerHour,Beginner,Europe,9,17,151,64.55,3.9,31.5,PeoplePerHour
+1732,Digital Marketing,Freelancer,Expert,Australia,207,119,23686,86.97,4.8,65.93,PeoplePerHour
+1733,UI/UX Design,Fiverr,Intermediate,Asia,33,33,1023,86.22,4.4,46.19,Upwork
+1734,Graphic Design,PeoplePerHour,Expert,Europe,427,64,27529,98.66,5.0,57.65,PeoplePerHour
+1735,Digital Marketing,Upwork,Intermediate,Australia,67,44,3266,78.96,4.1,39.78,Freelancer
+1736,Digital Marketing,Upwork,Expert,Middle East,468,119,62083,89.55,4.7,56.6,PeoplePerHour
+1737,Graphic Design,Fiverr,Beginner,Europe,2,16,29,74.11,3.7,18.34,PeoplePerHour
+1738,Digital Marketing,Fiverr,Intermediate,Australia,47,24,1101,80.88,4.0,36.01,Freelancer
+1739,Digital Marketing,Upwork,Expert,Middle East,221,112,26406,89.74,4.6,58.39,Toptal
+1740,Data Science,Upwork,Beginner,North America,19,13,334,57.86,3.8,27.21,Freelancer
+1741,App Development,Freelancer,Expert,Middle East,203,100,21428,97.26,4.9,67.12,Upwork
+1742,SEO,Fiverr,Beginner,Middle East,11,15,185,54.41,3.8,17.29,Freelancer
+1743,Content Writing,Fiverr,Intermediate,Asia,65,45,3241,82.74,3.9,54.51,PeoplePerHour
+1744,Digital Marketing,PeoplePerHour,Expert,Australia,142,82,12234,94.28,4.8,65.97,Upwork
+1745,SEO,Upwork,Intermediate,North America,87,42,5537,72.69,4.1,42.46,Freelancer
+1746,Data Science,Freelancer,Beginner,Middle East,21,12,253,51.03,3.6,10.32,PeoplePerHour
+1747,Graphic Design,Toptal,Beginner,Europe,23,17,474,69.59,3.5,31.6,Freelancer
+1748,Graphic Design,Upwork,Intermediate,Australia,34,31,1393,81.64,4.6,40.34,Upwork
+1749,UI/UX Design,Freelancer,Intermediate,Australia,74,49,3596,70.29,4.2,33.71,Upwork
+1750,Content Writing,Freelancer,Expert,Australia,426,79,24634,88.78,4.4,82.77,PeoplePerHour
+1751,Web Development,Fiverr,Beginner,Europe,1,9,8,71.8,3.5,14.49,Fiverr
+1752,Graphic Design,Fiverr,Expert,Middle East,392,75,34679,87.83,4.4,71.86,Upwork
+1753,App Development,Fiverr,Intermediate,Middle East,85,46,3667,85.72,4.0,31.22,Freelancer
+1754,Graphic Design,Fiverr,Beginner,Middle East,1,10,11,54.06,3.1,34.14,Fiverr
+1755,SEO,Fiverr,Beginner,Australia,29,10,274,58.45,3.4,31.7,Freelancer
+1756,Data Science,Upwork,Expert,Middle East,366,107,56303,90.23,4.7,77.77,PeoplePerHour
+1757,UI/UX Design,Upwork,Intermediate,Asia,81,36,3940,82.86,4.2,50.5,Upwork
+1758,Graphic Design,Upwork,Intermediate,Asia,38,24,1292,78.18,4.3,46.02,Fiverr
+1759,Digital Marketing,PeoplePerHour,Beginner,Australia,10,14,150,71.85,3.4,13.21,Fiverr
+1760,Digital Marketing,Toptal,Beginner,North America,1,10,17,53.95,3.0,29.62,Fiverr
+1761,App Development,Toptal,Expert,Australia,422,79,46664,87.1,4.8,75.58,Toptal
+1762,SEO,Freelancer,Expert,Australia,438,64,27938,96.43,4.8,69.01,Toptal
+1763,Data Science,Fiverr,Beginner,North America,22,5,119,72.29,3.6,33.16,Fiverr
+1764,Digital Marketing,PeoplePerHour,Beginner,Europe,18,15,310,53.75,3.6,15.31,Fiverr
+1765,App Development,Upwork,Beginner,Asia,10,5,75,60.82,3.4,13.07,Fiverr
+1766,App Development,Freelancer,Expert,Middle East,472,95,35753,88.35,4.6,75.72,Toptal
+1767,SEO,Toptal,Expert,Australia,274,67,32213,91.87,4.9,74.14,Toptal
+1768,Data Science,Upwork,Beginner,Middle East,11,17,248,56.86,3.5,34.05,Freelancer
+1769,Data Science,Freelancer,Expert,Europe,327,80,25065,93.84,4.5,60.63,Toptal
+1770,Digital Marketing,Fiverr,Intermediate,Australia,68,41,2817,74.36,4.1,59.56,Upwork
+1771,App Development,Upwork,Intermediate,Europe,68,28,2312,76.89,3.9,58.91,Fiverr
+1772,UI/UX Design,Upwork,Beginner,Australia,2,10,30,50.01,3.9,28.67,Freelancer
+1773,Data Science,Fiverr,Intermediate,North America,31,33,908,87.94,4.4,58.6,Upwork
+1774,Web Development,Fiverr,Beginner,Middle East,7,13,97,51.2,3.6,27.46,Freelancer
+1775,Data Science,Upwork,Beginner,North America,4,18,110,60.91,4.0,25.63,Freelancer
+1776,Digital Marketing,PeoplePerHour,Intermediate,Australia,64,35,2734,70.95,3.9,48.81,Freelancer
+1777,SEO,Freelancer,Intermediate,Europe,54,46,2098,80.83,4.6,36.04,Freelancer
+1778,Web Development,Upwork,Beginner,Australia,6,7,58,58.84,3.3,24.3,Freelancer
+1779,Web Development,PeoplePerHour,Expert,North America,431,116,62982,89.9,4.7,59.97,Upwork
+1780,Digital Marketing,Freelancer,Intermediate,Europe,59,36,2161,78.81,3.9,41.87,Freelancer
+1781,App Development,Toptal,Beginner,North America,23,13,513,54.18,3.6,25.5,Freelancer
+1782,Digital Marketing,Toptal,Beginner,Middle East,23,5,180,73.53,3.7,22.53,Freelancer
+1783,SEO,Fiverr,Intermediate,North America,92,28,2297,83.58,3.9,56.07,Freelancer
+1784,UI/UX Design,Fiverr,Intermediate,Europe,52,29,1680,78.43,4.3,48.64,PeoplePerHour
+1785,Digital Marketing,Freelancer,Expert,Europe,243,147,26798,85.4,4.6,87.57,Upwork
+1786,App Development,Toptal,Beginner,Middle East,11,15,229,64.43,3.7,22.29,Freelancer
+1787,App Development,Toptal,Beginner,North America,22,10,376,67.08,3.6,26.68,Fiverr
+1788,Digital Marketing,Toptal,Beginner,Middle East,22,5,165,65.21,3.9,19.35,Freelancer
+1789,Data Science,PeoplePerHour,Intermediate,North America,63,31,1918,86.49,4.6,57.81,Upwork
+1790,Web Development,Freelancer,Beginner,Europe,26,11,210,69.06,3.9,30.36,Fiverr
+1791,App Development,Toptal,Intermediate,Australia,58,39,2963,86.21,4.1,43.82,Upwork
+1792,Content Writing,PeoplePerHour,Beginner,Europe,2,6,14,74.88,3.2,12.32,Fiverr
+1793,App Development,Fiverr,Beginner,Asia,21,15,313,70.16,3.3,19.32,Freelancer
+1794,Content Writing,PeoplePerHour,Expert,Middle East,332,100,34385,91.69,4.8,78.14,Toptal
+1795,Web Development,Fiverr,Intermediate,Europe,30,29,727,80.4,4.1,36.15,PeoplePerHour
+1796,Digital Marketing,Fiverr,Expert,North America,205,132,29263,90.78,5.0,69.01,Toptal
+1797,App Development,Freelancer,Beginner,Middle East,22,13,305,71.96,4.1,24.59,Fiverr
+1798,App Development,Fiverr,Beginner,Middle East,10,11,113,57.18,3.1,17.76,Freelancer
+1799,Web Development,Upwork,Intermediate,Australia,74,28,3173,84.99,4.1,35.22,Freelancer
+1800,Digital Marketing,PeoplePerHour,Expert,Middle East,236,61,17160,94.07,4.6,73.57,Upwork
+1801,Web Development,PeoplePerHour,Expert,Europe,403,57,26191,93.22,4.3,58.74,Upwork
+1802,Digital Marketing,Freelancer,Expert,Australia,300,90,26640,93.34,4.4,62.08,Toptal
+1803,Content Writing,Toptal,Expert,Europe,434,77,46672,93.87,4.8,83.22,Upwork
+1804,Data Science,Upwork,Expert,Asia,403,107,45616,98.37,4.8,89.79,Upwork
+1805,Graphic Design,Fiverr,Beginner,Asia,5,10,56,56.71,3.5,19.47,Freelancer
+1806,Graphic Design,PeoplePerHour,Intermediate,Australia,95,34,3165,79.38,4.3,32.74,Freelancer
+1807,SEO,Toptal,Expert,North America,148,133,26620,92.55,4.6,89.04,Upwork
+1808,Digital Marketing,Fiverr,Intermediate,Australia,60,29,1643,84.94,4.4,49.85,Upwork
+1809,Data Science,PeoplePerHour,Expert,Middle East,494,121,62148,91.29,4.5,78.88,PeoplePerHour
+1810,SEO,PeoplePerHour,Expert,Middle East,251,125,28592,97.64,4.3,73.03,Toptal
+1811,UI/UX Design,PeoplePerHour,Expert,North America,269,124,39454,97.45,4.6,86.41,Upwork
+1812,App Development,Freelancer,Beginner,North America,2,10,17,54.11,3.3,28.57,Fiverr
+1813,Web Development,Fiverr,Beginner,Middle East,27,6,138,53.48,4.2,21.08,PeoplePerHour
+1814,Web Development,Freelancer,Intermediate,Asia,84,48,4322,87.25,3.9,49.31,Fiverr
+1815,Web Development,Fiverr,Beginner,North America,4,9,38,69.15,3.9,26.55,PeoplePerHour
+1816,UI/UX Design,Toptal,Beginner,North America,21,7,179,51.52,3.1,22.65,Freelancer
+1817,Web Development,PeoplePerHour,Intermediate,North America,39,30,1447,73.54,3.9,36.4,Freelancer
+1818,App Development,Fiverr,Beginner,Middle East,15,6,75,74.18,3.1,21.78,Freelancer
+1819,Digital Marketing,Toptal,Intermediate,Europe,77,42,5605,82.66,3.9,54.39,Freelancer
+1820,Data Science,Toptal,Expert,Europe,389,102,62119,98.06,4.8,87.49,Upwork
+1821,Digital Marketing,Fiverr,Intermediate,Australia,56,23,1437,75.14,4.0,44.07,Upwork
+1822,UI/UX Design,Fiverr,Expert,Australia,296,54,18110,87.52,4.7,84.22,Toptal
+1823,Content Writing,Upwork,Expert,Europe,427,76,36865,95.05,4.9,77.44,Toptal
+1824,SEO,PeoplePerHour,Beginner,North America,1,17,16,52.28,3.3,17.12,Freelancer
+1825,Data Science,Toptal,Beginner,Asia,29,6,232,61.73,4.1,27.99,Fiverr
+1826,Web Development,Upwork,Beginner,Europe,25,15,555,64.05,3.7,33.95,Freelancer
+1827,App Development,Freelancer,Intermediate,Asia,86,49,3852,85.06,4.4,40.58,PeoplePerHour
+1828,Content Writing,Toptal,Intermediate,Asia,90,29,3159,81.14,4.4,50.3,Freelancer
+1829,Web Development,Toptal,Expert,Asia,136,52,12448,94.56,5.0,65.52,PeoplePerHour
+1830,App Development,Upwork,Beginner,Europe,2,17,39,53.45,3.0,13.42,Fiverr
+1831,SEO,Toptal,Intermediate,North America,45,39,2485,71.63,4.1,30.19,Freelancer
+1832,Graphic Design,Upwork,Intermediate,Middle East,92,29,3083,75.0,3.8,33.6,PeoplePerHour
+1833,Digital Marketing,Upwork,Beginner,Europe,28,7,243,58.05,3.4,24.09,PeoplePerHour
+1834,Data Science,Upwork,Beginner,Middle East,20,5,140,64.08,3.8,30.04,Freelancer
+1835,Graphic Design,Toptal,Intermediate,Australia,56,35,2946,83.19,4.0,41.14,Upwork
+1836,SEO,Toptal,Expert,Europe,266,89,30973,90.13,4.5,58.56,Upwork
+1837,Web Development,Fiverr,Intermediate,Europe,59,38,2113,81.29,3.9,35.17,Freelancer
+1838,Content Writing,Freelancer,Intermediate,North America,35,42,1428,77.21,4.3,54.28,Freelancer
+1839,Web Development,Fiverr,Beginner,Australia,22,11,219,50.03,4.1,17.65,Fiverr
+1840,Graphic Design,Freelancer,Intermediate,Middle East,65,36,2133,78.23,3.9,42.15,Upwork
+1841,App Development,Upwork,Expert,Europe,479,126,74610,87.28,4.7,77.08,PeoplePerHour
+1842,Content Writing,PeoplePerHour,Expert,Europe,240,50,11818,90.28,4.4,55.58,Upwork
+1843,App Development,Fiverr,Expert,Europe,463,116,46625,88.68,4.5,61.81,PeoplePerHour
+1844,Content Writing,Freelancer,Beginner,North America,15,19,277,72.58,3.5,30.27,PeoplePerHour
+1845,Web Development,Freelancer,Beginner,Middle East,22,11,220,60.11,3.9,33.84,Fiverr
+1846,Web Development,Fiverr,Intermediate,North America,66,26,1439,78.85,4.5,36.99,Freelancer
+1847,UI/UX Design,Fiverr,Intermediate,Middle East,70,22,1471,87.45,4.4,52.53,PeoplePerHour
+1848,Digital Marketing,Fiverr,Beginner,Middle East,3,19,56,57.31,3.7,17.98,Fiverr
+1849,Graphic Design,Toptal,Intermediate,Europe,68,21,2326,71.44,4.1,35.46,Fiverr
+1850,Web Development,Upwork,Intermediate,Asia,59,31,2122,84.28,4.1,45.06,Freelancer
+1851,UI/UX Design,Fiverr,Intermediate,Europe,47,37,1959,85.9,4.2,48.28,PeoplePerHour
+1852,Web Development,PeoplePerHour,Beginner,Middle East,28,5,133,51.55,3.1,30.74,Fiverr
+1853,UI/UX Design,Fiverr,Beginner,Asia,5,10,54,64.89,3.9,22.65,Freelancer
+1854,Web Development,Fiverr,Intermediate,North America,96,41,4361,72.61,3.8,48.74,Upwork
+1855,Data Science,Upwork,Beginner,North America,24,6,164,68.33,3.7,14.25,PeoplePerHour
+1856,Data Science,PeoplePerHour,Beginner,Europe,14,13,195,68.31,3.8,29.81,Fiverr
+1857,Data Science,Upwork,Intermediate,Asia,94,22,2634,78.88,4.3,35.43,Freelancer
+1858,Graphic Design,Upwork,Intermediate,Europe,77,24,2804,84.5,4.3,46.96,Upwork
+1859,App Development,Upwork,Expert,Australia,448,142,76897,98.9,4.8,62.61,Toptal
+1860,App Development,Toptal,Intermediate,Europe,30,21,1028,76.47,4.2,58.97,Upwork
+1861,Data Science,Upwork,Intermediate,Middle East,64,36,3299,81.2,4.2,53.38,Upwork
+1862,Data Science,Fiverr,Expert,Australia,467,134,74604,98.75,4.6,77.35,Toptal
+1863,Web Development,Fiverr,Beginner,North America,10,12,118,66.79,3.4,22.24,Fiverr
+1864,Digital Marketing,PeoplePerHour,Beginner,North America,23,15,384,51.91,4.1,23.26,Fiverr
+1865,Data Science,Toptal,Expert,Europe,117,145,21739,97.2,4.8,66.11,Upwork
+1866,Content Writing,Toptal,Beginner,North America,7,11,114,74.9,3.7,10.83,Fiverr
+1867,UI/UX Design,Freelancer,Intermediate,North America,53,43,1829,79.63,4.4,56.89,Upwork
+1868,App Development,Toptal,Intermediate,Asia,90,43,5904,70.12,4.2,42.52,PeoplePerHour
+1869,Web Development,PeoplePerHour,Beginner,Middle East,14,17,216,59.7,3.2,15.75,Freelancer
+1870,Digital Marketing,Freelancer,Intermediate,North America,48,40,1994,87.7,4.0,33.08,Upwork
+1871,Graphic Design,Upwork,Beginner,Australia,2,7,21,72.24,3.8,13.64,Freelancer
+1872,Digital Marketing,Fiverr,Beginner,Asia,2,7,16,61.35,3.6,31.26,PeoplePerHour
+1873,UI/UX Design,Toptal,Beginner,North America,6,19,192,70.23,3.7,25.87,Freelancer
+1874,Web Development,Fiverr,Expert,Asia,433,56,20389,93.15,4.7,71.83,Toptal
+1875,UI/UX Design,PeoplePerHour,Beginner,Middle East,21,8,183,73.53,3.9,23.53,PeoplePerHour
+1876,Digital Marketing,Fiverr,Beginner,Australia,7,6,48,54.63,3.7,28.06,PeoplePerHour
+1877,App Development,Upwork,Intermediate,North America,91,47,6557,86.75,4.5,34.15,PeoplePerHour
+1878,Web Development,PeoplePerHour,Intermediate,Middle East,51,35,1958,87.88,4.2,51.42,PeoplePerHour
+1879,Web Development,Freelancer,Intermediate,Europe,95,25,1841,83.21,4.5,37.55,Upwork
+1880,UI/UX Design,Freelancer,Intermediate,Asia,34,29,724,86.97,4.2,34.52,PeoplePerHour
+1881,Graphic Design,Upwork,Expert,North America,231,73,21468,85.74,4.7,59.36,Toptal
+1882,App Development,Fiverr,Intermediate,Asia,45,49,2257,83.18,4.1,37.96,Freelancer
+1883,Graphic Design,Upwork,Intermediate,Middle East,73,36,2982,74.13,3.9,53.47,PeoplePerHour
+1884,UI/UX Design,PeoplePerHour,Expert,Europe,124,104,15535,94.88,4.4,82.48,Toptal
+1885,Web Development,Toptal,Intermediate,North America,96,46,6420,83.62,4.1,51.46,Upwork
+1886,Data Science,Freelancer,Expert,Europe,333,126,40792,98.05,4.9,62.02,Toptal
+1887,Digital Marketing,Toptal,Intermediate,Middle East,66,25,2028,79.18,3.9,43.57,Upwork
+1888,Data Science,Fiverr,Beginner,Middle East,16,15,276,56.56,3.4,13.59,Fiverr
+1889,Graphic Design,Freelancer,Beginner,Asia,18,10,155,55.93,3.7,34.72,Fiverr
+1890,Data Science,Fiverr,Beginner,North America,22,12,264,74.33,4.2,26.25,Fiverr
+1891,Web Development,Freelancer,Intermediate,Australia,71,44,2888,82.8,4.4,33.46,Freelancer
+1892,Data Science,Freelancer,Beginner,North America,3,17,47,62.68,3.9,27.64,Fiverr
+1893,Digital Marketing,Toptal,Beginner,Asia,8,17,192,69.35,3.3,17.2,PeoplePerHour
+1894,Digital Marketing,Fiverr,Expert,North America,280,98,26325,91.5,4.4,73.05,Toptal
+1895,Content Writing,Freelancer,Expert,Middle East,306,50,13411,98.85,4.5,84.34,Toptal
+1896,Digital Marketing,Freelancer,Expert,North America,317,121,29438,86.33,4.4,82.75,Toptal
+1897,Content Writing,PeoplePerHour,Beginner,Asia,11,17,204,65.36,3.6,24.97,Fiverr
+1898,Data Science,PeoplePerHour,Intermediate,Australia,81,39,3272,77.4,3.8,50.06,PeoplePerHour
+1899,Digital Marketing,Toptal,Intermediate,Australia,73,35,3246,83.29,4.0,47.24,Freelancer
+1900,Web Development,Freelancer,Intermediate,Middle East,88,28,2302,72.94,4.3,54.4,Upwork
+1901,Digital Marketing,Freelancer,Intermediate,Australia,75,49,2890,84.69,4.4,54.86,Upwork
+1902,Content Writing,Upwork,Intermediate,Asia,79,22,2706,76.11,4.2,50.01,Upwork
+1903,Graphic Design,PeoplePerHour,Expert,Australia,142,96,14348,88.39,4.5,86.44,Toptal
+1904,Data Science,Freelancer,Beginner,Australia,21,17,338,72.94,3.3,23.83,Fiverr
+1905,SEO,Fiverr,Expert,Europe,301,127,43022,87.26,4.8,83.31,PeoplePerHour
+1906,Data Science,PeoplePerHour,Intermediate,Middle East,89,36,3752,81.72,4.5,38.02,Freelancer
+1907,Digital Marketing,Fiverr,Beginner,Asia,19,5,84,55.44,3.2,18.96,Freelancer
+1908,Graphic Design,Toptal,Beginner,Europe,11,18,322,55.85,3.1,20.73,Freelancer
+1909,App Development,PeoplePerHour,Beginner,Europe,2,10,23,71.48,3.0,11.26,Freelancer
+1910,Web Development,Upwork,Beginner,Europe,7,10,98,61.58,3.1,34.91,Freelancer
+1911,Data Science,Toptal,Expert,Europe,336,140,74502,87.56,4.8,86.04,Upwork
+1912,App Development,PeoplePerHour,Intermediate,Asia,39,21,815,75.03,4.4,47.36,Upwork
+1913,Content Writing,Freelancer,Intermediate,Asia,57,30,1449,75.72,4.2,53.42,PeoplePerHour
+1914,Graphic Design,Toptal,Expert,Europe,402,82,47174,94.52,4.4,85.52,Upwork
+1915,Data Science,Toptal,Beginner,North America,2,10,25,58.42,3.5,32.74,PeoplePerHour
+1916,Content Writing,PeoplePerHour,Expert,Middle East,378,101,42279,85.5,4.5,79.27,Toptal
+1917,UI/UX Design,Freelancer,Beginner,Asia,17,7,113,69.37,3.3,18.11,Fiverr
+1918,SEO,Upwork,Expert,Europe,461,57,36552,90.33,4.7,56.03,Toptal
+1919,UI/UX Design,Toptal,Expert,Middle East,244,116,39172,90.21,4.7,75.14,Toptal
+1920,Web Development,Upwork,Expert,Asia,309,51,23640,95.65,4.7,57.37,Toptal
+1921,Web Development,PeoplePerHour,Beginner,Australia,2,9,16,57.95,3.0,16.78,Fiverr
+1922,UI/UX Design,Toptal,Intermediate,Asia,56,28,2306,70.65,3.9,50.98,Upwork
+1923,SEO,Upwork,Beginner,Asia,18,12,280,51.12,3.1,26.43,Fiverr
+1924,Graphic Design,Upwork,Intermediate,North America,62,24,1969,70.59,4.0,56.13,Upwork
+1925,Digital Marketing,PeoplePerHour,Intermediate,Asia,63,48,3902,80.71,4.2,30.13,Freelancer
+1926,Web Development,Fiverr,Beginner,Asia,14,14,158,62.37,3.8,22.62,Freelancer
+1927,Data Science,Upwork,Beginner,Asia,22,8,208,72.41,3.4,12.4,Fiverr
+1928,Content Writing,Freelancer,Intermediate,Australia,99,26,2231,82.16,4.3,49.99,Upwork
+1929,Graphic Design,Toptal,Beginner,Australia,29,12,617,63.81,3.2,29.86,Fiverr
+1930,Content Writing,Fiverr,Intermediate,Australia,73,34,2091,84.48,4.5,47.18,Freelancer
+1931,UI/UX Design,Toptal,Intermediate,North America,37,48,3057,77.44,4.2,32.47,PeoplePerHour
+1932,UI/UX Design,Toptal,Expert,Middle East,354,97,59106,94.1,4.9,84.08,PeoplePerHour
+1933,Data Science,Upwork,Beginner,Europe,1,8,9,72.98,4.1,22.1,Fiverr
+1934,SEO,Upwork,Expert,Australia,422,144,88633,97.76,4.5,81.88,Toptal
+1935,Content Writing,Toptal,Beginner,Asia,5,5,33,62.14,3.4,17.85,Fiverr
+1936,App Development,Toptal,Beginner,Australia,20,6,146,58.06,3.6,28.76,Fiverr
+1937,Graphic Design,Fiverr,Beginner,Europe,28,6,139,70.17,3.4,31.46,PeoplePerHour
+1938,UI/UX Design,PeoplePerHour,Expert,Europe,329,136,55333,90.69,4.7,61.82,Upwork
+1939,App Development,Upwork,Intermediate,Asia,70,40,3409,85.74,4.5,36.83,PeoplePerHour
+1940,UI/UX Design,Toptal,Expert,Middle East,272,122,52964,90.23,4.8,66.44,Upwork
+1941,UI/UX Design,PeoplePerHour,Expert,Middle East,483,66,38605,85.73,4.9,79.53,Toptal
+1942,Content Writing,PeoplePerHour,Intermediate,Australia,68,20,1611,87.7,4.3,36.08,Upwork
+1943,Web Development,Toptal,Intermediate,Australia,45,25,1390,83.17,3.9,53.89,Fiverr
+1944,SEO,Upwork,Expert,North America,376,129,59725,85.92,4.8,60.75,PeoplePerHour
+1945,SEO,Fiverr,Beginner,North America,29,18,603,69.22,3.9,26.77,Fiverr
+1946,Digital Marketing,Freelancer,Expert,Middle East,390,138,42907,96.47,4.6,61.8,Toptal
+1947,SEO,Fiverr,Intermediate,Europe,99,49,5183,70.94,3.9,51.05,Upwork
+1948,Web Development,Toptal,Expert,North America,176,76,17596,95.27,4.8,82.46,Toptal
+1949,Data Science,Toptal,Intermediate,Asia,32,23,1022,82.9,4.0,34.99,Upwork
+1950,UI/UX Design,PeoplePerHour,Beginner,Middle East,2,10,18,57.26,3.8,12.46,Freelancer
+1951,Data Science,Freelancer,Beginner,Australia,17,11,166,70.71,3.3,27.1,PeoplePerHour
+1952,UI/UX Design,Upwork,Intermediate,Europe,62,26,2146,77.65,3.9,44.16,Upwork
+1953,UI/UX Design,Toptal,Expert,Europe,165,57,15151,87.18,4.6,77.02,Upwork
+1954,UI/UX Design,Freelancer,Beginner,North America,14,15,155,68.49,4.1,13.43,Freelancer
+1955,App Development,Upwork,Intermediate,Middle East,74,22,2007,84.92,3.9,57.65,Freelancer
+1956,SEO,PeoplePerHour,Expert,Europe,479,56,29880,85.2,4.7,74.3,PeoplePerHour
+1957,Graphic Design,Fiverr,Intermediate,Asia,39,21,802,85.99,4.2,52.17,Upwork
+1958,Graphic Design,PeoplePerHour,Beginner,Australia,12,16,182,69.92,3.1,34.97,Freelancer
+1959,Data Science,Freelancer,Intermediate,Australia,74,32,1777,73.6,4.4,56.63,Upwork
+1960,Digital Marketing,Upwork,Intermediate,Australia,67,22,1692,77.78,4.1,58.8,PeoplePerHour
+1961,Graphic Design,Fiverr,Intermediate,Middle East,60,43,2374,76.18,4.5,33.58,Upwork
+1962,Graphic Design,Toptal,Intermediate,Asia,69,46,5004,86.0,4.4,57.8,Upwork
+1963,Graphic Design,PeoplePerHour,Intermediate,Asia,30,32,981,70.22,4.3,40.77,Upwork
+1964,Content Writing,PeoplePerHour,Expert,Asia,221,144,29899,87.15,4.3,75.26,Upwork
+1965,Digital Marketing,Upwork,Beginner,Australia,15,14,242,64.72,3.8,26.22,Fiverr
+1966,Data Science,Freelancer,Intermediate,Middle East,61,45,2887,83.97,4.0,44.98,Upwork
+1967,Content Writing,Toptal,Intermediate,Australia,30,41,1958,75.56,4.4,47.07,Upwork
+1968,SEO,Upwork,Intermediate,North America,49,43,3130,81.68,4.0,41.16,Upwork
+1969,App Development,Toptal,Beginner,Asia,28,8,364,71.66,4.1,15.43,PeoplePerHour
+1970,Data Science,Upwork,Intermediate,Middle East,53,27,1558,74.45,4.5,57.28,Freelancer
+1971,Web Development,Upwork,Beginner,Australia,11,6,81,50.03,3.9,28.49,Fiverr
+1972,Content Writing,Upwork,Intermediate,North America,73,41,3605,86.48,4.1,57.01,Freelancer
+1973,Digital Marketing,PeoplePerHour,Beginner,Australia,5,8,47,69.92,3.9,11.99,PeoplePerHour
+1974,Content Writing,Freelancer,Beginner,Europe,20,16,323,70.14,3.7,13.38,Fiverr
+1975,App Development,Upwork,Beginner,Asia,9,6,77,68.98,4.1,25.02,Freelancer
+1976,SEO,Upwork,Intermediate,North America,81,49,5674,80.37,4.1,59.72,PeoplePerHour
+1977,Graphic Design,Fiverr,Expert,Middle East,144,94,13581,95.84,4.6,85.88,Toptal
+1978,SEO,Fiverr,Expert,Europe,369,89,37009,94.33,5.0,69.9,Toptal
+1979,Content Writing,Toptal,Intermediate,Asia,92,36,4968,87.67,3.9,50.14,Upwork
+1980,SEO,Fiverr,Expert,Australia,302,133,44063,98.99,4.6,60.23,Toptal
+1981,Web Development,Toptal,Intermediate,Asia,48,44,2590,74.12,4.0,45.57,Freelancer
+1982,Data Science,Upwork,Intermediate,North America,61,40,3465,79.2,3.9,56.83,Upwork
+1983,UI/UX Design,Upwork,Intermediate,Australia,89,36,3415,82.21,4.2,43.13,PeoplePerHour
+1984,SEO,Freelancer,Expert,North America,401,143,61043,89.91,4.9,74.48,Toptal
+1985,Graphic Design,Toptal,Expert,North America,311,101,49986,86.94,4.9,81.24,Upwork
+1986,SEO,Freelancer,Beginner,Middle East,28,18,469,64.84,3.0,16.95,Freelancer
+1987,Content Writing,PeoplePerHour,Beginner,Middle East,2,15,29,57.39,3.8,11.28,Fiverr
+1988,UI/UX Design,Freelancer,Beginner,North America,28,9,210,74.87,3.4,28.4,Freelancer
+1989,UI/UX Design,Upwork,Beginner,Europe,12,7,115,56.98,3.4,23.67,Fiverr
+1990,SEO,PeoplePerHour,Intermediate,Asia,40,31,1513,86.61,4.0,48.14,Freelancer
+1991,Content Writing,PeoplePerHour,Intermediate,North America,95,42,5195,80.95,4.3,43.17,Freelancer
+1992,Graphic Design,Upwork,Beginner,Europe,27,11,393,57.6,3.9,27.85,Fiverr
+1993,Graphic Design,Toptal,Intermediate,Europe,75,27,2729,78.79,4.1,54.94,Freelancer
+1994,Graphic Design,Fiverr,Beginner,Asia,22,19,438,67.77,3.9,14.43,Fiverr
+1995,Digital Marketing,PeoplePerHour,Intermediate,North America,68,35,2222,73.45,4.6,42.04,Freelancer
+1996,UI/UX Design,Upwork,Intermediate,Asia,64,49,4338,83.98,4.5,56.68,Upwork
+1997,Data Science,Upwork,Expert,North America,185,62,17317,91.16,4.9,80.86,Toptal
+1998,SEO,PeoplePerHour,Expert,Middle East,455,133,72064,86.98,4.6,67.49,Upwork
+1999,Digital Marketing,PeoplePerHour,Expert,Asia,143,149,25112,92.77,4.5,81.1,Toptal
+2000,Digital Marketing,PeoplePerHour,Intermediate,North America,57,30,2031,84.7,4.6,43.83,PeoplePerHour
