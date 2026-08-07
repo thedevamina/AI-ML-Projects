@@ -23,7 +23,7 @@ From the repository contents, ClientIQ includes:
 - a **Flask API** in `ClientIQ/backend/app.py`
 - a **React frontend** in `ClientIQ/frontend/` with pages for recommendations and classifier comparison
 
-**Built with:** Python · Flask �� scikit-learn · NumPy · Pandas · React · CSS
+**Built with:** Python · Flask . scikit-learn · NumPy · Pandas · React · CSS
 
 **Directory:** [`./ClientIQ`](./ClientIQ)
 
